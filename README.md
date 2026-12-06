@@ -2,9 +2,11 @@
 
 A port of **Redis 7.4.5** to **QNX Neutrino 8.0** (x86_64), built for
 the *Open-Source Contribution & Ports* category of the QNX Global
-Hackathon. The port consists of **six small patches** (roughly 50
+Hackathon. The port consists of **seven small patches** (roughly 55
 added lines, each isolated behind `#ifdef __QNXNTO__` and commented)
-plus build settings. Redis's command, event-loop and persistence
+plus build settings. The first six are the x86_64 port; the seventh
+is an aarch64le-only build fix (that variant is verified at build
+level, see `PORTING.md` §8). Redis's command, event-loop and persistence
 logic is unchanged; its epoll event backend runs on the QNX team's
 own `qnx-ports` epoll compatibility library.
 
@@ -17,10 +19,17 @@ own `qnx-ports` epoll compatibility library.
   `rdbcompression yes`) and AOF round trips recover all data —
   including the fix for a QNX-specific crash in the RDB save path
   (patch 0006, see `PORTING.md`).
-* `redis-benchmark` and a 50-connection run complete on target
-  (numbers and their emulation caveats in `PORTING.md` §5).
+* `redis-benchmark` and a 50-connection run complete on target.
+  `PORTING.md` §5 now also carries a same-emulation Linux baseline
+  (Linux under the *identical* QEMU/TCG settings), which separates
+  the cost of emulation (~14–20×) from the QNX-side cost (~11–14×
+  in this environment).
 * A subset of Redis's own Tcl test suite is run against the target
   server (counts in `PORTING.md` §7).
+* aarch64le: all six binaries cross-compile and link (patch 0007);
+  runtime smoke was not possible with this SDP installation, which
+  ships no aarch64le boot startup — stated plainly in
+  `PORTING.md` §8.
 
 Demo video: see `demo/README.md`. Step-by-step tutorial:
 `docs/codelab.md`.
@@ -48,13 +57,17 @@ qnx/image/snippets/     mkqnximage local snippets used to build the QEMU
                         target image (system/post-start file lists)
 tests/                  diagnostic probe sources (LZF stack investigation,
                         floating-point probe)
-logs/README.md          evidence index: which working-tree log backs
-                        each quoted figure (logs themselves not vendored)
+logs/                   the evidence logs themselves (build output,
+                        QEMU serial captures, Tcl suite logs) plus
+                        README.md, an index of which log backs each
+                        quoted figure
 demo/README.md          demo video placeholder (link added on publish)
-docs/                   codelab tutorial, demo video script
+docs/                   codelab tutorial, demo video script, and
+                        images/ (demo-video stills + architecture
+                        diagram for the project page)
 ```
 
-Patch QA: 0001–0006 apply to a clean upstream tree with zero offset
+Patch QA: 0001–0007 apply to a clean upstream tree with zero offset
 and zero fuzz, and reproduce the author's build tree byte-for-byte
 for every touched file.
 
@@ -154,6 +167,7 @@ Step-by-step, with troubleshooting: `docs/codelab.md`.
 | 0004 | `src/util.c` `getTimeZone()` | Use the BSD-style `timezone` variable from QNX `<time.h>`; QNX's `struct timezone` is a non-functional porting aid |
 | 0005 | `src/config.h` | Pre-include QNX `<malloc.h>` with its deprecated `struct malloc_stats` macro-renamed, avoiding a collision with Redis's own struct of that name in `server.h` |
 | 0006 | `src/lzf_c.c` `lzf_compress()` | Move the 128 KiB LZF state array off the stack (`static __thread`) on QNX; on the main thread the on-stack array gets the process killed (SIGDOOM/SIGSEGV) during RDB saves — full investigation in `PORTING.md` |
+| 0007 | `src/config.h` | aarch64le only: define `BYTE_ORDER` (little-endian) — the endianness fallback block's arch list covers `__x86_64__` but not `__aarch64__`, and QNX headers do not define it; without this the aarch64le build fails (`PORTING.md` §8) |
 
 Build-level differences (no source changes): `MALLOC=libc` (jemalloc
 is not ported); link line `-lm -lsocket -lepoll` instead of the Linux

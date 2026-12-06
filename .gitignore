@@ -22,9 +22,6 @@ staging/
 upstream/redis-*/
 build/
 
-# Logs (indexed in logs/README.md, kept in the working tree)
-logs/*.log
-
 # Secrets — never commit
 misc_files/
 *private*key*

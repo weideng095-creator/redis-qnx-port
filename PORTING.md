@@ -5,9 +5,11 @@ QNX Neutrino 8.0 (x86_64, QEMU target), why each change was needed, and
 the evidence that it works. The guiding rule of this port: **touch
 upstream code as little as possible, isolate every QNX difference
 behind `#ifdef __QNXNTO__`, and explain each change in the patch
-itself.** The complete port is six numbered patches in `patches/`
-(roughly 50 added lines in total), plus build-system settings — no
-changes to Redis's command, event-loop, or persistence logic.
+itself.** The complete port is seven numbered patches in `patches/`
+(roughly 55 added lines in total), plus build-system settings — no
+changes to Redis's command, event-loop, or persistence logic. The
+first six patches are the x86_64 port (§2); the seventh is an
+aarch64le-only build fix (§8).
 
 Environment used for all measurements below:
 
@@ -72,11 +74,11 @@ not patched by us.
 
 ---
 
-## 2. The six patches
+## 2. The six patches (the x86_64 port)
 
 Each patch is stored in `patches/` with its rationale in the patch
 comment, and applies to the pristine 7.4.5 tree with zero offset and
-zero fuzz (verified: applying 0001–0006 in order to a clean tree
+zero fuzz (verified: applying the series in order to a clean tree
 reproduces the build tree byte-for-byte for every touched file).
 
 ### 0001 — `src/config.h`: enable the epoll backend on QNX
@@ -230,6 +232,13 @@ full because it is also the most instructive.
   the listen backlog to its preferred 511 because the kernel value
   is 128. Runtime warning only; no patch needed, no connection
   refusals observed at 50 concurrent connections.
+* **The `Memory fault (core dumped)` line after sshd starts is a
+  stock-image artefact.** It appears in the boot segment of the
+  demo video right after `Starting sshd`: the pre-built QNX QEMU
+  image's sshd crashes the same way in every boot log we captured,
+  including the earliest pre-port ones (`logs/qemu-redis-boot.log`,
+  lines 17–18). It is unrelated to Redis and to this port; nothing
+  in the image depends on that sshd.
 * **fork() is fine on QNX.** Both `BGSAVE` and `BGREWRITEAOF`
   children fork and run correctly; the persistence failure that
   initially looked like a fork problem was the LZF stack issue
@@ -241,26 +250,48 @@ full because it is also the most instructive.
 
 ## 5. Benchmarks — read the caveats first
 
-`redis-benchmark`, n=10000, c=20, target = the QNX server in QEMU:
+`redis-benchmark`, n=10000, c=20, server and benchmark client both
+in-guest on loopback in every column:
 
-| Test | QNX / QEMU (rps) | Linux baseline, same host (rps) |
-|---|---|---|
-| SET | 387.84 | 85,470 |
-| GET | 402.35 | 92,593 |
-| INCR | 409.48 | 91,743 |
-| LPUSH | 395.85 | 85,470 |
-| HSET | 417.45 | 68,493 |
+| Test | QNX 8.0 in QEMU/TCG (rps) | Linux in the *same* QEMU/TCG (rps) | Linux native, same host (rps) |
+|---|---|---|---|
+| SET | 387.84 | 5,224.66 | 85,470 |
+| GET | 402.35 | 4,752.85 | 92,593 |
+| INCR | 409.48 | 5,047.96 | 91,743 |
+| LPUSH | 395.85 | 4,466.28 | 85,470 |
+| HSET | 417.45 | 4,906.77 | 68,493 |
 
-**Caveats (part of the result, not fine print):** QEMU here is TCG
-pure software emulation with no KVM, so absolute numbers say nothing
-about QNX on real hardware; additionally, every `epoll_wait` in this
-port is an intra-process IPC round trip to the compatibility
-library's manager thread (under load, LPUSH latency averaged
-≈25.6 ms, p50 18.8 ms, in this emulated environment). The table's
-only claim is "the same code runs correctly on the QNX target, at
-this order of magnitude, in this environment". A 50-connection run
-(SET 376.24 rps / GET 401.70 rps, n=10000) completed with no crashes
-and no refused connections.
+The middle column exists because the first version of this table
+compared an *emulated* QNX against a *native* Linux, which invites
+the misreading that the ~200× gap is the port's fault. The Linux
+guest was run under the identical emulator settings as the QNX
+target (QEMU 8.2.2, `-machine accel=tcg -cpu max -m 1024 -smp 2`),
+with Redis 7.4.5 built natively from the same upstream tarball
+(`MALLOC=libc`) on an Ubuntu 24.04 kernel (6.8.0-155-generic,
+busybox initramfs; raw capture `logs/linux-qemu-benchmark.log`).
+The three columns decompose the gap:
+
+* **Emulation alone costs ~14–20×.** Native Linux → Linux in the
+  same emulator: SET 85,470 → 5,224.66 (16×), GET 92,593 → 4,752.85
+  (19×), HSET 68,493 → 4,906.77 (14×). This is the price of TCG
+  software emulation and applies to any guest OS.
+* **The QNX side costs a further ~11–14× in this environment.**
+  Linux-in-emulator → QNX-in-emulator: SET 5,224.66 → 387.84
+  (13×), GET 4,752.85 → 402.35 (12×), HSET 4,906.77 → 417.45 (12×).
+  The dominant identified contributor is architectural: every
+  `epoll_wait` in this port is an intra-process IPC round trip to
+  the compatibility library's manager thread (under load, LPUSH
+  latency averaged ≈25.6 ms, p50 18.8 ms, in this emulated
+  environment), and QNX's IPC-centric microkernel design is itself
+  more expensive to emulate than Linux's monolithic syscalls. This
+  setup cannot separate those two further, and we do not pretend
+  otherwise.
+
+**Caveats (part of the result, not fine print):** all emulated
+numbers say nothing about QNX — or Linux — on real hardware; they
+are a same-environment comparison only. A 50-connection run against
+the QNX target (SET 376.24 rps / GET 401.70 rps, n=10000) completed
+with no crashes and no refused connections.
 
 ## 6. Test evidence summary
 
@@ -332,7 +363,7 @@ ZSCORE-after-DEBUG-RELOAD ×2, "zset score double range" ×1
 (unit/other). All are last-digit / boundary-value disagreements in
 decimal↔binary conversion, in code paths that use the platform libc
 (`strtod`/`strtold` for parsing, `snprintf("%.17Lf")` for long
-double replies). None of the six patches touches numeric parsing,
+double replies). None of the patches touches numeric parsing,
 formatting, listpack, or the bundled fpconv code. A standalone probe
 (`tests/ldtest.c`, same source compiled for glibc and for QNX, run
 on both) isolates the deviation:
@@ -390,3 +421,38 @@ and >4 GiB datasets; this guest has 1 GiB).
   `DEBUG RELOAD` test passed in 2,824 ms. The contamination was in
   our test setup, not in the port; the per-file counts above use
   the clean re-run for set.tcl.
+
+## 8. aarch64le — build-level verification (patch 0007)
+
+The x86_64 target is the port's primary target; this section records
+how far the aarch64le variant gets, and exactly where it stops.
+
+* **One extra patch was needed.** The first aarch64le cross-build
+  (`qcc -Vgcc_ntoaarch64le`, same canonical flags, epoll library's
+  aarch64le staging) failed in `src/config.h` with
+  `#error "Undefined or invalid BYTE_ORDER"`: the endianness
+  fallback block's architecture list covers `__i386__`/`__x86_64__`
+  but not `__aarch64__`, and QNX's headers do not define `BYTE_ORDER`
+  either (the compiler provides only the double-underscore
+  `__BYTE_ORDER__`, which that block does not consult). The x86_64
+  build never hit this because `__x86_64__` is in the list.
+  **Patch 0007** (`src/config.h`, `__QNXNTO__ && __aarch64__` only)
+  defines `LITTLE_ENDIAN`/`BIG_ENDIAN`/`BYTE_ORDER` for QNX
+  aarch64le. Patch QA re-run for the full series: 0001–0007 apply
+  to a pristine 7.4.5 tree with zero offset / zero fuzz, and every
+  touched file reproduces the build tree byte-for-byte.
+* **Build result (measured):** with 0007, all six binaries compile
+  and link for aarch64le; `redis-server` is an 11,140,576-byte ARM
+  aarch64 QNX ELF (`logs/redis-qcc-aarch64-build.log`).
+* **Runtime smoke: not run, and why.** Building an aarch64 QEMU
+  image with `mkqnximage --arch=aarch64le --type=qemu` fails in
+  this SDP installation at the IFS stage: `Host file
+  'startup-qemu-virt' not available`. The installed SDP (Education
+  seat) ships no aarch64le boot startup binaries at all — only
+  x86_64 `startup-x86`/`startup-apic` are present under
+  `target/qnx/*/boot/sys/` — so no bootable aarch64 image can be
+  produced here. The aarch64le variant is therefore verified at
+  **build level only**; we do not claim it runs. On an SDP
+  installation that includes the aarch64 QEMU BSP, the remaining
+  step is the same image recipe as x86_64 with the aarch64le
+  binaries and staging paths swapped in.
