@@ -177,7 +177,7 @@ Step-by-step tutorial with troubleshooting: docs/codelab.md
 ## Demo video
 
 ```
-YouTube (public): <PASTE URL AFTER UPLOAD>
+YouTube (public): https://youtu.be/E-9eLt4VZ-4
 Local master: demo/redis-on-qnx-demo.mp4
 (2 min 50 s — under the 3-minute limit — 1280×720, 1,074,921 bytes,
 MD5 1116c5ba6c7aa80593fb140f9e3f83cc; how it was recorded and
