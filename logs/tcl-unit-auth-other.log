@@ -1,0 +1,56 @@
+Cleanup: may take some time... OK
+Starting test server at port 21079
+[ready]: 20299
+Testing unit/auth
+[ignore]: Not supported on external server
+[ignore]: Not supported on external server
+[ignore]: Not supported on external server
+[1/2 done]: unit/auth (0 seconds)
+Testing unit/other
+[ok]: Coverage: HELP commands (22 ms)
+[ok]: Coverage: MEMORY MALLOC-STATS (5 ms)
+[ok]: Coverage: MEMORY PURGE (5 ms)
+[ok]: SAVE - make sure there are all the types as values (229 ms)
+[ok]: FUZZ stresser with data model binary (3227 ms)
+[ok]: FUZZ stresser with data model alpha (3212 ms)
+[ok]: FUZZ stresser with data model compr (3340 ms)
+[ignore]: Not supported on external server
+[ok]: BGSAVE (761 ms)
+[ok]: SELECT an out of range DB (3 ms)
+[ok]: Check consistency of different data types after a reload (9976 ms)
+Consistency test failed!
+You can inspect the two dumps in /tmp/aofdump*.txt
+[err]: Same dataset digest if saving/reloading as AOF? in tests/unit/other.tcl
+Expected '1' to equal or match '0'
+[ok]: EXPIRES after a reload (snapshot + append only file rewrite) (893 ms)
+[ok]: EXPIRES after AOF reload (without rewrite) (2650 ms)
+[ok]: PIPELINING stresser (also a regression for the old epoll bug) (6814 ms)
+[ok]: APPEND basics (9 ms)
+[ok]: APPEND basics, integer encoded values (10 ms)
+[ok]: APPEND fuzzing (5053 ms)
+[ok]: FLUSHDB (301 ms)
+[ok]: Perform a final SAVE to leave a clean DB on disk (187 ms)
+[ok]: RESET clears client state (11 ms)
+[ok]: RESET clears MONITOR state (11 ms)
+[ok]: RESET clears and discards MULTI state (6 ms)
+[ok]: RESET clears Pub/Sub state (10 ms)
+[ok]: RESET clears authenticated state (14 ms)
+[ok]: Subcommand syntax error crash (issue #10070) (10 ms)
+[ignore]: Not supported on external server
+[ignore]: Not supported on external server
+[ignore]: Not supported on external server
+[ignore]: Not supported on external server
+[2/2 done]: unit/other (42 seconds)
+
+                   The End
+
+Execution time of different units:
+  0 seconds - unit/auth
+  42 seconds - unit/other
+
+!!! WARNING The following tests failed:
+
+*** [err]: Same dataset digest if saving/reloading as AOF? in tests/unit/other.tcl
+Expected '1' to equal or match '0'
+Cleanup: may take some time... OK
+runtest exit=1

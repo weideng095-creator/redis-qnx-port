@@ -1,0 +1,793 @@
+
+non UEFI or UEFI+CSM boot
+ACPI table not found (0x4746434d)
+System behaves poorly without PCID support.
+overriding mask for controller 2, vector_base 0
+---> Starting slogger2
+---> Starting PCI Services
+---> Starting fsevmgr
+---> Starting devb
+# Path=0 - Intel 82371SB
+---> Mounting file systems
+ target=0 lun=0     Direct-Access(0) -          QEMU HARDDISK    Rev: 2.5+
+Path=1 - Intel 82371SB
+ target=0 lun=0            CD-ROM(5) - QEMU     QEMU DVD-ROM     Rev: 2.5+
+---> Mounting file systems
+---> Starting Networking
+---> Starting sshd
+Memory fault (core dumped) 
+---> Starting misc
+===== DEMO IMAGE READY =====
+
+To exit QEMU, type <ctrl>a x
+
+[?7hProcess count:21
+Startup complete
+QNX noname 8.0.0 2026/10/30-09:10:05EDT x86pc x86_64
+echo __SHELL_OK__
+__SHELL_OK__
+# export LD_LIBRARY_PATH=/system/usr/local/lib
+# echo __D1__
+__D1__
+# export PATH=$PATH:/system/usr/local/bin
+# echo __D2__
+__D2__
+# cd /tmp
+# echo __D3__
+__D3__
+# mkdir -p /tmp/rd
+# echo __D4__
+__D4__
+# /system/usr/local/bin/redis-server /system/usr/local/etc/redis-rdb.conf > /tmp/redis.log 2>&1 &
+[1] 626690
+# echo __D5__
+__D5__
+# sleep 4
+# echo __D6__
+__D6__
+# tail -n 30 /tmp/redis.log
+626690:C 05 Dec 2026 20:15:50.190 * oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+626690:C 05 Dec 2026 20:15:50.195 * Redis version=7.4.5, bits=64, commit=00000000, modified=1, pid=626690, just started
+626690:C 05 Dec 2026 20:15:50.195 * Configuration loaded
+626690:M 05 Dec 2026 20:15:50.207 * Increased maximum number of open files to 10032 (it was originally set to 1000).
+626690:M 05 Dec 2026 20:15:50.208 * monotonic clock: POSIX clock_gettime
+626690:M 05 Dec 2026 20:15:50.266 * Running mode=standalone, port=6379.
+626690:M 05 Dec 2026 20:15:50.267 # WARNING: The TCP backlog setting of 511 cannot be enforced because SOMAXCONN is set to the lower value of 128.
+626690:M 05 Dec 2026 20:15:50.338 * Server initialized
+626690:M 05 Dec 2026 20:15:50.344 * Ready to accept connections tcp
+626690:M 05 Dec 2026 20:15:50.344 * Ready to accept connections unix
+# echo __D7__
+__D7__
+# /system/usr/local/bin/redis-cli info server
+# Server
+redis_version:7.4.5
+redis_git_sha1:00000000
+redis_git_dirty:1
+redis_build_id:32e90fdff080bb03
+redis_mode:standalone
+os:QNX 8.0.0 x86pc
+arch_bits:64
+monotonic_clock:POSIX clock_gettime
+multiplexing_api:epoll
+atomicvar_api:c11-builtin
+gcc_version:12.2.0
+process_id:626690
+process_supervised:no
+run_id:3c1b1e63f2748a42b5d54447e79803f5ee85d0d0
+tcp_port:6379
+server_time_usec:1796501760707480
+uptime_in_seconds:10
+uptime_in_days:0
+hz:10
+configured_hz:10
+lru_clock:1339648
+executable:/system/usr/local/bin/redis-server
+config_file:/system/usr/local/etc/redis-rdb.conf
+io_threads_active:0
+listener0:name=tcp,bind=127.0.0.1,port=6379
+listener1:name=unix,bind=/tmp/redis.sock
+# echo __D8__
+__D8__
+# redis-cli ping
+PONG
+# echo __D9__
+__D9__
+# redis-cli set greeting hello
+OK
+# echo __D10__
+__D10__
+# redis-cli get greeting
+"hello"
+# echo __D11__
+__D11__
+# redis-cli incr counter
+(integer) 1
+# echo __D12__
+__D12__
+# redis-cli lpush mylist a b c
+(integer) 3
+# echo __D13__
+__D13__
+# redis-cli lrange mylist 0 -1
+1) "c"
+2) "b"
+3) "a"
+# echo __D14__
+__D14__
+# redis-cli hset myhash f1 v1 f2 v2
+(integer) 2
+# echo __D15__
+__D15__
+# redis-cli set big 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+OK
+# echo __D16__
+__D16__
+# redis-cli flushall
+OK
+# echo __D17__
+__D17__
+# rm -f /tmp/load.txt
+# echo __D18__
+__D18__
+# i=1; while [ $i -le 200 ]; do echo "SET key:$i value-$i" >> /tmp/load.txt; i=$((i+1)); done
+# echo __D19__
+__D19__
+# echo "LPUSH mylist a b c" >> /tmp/load.txt
+# echo __D20__
+__D20__
+# echo "HSET myhash f1 v1 f2 v2" >> /tmp/load.txt
+# echo __D21__
+__D21__
+# echo "SADD myset a b c" >> /tmp/load.txt
+# echo __D22__
+__D22__
+# echo "ZADD myzset 1 one 2 two" >> /tmp/load.txt
+# echo __D23__
+__D23__
+# echo "SET big 0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789" >> /tmp/load.txt
+# echo __D24__
+__D24__
+# redis-cli < /tmp/load.txt > /tmp/load.out
+# echo __D25__
+__D25__
+# redis-cli dbsize
+(integer) 205
+# echo __D26__
+__D26__
+# redis-cli bgsave
+Background saving started
+# echo __D27__
+__D27__
+# sleep 5
+# echo __D28__
+__D28__
+# grep "terminated with success" /tmp/redis.log
+626690:M 05 Dec 2026 20:16:56.814 * Background saving terminated with success
+# echo __D29__
+__D29__
+# ls -l /tmp/rd
+total 8
+-rw-r--r--  1 root root 3818 2026-12-05 20:16 dump.rdb
+# echo __D30__
+__D30__
+# redis-cli shutdown
+[1] + Done                 /system/usr/local/bin/redis-server /system/usr/
+# echo __D31__
+__D31__
+# sleep 2
+# echo __D32__
+__D32__
+# /system/usr/local/bin/redis-server /system/usr/local/etc/redis-rdb.conf >> /tmp/redis.log 2>&1 &
+[1] 811010
+# echo __D33__
+__D33__
+# sleep 4
+# echo __D34__
+__D34__
+# grep "DB loaded" /tmp/redis.log
+811010:M 05 Dec 2026 20:17:18.281 * DB loaded from disk: 0.018 seconds
+# echo __D35__
+__D35__
+# redis-cli get big
+"0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789"
+# echo __D36__
+__D36__
+# redis-cli dbsize
+(integer) 205
+# echo __D37__
+__D37__
+# redis-benchmark -t set,get,incr,lpush,hset -n 10000 -c 20
+ SET: rps=0.0 (overall: 0.0) avg_msec=-nan (overall: -nan)                                                          SET: rps=434.9 (overall: 399.3) avg_msec=26.133 (overall: 26.133)                                                                  SET: rps=378.8 (overall: 389.1) avg_msec=27.080 (overall: 26.594)                                                                  SET: rps=377.2 (overall: 385.1) avg_msec=27.231 (overall: 26.800)                                                                  SET: rps=408.6 (overall: 390.5) avg_msec=29.005 (overall: 27.324)                                                                  SET: rps=388.9 (overall: 390.2) avg_msec=27.123 (overall: 27.285)                                                                  SET: rps=435.1 (overall: 397.7) avg_msec=21.945 (overall: 26.299)                                                                  SET: rps=481.1 (overall: 409.0) avg_msec=23.801 (overall: 25.901)                                                                  SET: rps=375.4 (overall: 404.7) avg_msec=27.856 (overall: 26.132)                                                                  SET: rps=442.3 (overall: 408.7) avg_msec=23.884 (overall: 25.879)                                                                  SET: rps=456.7 (overall: 413.6) avg_msec=21.775 (overall: 25.408)                                                                  SET: rps=459.2 (overall: 418.0) avg_msec=21.968 (overall: 25.048)                                                                  SET: rps=479.2 (overall: 422.8) avg_msec=24.119 (overall: 24.964)                                                                  SET: rps=433.0 (overall: 423.6) avg_msec=23.925 (overall: 24.887)                                                                  SET: rps=438.2 (overall: 424.6) avg_msec=23.115 (overall: 24.754)                                                                  SET: rps=388.1 (overall: 422.3) avg_msec=28.294 (overall: 24.964)                                                                  SET: rps=379.9 (overall: 419.6) avg_msec=26.258 (overall: 25.038)                                                                  SET: rps=387.1 (overall: 417.7) avg_msec=26.601 (overall: 25.123)                                                                  SET: rps=251.7 (overall: 407.7) avg_msec=42.289 (overall: 25.761)                                                                  SET: rps=299.7 (overall: 401.8) avg_msec=36.639 (overall: 26.200)                                                                  SET: rps=440.3 (overall: 403.9) avg_msec=23.838 (overall: 26.065)                                                                  SET: rps=288.1 (overall: 397.9) avg_msec=35.214 (overall: 26.405)                                                                  SET: rps=247.6 (overall: 390.5) avg_msec=41.781 (overall: 26.887)                                                                  SET: rps=326.4 (overall: 387.6) avg_msec=31.096 (overall: 27.044)                                                                  SET: rps=477.4 (overall: 391.2) avg_msec=24.577 (overall: 26.926)                                                                  SET: rps=371.6 (overall: 390.4) avg_msec=25.535 (overall: 26.870)                                                                  SET: rps=420.3 (overall: 391.6) avg_msec=25.461 (overall: 26.809)                                                                  SET: rps=434.0 (overall: 393.0) avg_msec=25.010 (overall: 26.740)                                                                  SET: rps=367.9 (overall: 392.1) avg_msec=27.458 (overall: 26.764)                                                                  SET: rps=476.9 (overall: 394.8) avg_msec=24.978 (overall: 26.695)                                                                  SET: rps=418.6 (overall: 395.6) avg_msec=24.731 (overall: 26.632)                                                                  SET: rps=426.1 (overall: 396.6) avg_msec=22.951 (overall: 26.502)                                                                  SET: rps=484.5 (overall: 399.1) avg_msec=23.846 (overall: 26.410)                                                                  SET: rps=439.4 (overall: 400.3) avg_msec=23.642 (overall: 26.323)                                                                  SET: rps=424.5 (overall: 401.0) avg_msec=24.366 (overall: 26.262)                                                                  SET: rps=492.4 (overall: 403.4) avg_msec=21.567 (overall: 26.107)                                                                  SET: rps=442.7 (overall: 404.5) avg_msec=23.425 (overall: 26.030)                                                                  SET: rps=378.1 (overall: 403.7) avg_msec=27.299 (overall: 26.063)                                                                  SET: rps=423.5 (overall: 404.2) avg_msec=24.173 (overall: 26.015)                                                                  SET: rps=421.6 (overall: 404.7) avg_msec=23.671 (overall: 25.955)                                                                  SET: rps=319.0 (overall: 402.5) avg_msec=30.680 (overall: 26.049)                                                                  SET: rps=350.7 (overall: 401.2) avg_msec=27.044 (overall: 26.071)                                                                  SET: rps=441.9 (overall: 402.1) avg_msec=27.010 (overall: 26.093)                                                                  SET: rps=421.9 (overall: 402.5) avg_msec=24.661 (overall: 26.061)                                                                  SET: rps=439.0 (overall: 403.4) avg_msec=22.229 (overall: 25.963)                                                                  SET: rps=386.7 (overall: 403.0) avg_msec=24.517 (overall: 25.930)                                                                  SET: rps=393.3 (overall: 402.8) avg_msec=28.340 (overall: 25.979)                                                                  SET: rps=396.9 (overall: 402.7) avg_msec=25.768 (overall: 25.975)                                                                  SET: rps=406.3 (overall: 402.7) avg_msec=25.402 (overall: 25.962)                                                                  SET: rps=476.9 (overall: 404.2) avg_msec=21.846 (overall: 25.869)                                                                  SET: rps=438.2 (overall: 404.8) avg_msec=23.880 (overall: 25.828)                                                                  SET: rps=448.9 (overall: 405.7) avg_msec=22.367 (overall: 25.753)                                                                  SET: rps=507.6 (overall: 407.5) avg_msec=20.946 (overall: 25.644)                                                                  SET: rps=416.4 (overall: 407.7) avg_msec=25.578 (overall: 25.643)                                                                  SET: rps=451.4 (overall: 408.5) avg_msec=22.562 (overall: 25.584)                                                                  SET: rps=469.5 (overall: 409.5) avg_msec=23.351 (overall: 25.540)                                                                  SET: rps=409.1 (overall: 409.5) avg_msec=25.737 (overall: 25.544)                                                                  SET: rps=392.5 (overall: 409.2) avg_msec=25.898 (overall: 25.549)                                                                  SET: rps=302.8 (overall: 407.3) avg_msec=31.159 (overall: 25.623)                                                                  SET: rps=429.6 (overall: 407.7) avg_msec=26.834 (overall: 25.645)                                                                  SET: rps=421.2 (overall: 407.9) avg_msec=25.771 (overall: 25.647)                                                                  SET: rps=440.6 (overall: 408.4) avg_msec=23.036 (overall: 25.603)                                                                  SET: rps=440.7 (overall: 409.0) avg_msec=22.249 (overall: 25.541)                                                                  SET: rps=351.4 (overall: 408.0) avg_msec=30.136 (overall: 25.608)                                                                  SET: rps=449.2 (overall: 408.6) avg_msec=23.172 (overall: 25.569)                                                                  SET: rps=469.8 (overall: 409.6) avg_msec=21.884 (overall: 25.503)                                                                  SET: rps=444.4 (overall: 410.1) avg_msec=22.953 (overall: 25.464)                                                                  SET: rps=403.9 (overall: 410.0) avg_msec=26.419 (overall: 25.479)                                                                  SET: rps=229.5 (overall: 407.2) avg_msec=41.485 (overall: 25.619)                                                                  SET: rps=484.6 (overall: 408.2) avg_msec=23.744 (overall: 25.589)                                                                  SET: rps=429.1 (overall: 408.5) avg_msec=24.627 (overall: 25.575)                                                                  SET: rps=393.0 (overall: 408.3) avg_msec=23.866 (overall: 25.551)                                                                  SET: rps=423.2 (overall: 408.5) avg_msec=25.406 (overall: 25.549)                                                                  SET: rps=352.8 (overall: 407.6) avg_msec=28.202 (overall: 25.586)                                                                  SET: rps=242.9 (overall: 405.4) avg_msec=42.103 (overall: 25.721)                                                                  SET: rps=438.5 (overall: 405.8) avg_msec=25.130 (overall: 25.713)                                                                  SET: rps=382.2 (overall: 405.5) avg_msec=30.085 (overall: 25.764)                                                                  SET: rps=441.3 (overall: 405.9) avg_msec=23.392 (overall: 25.730)                                                                  SET: rps=407.7 (overall: 406.0) avg_msec=27.436 (overall: 25.750)                                                                  SET: rps=428.6 (overall: 406.2) avg_msec=24.327 (overall: 25.732)                                                                  SET: rps=388.1 (overall: 406.0) avg_msec=24.268 (overall: 25.715)                                                                  SET: rps=441.9 (overall: 406.4) avg_msec=26.214 (overall: 25.721)                                                                  SET: rps=408.4 (overall: 406.5) avg_msec=27.476 (overall: 25.742)                                                                  SET: rps=372.8 (overall: 406.0) avg_msec=24.173 (overall: 25.724)                                                                  SET: rps=444.0 (overall: 406.5) avg_msec=26.583 (overall: 25.735)                                                                  SET: rps=429.7 (overall: 406.7) avg_msec=24.478 (overall: 25.720)                                                                  SET: rps=454.9 (overall: 407.3) avg_msec=21.903 (overall: 25.670)                                                                  SET: rps=388.5 (overall: 407.1) avg_msec=23.484 (overall: 25.645)                                                                  SET: rps=401.5 (overall: 407.0) avg_msec=25.985 (overall: 25.648)                                                                  SET: rps=408.6 (overall: 407.0) avg_msec=25.701 (overall: 25.649)                                                                  ====== SET ======
+  10000 requests completed in 24.56 seconds
+  20 parallel clients
+  3 bytes payload
+  keep alive: 1
+  host configuration "save": 3600 1 300 100 60 10000
+  host configuration "appendonly": no
+  multi-thread: no
+
+Latency by percentile distribution:
+0.000% <= 13.023 milliseconds (cumulative count 1)
+50.000% <= 18.623 milliseconds (cumulative count 5000)
+75.000% <= 38.079 milliseconds (cumulative count 7504)
+87.500% <= 44.223 milliseconds (cumulative count 8751)
+93.750% <= 48.479 milliseconds (cumulative count 9377)
+96.875% <= 54.271 milliseconds (cumulative count 9688)
+98.438% <= 59.903 milliseconds (cumulative count 9844)
+99.219% <= 66.047 milliseconds (cumulative count 9922)
+99.609% <= 70.591 milliseconds (cumulative count 9962)
+99.805% <= 72.959 milliseconds (cumulative count 9981)
+99.902% <= 78.015 milliseconds (cumulative count 9991)
+99.951% <= 82.687 milliseconds (cumulative count 9996)
+99.976% <= 83.391 milliseconds (cumulative count 9998)
+99.988% <= 84.095 milliseconds (cumulative count 9999)
+99.994% <= 85.439 milliseconds (cumulative count 10000)
+100.000% <= 85.439 milliseconds (cumulative count 10000)
+
+Cumulative distribution of latencies:
+0.000% <= 0.103 milliseconds (cumulative count 0)
+0.010% <= 13.103 milliseconds (cumulative count 1)
+0.310% <= 14.103 milliseconds (cumulative count 31)
+4.570% <= 15.103 milliseconds (cumulative count 457)
+16.020% <= 16.103 milliseconds (cumulative count 1602)
+32.130% <= 17.103 milliseconds (cumulative count 3213)
+45.130% <= 18.111 milliseconds (cumulative count 4513)
+53.600% <= 19.103 milliseconds (cumulative count 5360)
+58.690% <= 20.111 milliseconds (cumulative count 5869)
+61.580% <= 21.103 milliseconds (cumulative count 6158)
+63.990% <= 22.111 milliseconds (cumulative count 6399)
+66.070% <= 23.103 milliseconds (cumulative count 6607)
+67.700% <= 24.111 milliseconds (cumulative count 6770)
+68.980% <= 25.103 milliseconds (cumulative count 6898)
+70.140% <= 26.111 milliseconds (cumulative count 7014)
+71.040% <= 27.103 milliseconds (cumulative count 7104)
+71.900% <= 28.111 milliseconds (cumulative count 7190)
+72.360% <= 29.103 milliseconds (cumulative count 7236)
+72.760% <= 30.111 milliseconds (cumulative count 7276)
+73.080% <= 31.103 milliseconds (cumulative count 7308)
+73.290% <= 32.111 milliseconds (cumulative count 7329)
+73.490% <= 33.119 milliseconds (cumulative count 7349)
+73.680% <= 34.111 milliseconds (cumulative count 7368)
+73.850% <= 35.103 milliseconds (cumulative count 7385)
+74.120% <= 36.127 milliseconds (cumulative count 7412)
+74.460% <= 37.119 milliseconds (cumulative count 7446)
+75.100% <= 38.111 milliseconds (cumulative count 7510)
+76.290% <= 39.103 milliseconds (cumulative count 7629)
+78.400% <= 40.127 milliseconds (cumulative count 7840)
+80.760% <= 41.119 milliseconds (cumulative count 8076)
+83.460% <= 42.111 milliseconds (cumulative count 8346)
+85.530% <= 43.103 milliseconds (cumulative count 8553)
+87.320% <= 44.127 milliseconds (cumulative count 8732)
+88.940% <= 45.119 milliseconds (cumulative count 8894)
+90.590% <= 46.111 milliseconds (cumulative count 9059)
+92.070% <= 47.103 milliseconds (cumulative count 9207)
+93.440% <= 48.127 milliseconds (cumulative count 9344)
+94.330% <= 49.119 milliseconds (cumulative count 9433)
+95.030% <= 50.111 milliseconds (cumulative count 9503)
+95.660% <= 51.103 milliseconds (cumulative count 9566)
+96.090% <= 52.127 milliseconds (cumulative count 9609)
+96.440% <= 53.119 milliseconds (cumulative count 9644)
+96.840% <= 54.111 milliseconds (cumulative count 9684)
+97.240% <= 55.103 milliseconds (cumulative count 9724)
+97.610% <= 56.127 milliseconds (cumulative count 9761)
+97.870% <= 57.119 milliseconds (cumulative count 9787)
+98.100% <= 58.111 milliseconds (cumulative count 9810)
+98.300% <= 59.103 milliseconds (cumulative count 9830)
+98.500% <= 60.127 milliseconds (cumulative count 9850)
+98.760% <= 61.119 milliseconds (cumulative count 9876)
+98.890% <= 62.111 milliseconds (cumulative count 9889)
+98.940% <= 63.103 milliseconds (cumulative count 9894)
+99.080% <= 64.127 milliseconds (cumulative count 9908)
+99.130% <= 65.119 milliseconds (cumulative count 9913)
+99.220% <= 66.111 milliseconds (cumulative count 9922)
+99.330% <= 67.135 milliseconds (cumulative count 9933)
+99.420% <= 68.159 milliseconds (cumulative count 9942)
+99.500% <= 69.119 milliseconds (cumulative count 9950)
+99.570% <= 70.143 milliseconds (cumulative count 9957)
+99.690% <= 71.103 milliseconds (cumulative count 9969)
+99.750% <= 72.127 milliseconds (cumulative count 9975)
+99.820% <= 73.151 milliseconds (cumulative count 9982)
+99.880% <= 74.111 milliseconds (cumulative count 9988)
+99.890% <= 75.135 milliseconds (cumulative count 9989)
+99.920% <= 78.143 milliseconds (cumulative count 9992)
+99.930% <= 79.103 milliseconds (cumulative count 9993)
+99.940% <= 81.151 milliseconds (cumulative count 9994)
+99.950% <= 82.111 milliseconds (cumulative count 9995)
+99.970% <= 83.135 milliseconds (cumulative count 9997)
+99.990% <= 84.159 milliseconds (cumulative count 9999)
+100.000% <= 86.143 milliseconds (cumulative count 10000)
+
+Summary:
+  throughput summary: 407.23 requests per second
+  latency summary (msec):
+          avg       min       p50       p95       p99       max
+       25.642    13.016    18.623    50.015    63.583    85.439
+ GET: rps=156.3 (overall: 519.5) avg_msec=17.425 (overall: 17.425)                                                                  GET: rps=420.3 (overall: 441.9) avg_msec=27.292 (overall: 24.762)                                                                  GET: rps=226.9 (overall: 350.7) avg_msec=40.936 (overall: 29.200)                                                                  GET: rps=404.6 (overall: 368.6) avg_msec=23.840 (overall: 27.250)                                                                  GET: rps=418.1 (overall: 380.8) avg_msec=24.709 (overall: 26.564)                                                                  GET: rps=396.6 (overall: 383.8) avg_msec=26.052 (overall: 26.462)                                                                  GET: rps=454.2 (overall: 394.6) avg_msec=24.954 (overall: 26.196)                                                                  GET: rps=442.1 (overall: 401.2) avg_msec=24.112 (overall: 25.878)                                                                  GET: rps=431.3 (overall: 404.6) avg_msec=24.209 (overall: 25.678)                                                                  GET: rps=453.6 (overall: 409.8) avg_msec=22.255 (overall: 25.271)                                                                  GET: rps=465.4 (overall: 414.9) avg_msec=21.352 (overall: 24.872)                                                                  GET: rps=411.1 (overall: 414.5) avg_msec=25.322 (overall: 24.910)                                                                  GET: rps=440.1 (overall: 416.7) avg_msec=23.040 (overall: 24.746)                                                                  GET: rps=419.6 (overall: 416.9) avg_msec=26.254 (overall: 24.852)                                                                  GET: rps=392.5 (overall: 415.2) avg_msec=25.831 (overall: 24.914)                                                                  GET: rps=384.6 (overall: 413.2) avg_msec=24.820 (overall: 24.908)                                                                  GET: rps=480.5 (overall: 417.1) avg_msec=24.211 (overall: 24.862)                                                                  GET: rps=417.3 (overall: 417.1) avg_msec=24.692 (overall: 24.853)                                                                  GET: rps=428.6 (overall: 417.8) avg_msec=23.251 (overall: 24.759)                                                                  GET: rps=407.7 (overall: 417.2) avg_msec=26.087 (overall: 24.829)                                                                  GET: rps=323.2 (overall: 412.8) avg_msec=31.884 (overall: 25.090)                                                                  GET: rps=414.4 (overall: 412.9) avg_msec=25.312 (overall: 25.100)                                                                  GET: rps=353.8 (overall: 410.3) avg_msec=29.163 (overall: 25.249)                                                                  GET: rps=372.6 (overall: 408.8) avg_msec=29.631 (overall: 25.414)                                                                  GET: rps=327.0 (overall: 405.5) avg_msec=28.431 (overall: 25.511)                                                                  GET: rps=395.2 (overall: 405.1) avg_msec=26.206 (overall: 25.540)                                                                  GET: rps=405.3 (overall: 405.1) avg_msec=28.529 (overall: 25.650)                                                                  GET: rps=411.5 (overall: 405.3) avg_msec=24.220 (overall: 25.599)                                                                  GET: rps=403.6 (overall: 405.3) avg_msec=23.722 (overall: 25.531)                                                                  GET: rps=446.2 (overall: 406.6) avg_msec=25.338 (overall: 25.524)                                                                  GET: rps=394.1 (overall: 406.2) avg_msec=27.140 (overall: 25.575)                                                                  GET: rps=436.2 (overall: 407.2) avg_msec=21.411 (overall: 25.428)                                                                  GET: rps=434.9 (overall: 408.1) avg_msec=24.317 (overall: 25.389)                                                                  GET: rps=480.8 (overall: 410.2) avg_msec=23.462 (overall: 25.324)                                                                  GET: rps=410.2 (overall: 410.2) avg_msec=24.775 (overall: 25.309)                                                                  GET: rps=392.5 (overall: 409.6) avg_msec=25.928 (overall: 25.327)                                                                  GET: rps=458.6 (overall: 411.1) avg_msec=22.386 (overall: 25.231)                                                                  GET: rps=371.6 (overall: 410.1) avg_msec=30.365 (overall: 25.350)                                                                  GET: rps=323.2 (overall: 407.9) avg_msec=31.379 (overall: 25.471)                                                                  GET: rps=405.7 (overall: 407.8) avg_msec=25.471 (overall: 25.471)                                                                  GET: rps=457.6 (overall: 409.0) avg_msec=25.014 (overall: 25.458)                                                                  GET: rps=288.1 (overall: 405.9) avg_msec=34.907 (overall: 25.633)                                                                  GET: rps=391.1 (overall: 405.5) avg_msec=28.451 (overall: 25.697)                                                                  GET: rps=334.5 (overall: 403.8) avg_msec=29.442 (overall: 25.771)                                                                  GET: rps=336.8 (overall: 402.3) avg_msec=30.372 (overall: 25.862)                                                                  GET: rps=382.9 (overall: 401.8) avg_msec=29.322 (overall: 25.933)                                                                  GET: rps=461.0 (overall: 403.1) avg_msec=23.266 (overall: 25.869)                                                                  GET: rps=310.7 (overall: 401.1) avg_msec=34.890 (overall: 26.020)                                                                  GET: rps=395.8 (overall: 401.0) avg_msec=25.848 (overall: 26.016)                                                                  GET: rps=482.6 (overall: 402.5) avg_msec=22.913 (overall: 25.945)                                                                  GET: rps=400.8 (overall: 402.5) avg_msec=27.100 (overall: 25.967)                                                                  GET: rps=450.9 (overall: 403.5) avg_msec=21.712 (overall: 25.873)                                                                  GET: rps=366.8 (overall: 402.8) avg_msec=29.644 (overall: 25.936)                                                                  GET: rps=416.3 (overall: 403.0) avg_msec=24.771 (overall: 25.914)                                                                  GET: rps=304.5 (overall: 401.1) avg_msec=32.196 (overall: 26.007)                                                                  GET: rps=403.8 (overall: 401.2) avg_msec=27.087 (overall: 26.026)                                                                  GET: rps=436.1 (overall: 401.8) avg_msec=24.370 (overall: 25.995)                                                                  GET: rps=416.7 (overall: 402.0) avg_msec=23.690 (overall: 25.953)                                                                  GET: rps=422.6 (overall: 402.4) avg_msec=24.946 (overall: 25.935)                                                                  GET: rps=381.1 (overall: 401.9) avg_msec=24.862 (overall: 25.915)                                                                  GET: rps=490.4 (overall: 403.3) avg_msec=24.957 (overall: 25.896)                                                                  GET: rps=362.9 (overall: 402.7) avg_msec=25.850 (overall: 25.895)                                                                  GET: rps=395.2 (overall: 402.6) avg_msec=26.382 (overall: 25.904)                                                                  GET: rps=469.7 (overall: 403.6) avg_msec=23.749 (overall: 25.865)                                                                  GET: rps=320.1 (overall: 402.3) avg_msec=33.801 (overall: 25.965)                                                                  GET: rps=373.6 (overall: 401.9) avg_msec=27.754 (overall: 25.991)                                                                  GET: rps=389.5 (overall: 401.7) avg_msec=25.020 (overall: 25.976)                                                                  GET: rps=459.5 (overall: 402.5) avg_msec=26.116 (overall: 25.978)                                                                  GET: rps=358.5 (overall: 401.9) avg_msec=26.825 (overall: 25.989)                                                                  GET: rps=401.4 (overall: 401.8) avg_msec=23.404 (overall: 25.951)                                                                  GET: rps=426.6 (overall: 402.2) avg_msec=24.597 (overall: 25.929)                                                                  GET: rps=498.0 (overall: 403.5) avg_msec=23.747 (overall: 25.894)                                                                  GET: rps=378.7 (overall: 403.1) avg_msec=27.347 (overall: 25.912)                                                                  GET: rps=445.6 (overall: 403.7) avg_msec=24.393 (overall: 25.889)                                                                  GET: rps=474.9 (overall: 404.6) avg_msec=22.313 (overall: 25.835)                                                                  GET: rps=335.9 (overall: 403.8) avg_msec=34.977 (overall: 25.932)                                                                  GET: rps=349.3 (overall: 403.1) avg_msec=26.271 (overall: 25.936)                                                                  GET: rps=353.6 (overall: 402.4) avg_msec=30.242 (overall: 25.983)                                                                  GET: rps=377.4 (overall: 402.1) avg_msec=29.773 (overall: 26.026)                                                                  GET: rps=390.6 (overall: 402.0) avg_msec=25.231 (overall: 26.015)                                                                  GET: rps=395.8 (overall: 401.9) avg_msec=26.887 (overall: 26.026)                                                                  GET: rps=412.8 (overall: 402.1) avg_msec=24.835 (overall: 26.010)                                                                  GET: rps=388.1 (overall: 401.9) avg_msec=30.774 (overall: 26.065)                                                                  GET: rps=433.3 (overall: 402.3) avg_msec=24.060 (overall: 26.039)                                                                  GET: rps=396.4 (overall: 402.2) avg_msec=26.151 (overall: 26.040)                                                                  GET: rps=393.9 (overall: 402.1) avg_msec=26.864 (overall: 26.051)                                                                  GET: rps=331.1 (overall: 401.2) avg_msec=29.695 (overall: 26.088)                                                                  GET: rps=282.4 (overall: 399.7) avg_msec=33.402 (overall: 26.153)                                                                  GET: rps=311.9 (overall: 398.6) avg_msec=36.454 (overall: 26.256)                                                                  GET: rps=434.9 (overall: 399.0) avg_msec=23.624 (overall: 26.222)                                                                  GET: rps=415.5 (overall: 399.2) avg_msec=24.257 (overall: 26.198)                                                                  ====== GET ======
+  10000 requests completed in 25.00 seconds
+  20 parallel clients
+  3 bytes payload
+  keep alive: 1
+  host configuration "save": 3600 1 300 100 60 10000
+  host configuration "appendonly": no
+  multi-thread: no
+
+Latency by percentile distribution:
+0.000% <= 8.735 milliseconds (cumulative count 1)
+50.000% <= 19.535 milliseconds (cumulative count 5006)
+75.000% <= 37.119 milliseconds (cumulative count 7503)
+87.500% <= 44.575 milliseconds (cumulative count 8751)
+93.750% <= 49.119 milliseconds (cumulative count 9376)
+96.875% <= 52.959 milliseconds (cumulative count 9689)
+98.438% <= 59.295 milliseconds (cumulative count 9846)
+99.219% <= 63.071 milliseconds (cumulative count 9922)
+99.609% <= 66.943 milliseconds (cumulative count 9961)
+99.805% <= 70.207 milliseconds (cumulative count 9981)
+99.902% <= 75.775 milliseconds (cumulative count 9991)
+99.951% <= 92.799 milliseconds (cumulative count 9996)
+99.976% <= 97.471 milliseconds (cumulative count 9998)
+99.988% <= 99.327 milliseconds (cumulative count 9999)
+99.994% <= 102.207 milliseconds (cumulative count 10000)
+100.000% <= 102.207 milliseconds (cumulative count 10000)
+
+Cumulative distribution of latencies:
+0.000% <= 0.103 milliseconds (cumulative count 0)
+0.010% <= 9.103 milliseconds (cumulative count 1)
+0.030% <= 10.103 milliseconds (cumulative count 3)
+0.040% <= 11.103 milliseconds (cumulative count 4)
+0.050% <= 12.103 milliseconds (cumulative count 5)
+0.350% <= 14.103 milliseconds (cumulative count 35)
+3.650% <= 15.103 milliseconds (cumulative count 365)
+12.340% <= 16.103 milliseconds (cumulative count 1234)
+26.290% <= 17.103 milliseconds (cumulative count 2629)
+38.930% <= 18.111 milliseconds (cumulative count 3893)
+47.340% <= 19.103 milliseconds (cumulative count 4734)
+53.080% <= 20.111 milliseconds (cumulative count 5308)
+56.720% <= 21.103 milliseconds (cumulative count 5672)
+59.880% <= 22.111 milliseconds (cumulative count 5988)
+62.150% <= 23.103 milliseconds (cumulative count 6215)
+64.340% <= 24.111 milliseconds (cumulative count 6434)
+66.370% <= 25.103 milliseconds (cumulative count 6637)
+68.210% <= 26.111 milliseconds (cumulative count 6821)
+69.450% <= 27.103 milliseconds (cumulative count 6945)
+70.510% <= 28.111 milliseconds (cumulative count 7051)
+71.410% <= 29.103 milliseconds (cumulative count 7141)
+72.060% <= 30.111 milliseconds (cumulative count 7206)
+72.410% <= 31.103 milliseconds (cumulative count 7241)
+72.830% <= 32.111 milliseconds (cumulative count 7283)
+73.140% <= 33.119 milliseconds (cumulative count 7314)
+73.560% <= 34.111 milliseconds (cumulative count 7356)
+73.960% <= 35.103 milliseconds (cumulative count 7396)
+74.390% <= 36.127 milliseconds (cumulative count 7439)
+75.030% <= 37.119 milliseconds (cumulative count 7503)
+75.840% <= 38.111 milliseconds (cumulative count 7584)
+77.050% <= 39.103 milliseconds (cumulative count 7705)
+78.740% <= 40.127 milliseconds (cumulative count 7874)
+80.700% <= 41.119 milliseconds (cumulative count 8070)
+83.090% <= 42.111 milliseconds (cumulative count 8309)
+84.980% <= 43.103 milliseconds (cumulative count 8498)
+86.930% <= 44.127 milliseconds (cumulative count 8693)
+88.430% <= 45.119 milliseconds (cumulative count 8843)
+89.970% <= 46.111 milliseconds (cumulative count 8997)
+91.270% <= 47.103 milliseconds (cumulative count 9127)
+92.520% <= 48.127 milliseconds (cumulative count 9252)
+93.760% <= 49.119 milliseconds (cumulative count 9376)
+94.890% <= 50.111 milliseconds (cumulative count 9489)
+95.860% <= 51.103 milliseconds (cumulative count 9586)
+96.480% <= 52.127 milliseconds (cumulative count 9648)
+96.940% <= 53.119 milliseconds (cumulative count 9694)
+97.300% <= 54.111 milliseconds (cumulative count 9730)
+97.580% <= 55.103 milliseconds (cumulative count 9758)
+97.890% <= 56.127 milliseconds (cumulative count 9789)
+98.010% <= 57.119 milliseconds (cumulative count 9801)
+98.170% <= 58.111 milliseconds (cumulative count 9817)
+98.400% <= 59.103 milliseconds (cumulative count 9840)
+98.810% <= 60.127 milliseconds (cumulative count 9881)
+98.980% <= 61.119 milliseconds (cumulative count 9898)
+99.100% <= 62.111 milliseconds (cumulative count 9910)
+99.230% <= 63.103 milliseconds (cumulative count 9923)
+99.440% <= 64.127 milliseconds (cumulative count 9944)
+99.510% <= 65.119 milliseconds (cumulative count 9951)
+99.550% <= 66.111 milliseconds (cumulative count 9955)
+99.680% <= 67.135 milliseconds (cumulative count 9968)
+99.750% <= 68.159 milliseconds (cumulative count 9975)
+99.790% <= 69.119 milliseconds (cumulative count 9979)
+99.800% <= 70.143 milliseconds (cumulative count 9980)
+99.820% <= 71.103 milliseconds (cumulative count 9982)
+99.850% <= 73.151 milliseconds (cumulative count 9985)
+99.870% <= 74.111 milliseconds (cumulative count 9987)
+99.880% <= 75.135 milliseconds (cumulative count 9988)
+99.910% <= 76.159 milliseconds (cumulative count 9991)
+99.920% <= 77.119 milliseconds (cumulative count 9992)
+99.930% <= 79.103 milliseconds (cumulative count 9993)
+99.940% <= 88.127 milliseconds (cumulative count 9994)
+99.950% <= 90.111 milliseconds (cumulative count 9995)
+99.960% <= 93.119 milliseconds (cumulative count 9996)
+99.970% <= 95.103 milliseconds (cumulative count 9997)
+99.980% <= 98.111 milliseconds (cumulative count 9998)
+99.990% <= 100.159 milliseconds (cumulative count 9999)
+100.000% <= 103.103 milliseconds (cumulative count 10000)
+
+Summary:
+  throughput summary: 400.08 requests per second
+  latency summary (msec):
+          avg       min       p50       p95       p99       max
+       26.167     8.728    19.535    50.239    61.215   102.207
+ INCR: rps=0.0 (overall: 0.0) avg_msec=-nan (overall: -nan)                                                           INCR: rps=376.8 (overall: 341.9) avg_msec=29.517 (overall: 29.517)                                                                   INCR: rps=328.7 (overall: 335.5) avg_msec=33.694 (overall: 31.482)                                                                   INCR: rps=382.2 (overall: 349.6) avg_msec=28.882 (overall: 30.626)                                                                   INCR: rps=326.9 (overall: 344.3) avg_msec=30.891 (overall: 30.685)                                                                   INCR: rps=368.2 (overall: 348.8) avg_msec=30.180 (overall: 30.585)                                                                   INCR: rps=320.0 (overall: 343.3) avg_msec=29.528 (overall: 30.397)                                                                   INCR: rps=219.0 (overall: 323.9) avg_msec=54.255 (overall: 32.914)                                                                   INCR: rps=354.9 (overall: 327.9) avg_msec=29.786 (overall: 32.485)                                                                   INCR: rps=427.1 (overall: 339.1) avg_msec=25.266 (overall: 31.456)                                                                   INCR: rps=255.9 (overall: 330.6) avg_msec=40.200 (overall: 32.148)                                                                   INCR: rps=296.4 (overall: 327.3) avg_msec=35.650 (overall: 32.452)                                                                   INCR: rps=438.5 (overall: 335.6) avg_msec=26.704 (overall: 31.889)                                                                   INCR: rps=444.9 (overall: 343.3) avg_msec=24.056 (overall: 31.174)                                                                   INCR: rps=413.9 (overall: 348.1) avg_msec=22.235 (overall: 30.450)                                                                   INCR: rps=471.3 (overall: 355.7) avg_msec=24.376 (overall: 29.958)                                                                   INCR: rps=435.6 (overall: 360.3) avg_msec=23.986 (overall: 29.537)                                                                   INCR: rps=454.9 (overall: 365.8) avg_msec=21.739 (overall: 28.979)                                                                   INCR: rps=490.3 (overall: 372.1) avg_msec=23.670 (overall: 28.624)                                                                   INCR: rps=399.2 (overall: 373.4) avg_msec=25.016 (overall: 28.437)                                                                   INCR: rps=476.6 (overall: 378.1) avg_msec=23.366 (overall: 28.144)                                                                   INCR: rps=330.8 (overall: 376.0) avg_msec=32.280 (overall: 28.308)                                                                   INCR: rps=414.3 (overall: 377.8) avg_msec=22.791 (overall: 28.031)                                                                   INCR: rps=353.5 (overall: 376.6) avg_msec=29.467 (overall: 28.093)                                                                   INCR: rps=389.8 (overall: 377.2) avg_msec=26.708 (overall: 28.030)                                                                   INCR: rps=441.9 (overall: 379.6) avg_msec=24.896 (overall: 27.895)                                                                   INCR: rps=437.7 (overall: 381.7) avg_msec=23.768 (overall: 27.722)                                                                   INCR: rps=408.3 (overall: 382.8) avg_msec=27.294 (overall: 27.705)                                                                   INCR: rps=374.2 (overall: 382.4) avg_msec=25.985 (overall: 27.640)                                                                   INCR: rps=386.4 (overall: 382.6) avg_msec=27.525 (overall: 27.636)                                                                   INCR: rps=480.9 (overall: 385.6) avg_msec=23.678 (overall: 27.481)                                                                   INCR: rps=433.5 (overall: 387.1) avg_msec=23.600 (overall: 27.349)                                                                   INCR: rps=434.5 (overall: 388.5) avg_msec=21.467 (overall: 27.152)                                                                   INCR: rps=475.1 (overall: 391.0) avg_msec=24.768 (overall: 27.070)                                                                   INCR: rps=409.3 (overall: 391.5) avg_msec=25.033 (overall: 27.011)                                                                   INCR: rps=454.2 (overall: 393.4) avg_msec=22.381 (overall: 26.849)                                                                   INCR: rps=369.9 (overall: 392.7) avg_msec=28.926 (overall: 26.906)                                                                   INCR: rps=476.7 (overall: 394.8) avg_msec=23.756 (overall: 26.811)                                                                   INCR: rps=337.2 (overall: 393.4) avg_msec=31.208 (overall: 26.903)                                                                   INCR: rps=421.8 (overall: 394.2) avg_msec=22.534 (overall: 26.776)                                                                   INCR: rps=335.6 (overall: 392.6) avg_msec=28.273 (overall: 26.809)                                                                   INCR: rps=377.0 (overall: 392.2) avg_msec=29.861 (overall: 26.888)                                                                   INCR: rps=507.5 (overall: 394.9) avg_msec=22.604 (overall: 26.762)                                                                   INCR: rps=394.6 (overall: 394.8) avg_msec=27.330 (overall: 26.775)                                                                   INCR: rps=386.3 (overall: 394.7) avg_msec=25.346 (overall: 26.743)                                                                   INCR: rps=376.0 (overall: 394.3) avg_msec=30.612 (overall: 26.819)                                                                   INCR: rps=417.0 (overall: 394.7) avg_msec=25.997 (overall: 26.802)                                                                   INCR: rps=436.0 (overall: 395.6) avg_msec=23.355 (overall: 26.718)                                                                   INCR: rps=441.9 (overall: 396.5) avg_msec=25.136 (overall: 26.683)                                                                   INCR: rps=402.8 (overall: 396.7) avg_msec=25.489 (overall: 26.658)                                                                   INCR: rps=396.2 (overall: 396.7) avg_msec=25.670 (overall: 26.639)                                                                   INCR: rps=413.4 (overall: 397.0) avg_msec=24.002 (overall: 26.584)                                                                   INCR: rps=438.2 (overall: 397.8) avg_msec=26.528 (overall: 26.583)                                                                   INCR: rps=320.9 (overall: 396.4) avg_msec=31.329 (overall: 26.653)                                                                   INCR: rps=376.3 (overall: 396.0) avg_msec=27.000 (overall: 26.659)                                                                   INCR: rps=436.6 (overall: 396.7) avg_msec=22.839 (overall: 26.581)                                                                   INCR: rps=474.9 (overall: 398.1) avg_msec=24.480 (overall: 26.539)                                                                   INCR: rps=405.3 (overall: 398.2) avg_msec=24.526 (overall: 26.504)                                                                   INCR: rps=428.1 (overall: 398.7) avg_msec=24.604 (overall: 26.467)                                                                   INCR: rps=330.8 (overall: 397.6) avg_msec=30.713 (overall: 26.524)                                                                   INCR: rps=369.7 (overall: 397.2) avg_msec=28.663 (overall: 26.558)                                                                   INCR: rps=332.0 (overall: 396.2) avg_msec=30.883 (overall: 26.613)                                                                   INCR: rps=492.2 (overall: 397.6) avg_msec=23.522 (overall: 26.556)                                                                   INCR: rps=418.0 (overall: 397.9) avg_msec=24.378 (overall: 26.522)                                                                   INCR: rps=395.0 (overall: 397.8) avg_msec=25.168 (overall: 26.501)                                                                   INCR: rps=436.1 (overall: 398.4) avg_msec=25.701 (overall: 26.488)                                                                   INCR: rps=399.3 (overall: 398.4) avg_msec=25.817 (overall: 26.477)                                                                   INCR: rps=318.5 (overall: 397.3) avg_msec=32.441 (overall: 26.547)                                                                   INCR: rps=386.0 (overall: 397.1) avg_msec=24.806 (overall: 26.523)                                                                   INCR: rps=411.5 (overall: 397.3) avg_msec=29.347 (overall: 26.563)                                                                   INCR: rps=354.2 (overall: 396.7) avg_msec=28.819 (overall: 26.591)                                                                   INCR: rps=370.2 (overall: 396.3) avg_msec=27.543 (overall: 26.604)                                                                   INCR: rps=368.6 (overall: 395.9) avg_msec=28.943 (overall: 26.632)                                                                   INCR: rps=393.1 (overall: 395.9) avg_msec=26.444 (overall: 26.629)                                                                   INCR: rps=399.2 (overall: 395.9) avg_msec=27.056 (overall: 26.635)                                                                   INCR: rps=297.6 (overall: 394.6) avg_msec=34.609 (overall: 26.719)                                                                   INCR: rps=440.2 (overall: 395.1) avg_msec=25.778 (overall: 26.706)                                                                   INCR: rps=338.5 (overall: 394.4) avg_msec=31.392 (overall: 26.755)                                                                   INCR: rps=382.4 (overall: 394.3) avg_msec=25.112 (overall: 26.735)                                                                   INCR: rps=438.2 (overall: 394.8) avg_msec=26.927 (overall: 26.737)                                                                   INCR: rps=426.4 (overall: 395.2) avg_msec=23.243 (overall: 26.692)                                                                   INCR: rps=459.6 (overall: 396.0) avg_msec=21.264 (overall: 26.615)                                                                   INCR: rps=490.6 (overall: 397.1) avg_msec=22.636 (overall: 26.557)                                                                   INCR: rps=457.6 (overall: 397.8) avg_msec=24.371 (overall: 26.527)                                                                   INCR: rps=334.6 (overall: 397.1) avg_msec=30.740 (overall: 26.568)                                                                   INCR: rps=421.8 (overall: 397.4) avg_msec=24.556 (overall: 26.541)                                                                   INCR: rps=467.9 (overall: 398.2) avg_msec=23.193 (overall: 26.497)                                                                   INCR: rps=436.8 (overall: 398.6) avg_msec=23.662 (overall: 26.463)                                                                   INCR: rps=455.2 (overall: 399.3) avg_msec=22.549 (overall: 26.410)                                                                   INCR: rps=456.1 (overall: 400.0) avg_msec=23.210 (overall: 26.365)                                                                   INCR: rps=432.5 (overall: 400.4) avg_msec=22.117 (overall: 26.312)                                                                   ====== INCR ======
+  10000 requests completed in 24.97 seconds
+  20 parallel clients
+  3 bytes payload
+  keep alive: 1
+  host configuration "save": 3600 1 300 100 60 10000
+  host configuration "appendonly": no
+  multi-thread: no
+
+Latency by percentile distribution:
+0.000% <= 7.279 milliseconds (cumulative count 1)
+50.000% <= 19.231 milliseconds (cumulative count 5001)
+75.000% <= 39.007 milliseconds (cumulative count 7503)
+87.500% <= 44.991 milliseconds (cumulative count 8755)
+93.750% <= 49.759 milliseconds (cumulative count 9375)
+96.875% <= 53.567 milliseconds (cumulative count 9688)
+98.438% <= 61.375 milliseconds (cumulative count 9844)
+99.219% <= 69.823 milliseconds (cumulative count 9922)
+99.609% <= 75.391 milliseconds (cumulative count 9961)
+99.805% <= 80.319 milliseconds (cumulative count 9981)
+99.902% <= 95.423 milliseconds (cumulative count 9991)
+99.951% <= 114.239 milliseconds (cumulative count 9996)
+99.976% <= 118.783 milliseconds (cumulative count 10000)
+100.000% <= 118.783 milliseconds (cumulative count 10000)
+
+Cumulative distribution of latencies:
+0.000% <= 0.103 milliseconds (cumulative count 0)
+0.010% <= 8.103 milliseconds (cumulative count 1)
+0.020% <= 9.103 milliseconds (cumulative count 2)
+0.040% <= 10.103 milliseconds (cumulative count 4)
+0.050% <= 11.103 milliseconds (cumulative count 5)
+0.060% <= 12.103 milliseconds (cumulative count 6)
+0.090% <= 13.103 milliseconds (cumulative count 9)
+0.420% <= 14.103 milliseconds (cumulative count 42)
+3.870% <= 15.103 milliseconds (cumulative count 387)
+14.100% <= 16.103 milliseconds (cumulative count 1410)
+28.530% <= 17.103 milliseconds (cumulative count 2853)
+40.890% <= 18.111 milliseconds (cumulative count 4089)
+49.260% <= 19.103 milliseconds (cumulative count 4926)
+54.310% <= 20.111 milliseconds (cumulative count 5431)
+57.820% <= 21.103 milliseconds (cumulative count 5782)
+60.900% <= 22.111 milliseconds (cumulative count 6090)
+63.440% <= 23.103 milliseconds (cumulative count 6344)
+65.600% <= 24.111 milliseconds (cumulative count 6560)
+67.520% <= 25.103 milliseconds (cumulative count 6752)
+69.140% <= 26.111 milliseconds (cumulative count 6914)
+70.140% <= 27.103 milliseconds (cumulative count 7014)
+70.860% <= 28.111 milliseconds (cumulative count 7086)
+71.420% <= 29.103 milliseconds (cumulative count 7142)
+71.910% <= 30.111 milliseconds (cumulative count 7191)
+72.340% <= 31.103 milliseconds (cumulative count 7234)
+72.600% <= 32.111 milliseconds (cumulative count 7260)
+72.750% <= 33.119 milliseconds (cumulative count 7275)
+72.910% <= 34.111 milliseconds (cumulative count 7291)
+73.010% <= 35.103 milliseconds (cumulative count 7301)
+73.140% <= 36.127 milliseconds (cumulative count 7314)
+73.410% <= 37.119 milliseconds (cumulative count 7341)
+74.010% <= 38.111 milliseconds (cumulative count 7401)
+75.170% <= 39.103 milliseconds (cumulative count 7517)
+76.990% <= 40.127 milliseconds (cumulative count 7699)
+79.260% <= 41.119 milliseconds (cumulative count 7926)
+81.440% <= 42.111 milliseconds (cumulative count 8144)
+83.960% <= 43.103 milliseconds (cumulative count 8396)
+86.070% <= 44.127 milliseconds (cumulative count 8607)
+87.790% <= 45.119 milliseconds (cumulative count 8779)
+89.440% <= 46.111 milliseconds (cumulative count 8944)
+91.000% <= 47.103 milliseconds (cumulative count 9100)
+92.370% <= 48.127 milliseconds (cumulative count 9237)
+93.220% <= 49.119 milliseconds (cumulative count 9322)
+93.980% <= 50.111 milliseconds (cumulative count 9398)
+94.850% <= 51.103 milliseconds (cumulative count 9485)
+96.020% <= 52.127 milliseconds (cumulative count 9602)
+96.650% <= 53.119 milliseconds (cumulative count 9665)
+97.020% <= 54.111 milliseconds (cumulative count 9702)
+97.290% <= 55.103 milliseconds (cumulative count 9729)
+97.570% <= 56.127 milliseconds (cumulative count 9757)
+97.850% <= 57.119 milliseconds (cumulative count 9785)
+97.960% <= 58.111 milliseconds (cumulative count 9796)
+98.060% <= 59.103 milliseconds (cumulative count 9806)
+98.180% <= 60.127 milliseconds (cumulative count 9818)
+98.390% <= 61.119 milliseconds (cumulative count 9839)
+98.510% <= 62.111 milliseconds (cumulative count 9851)
+98.550% <= 63.103 milliseconds (cumulative count 9855)
+98.650% <= 64.127 milliseconds (cumulative count 9865)
+98.740% <= 65.119 milliseconds (cumulative count 9874)
+98.830% <= 66.111 milliseconds (cumulative count 9883)
+98.880% <= 67.135 milliseconds (cumulative count 9888)
+98.970% <= 68.159 milliseconds (cumulative count 9897)
+99.100% <= 69.119 milliseconds (cumulative count 9910)
+99.280% <= 70.143 milliseconds (cumulative count 9928)
+99.350% <= 71.103 milliseconds (cumulative count 9935)
+99.420% <= 72.127 milliseconds (cumulative count 9942)
+99.480% <= 73.151 milliseconds (cumulative count 9948)
+99.540% <= 74.111 milliseconds (cumulative count 9954)
+99.600% <= 75.135 milliseconds (cumulative count 9960)
+99.660% <= 76.159 milliseconds (cumulative count 9966)
+99.710% <= 77.119 milliseconds (cumulative count 9971)
+99.780% <= 78.143 milliseconds (cumulative count 9978)
+99.790% <= 79.103 milliseconds (cumulative count 9979)
+99.800% <= 80.127 milliseconds (cumulative count 9980)
+99.820% <= 81.151 milliseconds (cumulative count 9982)
+99.860% <= 82.111 milliseconds (cumulative count 9986)
+99.880% <= 83.135 milliseconds (cumulative count 9988)
+99.890% <= 87.103 milliseconds (cumulative count 9989)
+99.900% <= 88.127 milliseconds (cumulative count 9990)
+99.910% <= 96.127 milliseconds (cumulative count 9991)
+99.920% <= 101.119 milliseconds (cumulative count 9992)
+99.930% <= 105.151 milliseconds (cumulative count 9993)
+99.940% <= 107.135 milliseconds (cumulative count 9994)
+99.950% <= 112.127 milliseconds (cumulative count 9995)
+99.960% <= 115.135 milliseconds (cumulative count 9996)
+99.970% <= 118.143 milliseconds (cumulative count 9997)
+100.000% <= 119.103 milliseconds (cumulative count 10000)
+
+Summary:
+  throughput summary: 400.43 requests per second
+  latency summary (msec):
+          avg       min       p50       p95       p99       max
+       26.340     7.272    19.231    51.231    68.543   118.783
+ LPUSH: rps=0.0 (overall: 0.0) avg_msec=-nan (overall: -nan)                                                            LPUSH: rps=469.2 (overall: 398.7) avg_msec=25.682 (overall: 25.682)                                                                    LPUSH: rps=426.2 (overall: 412.3) avg_msec=25.887 (overall: 25.787)                                                                    LPUSH: rps=366.8 (overall: 398.6) avg_msec=28.830 (overall: 26.627)                                                                    LPUSH: rps=404.2 (overall: 400.0) avg_msec=22.516 (overall: 25.590)                                                                    LPUSH: rps=440.6 (overall: 407.5) avg_msec=25.732 (overall: 25.619)                                                                    LPUSH: rps=282.4 (overall: 387.9) avg_msec=35.578 (overall: 26.754)                                                                    LPUSH: rps=396.3 (overall: 389.1) avg_msec=24.169 (overall: 26.388)                                                                    LPUSH: rps=437.5 (overall: 395.6) avg_msec=23.106 (overall: 25.897)                                                                    LPUSH: rps=250.0 (overall: 380.5) avg_msec=48.955 (overall: 27.468)                                                                    LPUSH: rps=370.2 (overall: 379.6) avg_msec=28.137 (overall: 27.530)                                                                    LPUSH: rps=427.1 (overall: 384.0) avg_msec=23.410 (overall: 27.098)                                                                    LPUSH: rps=408.3 (overall: 386.1) avg_msec=25.637 (overall: 26.965)                                                                    LPUSH: rps=454.9 (overall: 391.0) avg_msec=25.599 (overall: 26.852)                                                                    LPUSH: rps=391.0 (overall: 391.0) avg_msec=27.809 (overall: 26.918)                                                                    LPUSH: rps=427.1 (overall: 393.5) avg_msec=23.588 (overall: 26.668)                                                                    LPUSH: rps=471.5 (overall: 398.1) avg_msec=23.054 (overall: 26.413)                                                                    LPUSH: rps=411.3 (overall: 398.9) avg_msec=25.993 (overall: 26.387)                                                                    LPUSH: rps=449.6 (overall: 401.6) avg_msec=22.674 (overall: 26.171)                                                                    LPUSH: rps=423.2 (overall: 402.8) avg_msec=23.654 (overall: 26.023)                                                                    LPUSH: rps=438.9 (overall: 404.5) avg_msec=25.339 (overall: 25.988)                                                                    LPUSH: rps=388.9 (overall: 403.8) avg_msec=26.589 (overall: 26.015)                                                                    LPUSH: rps=354.8 (overall: 401.5) avg_msec=27.236 (overall: 26.065)                                                                    LPUSH: rps=286.7 (overall: 396.2) avg_msec=32.949 (overall: 26.294)                                                                    LPUSH: rps=313.1 (overall: 392.3) avg_msec=33.124 (overall: 26.550)                                                                    LPUSH: rps=482.4 (overall: 395.6) avg_msec=22.675 (overall: 26.376)                                                                    LPUSH: rps=442.1 (overall: 397.5) avg_msec=24.314 (overall: 26.285)                                                                    LPUSH: rps=391.1 (overall: 397.2) avg_msec=26.385 (overall: 26.289)                                                                    LPUSH: rps=402.8 (overall: 397.4) avg_msec=24.640 (overall: 26.228)                                                                    LPUSH: rps=449.0 (overall: 399.3) avg_msec=22.506 (overall: 26.075)                                                                    LPUSH: rps=346.8 (overall: 397.5) avg_msec=27.541 (overall: 26.121)                                                                    LPUSH: rps=337.0 (overall: 395.6) avg_msec=42.170 (overall: 26.549)                                                                    LPUSH: rps=289.6 (overall: 392.5) avg_msec=33.460 (overall: 26.698)                                                                    LPUSH: rps=405.1 (overall: 392.9) avg_msec=22.870 (overall: 26.579)                                                                    LPUSH: rps=475.3 (overall: 395.2) avg_msec=25.775 (overall: 26.552)                                                                    LPUSH: rps=405.4 (overall: 395.4) avg_msec=25.574 (overall: 26.526)                                                                    LPUSH: rps=370.6 (overall: 394.7) avg_msec=26.658 (overall: 26.529)                                                                    LPUSH: rps=425.4 (overall: 395.5) avg_msec=25.357 (overall: 26.496)                                                                    LPUSH: rps=426.6 (overall: 396.4) avg_msec=24.381 (overall: 26.433)                                                                    LPUSH: rps=279.1 (overall: 393.6) avg_msec=33.743 (overall: 26.557)                                                                    LPUSH: rps=318.8 (overall: 391.7) avg_msec=31.059 (overall: 26.648)                                                                    LPUSH: rps=365.4 (overall: 391.1) avg_msec=31.465 (overall: 26.752)                                                                    LPUSH: rps=403.0 (overall: 391.4) avg_msec=25.857 (overall: 26.731)                                                                    LPUSH: rps=413.7 (overall: 391.9) avg_msec=23.089 (overall: 26.641)                                                                    LPUSH: rps=503.7 (overall: 394.4) avg_msec=22.589 (overall: 26.526)                                                                    LPUSH: rps=424.2 (overall: 395.0) avg_msec=25.268 (overall: 26.497)                                                                    LPUSH: rps=322.0 (overall: 393.3) avg_msec=31.721 (overall: 26.597)                                                                    LPUSH: rps=398.6 (overall: 393.4) avg_msec=24.917 (overall: 26.559)                                                                    LPUSH: rps=413.3 (overall: 393.9) avg_msec=25.093 (overall: 26.525)                                                                    LPUSH: rps=421.4 (overall: 394.5) avg_msec=25.315 (overall: 26.496)                                                                    LPUSH: rps=395.2 (overall: 394.5) avg_msec=25.494 (overall: 26.475)                                                                    LPUSH: rps=509.5 (overall: 396.6) avg_msec=22.642 (overall: 26.383)                                                                    LPUSH: rps=400.0 (overall: 396.7) avg_msec=26.310 (overall: 26.382)                                                                    LPUSH: rps=358.4 (overall: 395.9) avg_msec=28.010 (overall: 26.411)                                                                    LPUSH: rps=410.2 (overall: 396.2) avg_msec=25.974 (overall: 26.404)                                                                    LPUSH: rps=373.5 (overall: 395.8) avg_msec=28.245 (overall: 26.433)                                                                    LPUSH: rps=398.6 (overall: 395.9) avg_msec=25.312 (overall: 26.412)                                                                    LPUSH: rps=429.7 (overall: 396.4) avg_msec=25.609 (overall: 26.398)                                                                    LPUSH: rps=313.8 (overall: 394.7) avg_msec=31.761 (overall: 26.488)                                                                    LPUSH: rps=329.9 (overall: 393.5) avg_msec=29.842 (overall: 26.538)                                                                    LPUSH: rps=335.9 (overall: 392.6) avg_msec=34.348 (overall: 26.643)                                                                    LPUSH: rps=385.2 (overall: 392.5) avg_msec=27.389 (overall: 26.655)                                                                    LPUSH: rps=340.6 (overall: 391.7) avg_msec=29.100 (overall: 26.689)                                                                    LPUSH: rps=376.7 (overall: 391.4) avg_msec=27.133 (overall: 26.696)                                                                    LPUSH: rps=469.9 (overall: 392.6) avg_msec=26.398 (overall: 26.691)                                                                    LPUSH: rps=432.5 (overall: 393.2) avg_msec=24.501 (overall: 26.652)                                                                    LPUSH: rps=438.5 (overall: 393.9) avg_msec=24.869 (overall: 26.624)                                                                    LPUSH: rps=347.7 (overall: 393.2) avg_msec=27.491 (overall: 26.635)                                                                    LPUSH: rps=476.6 (overall: 394.3) avg_msec=23.315 (overall: 26.581)                                                                    LPUSH: rps=359.8 (overall: 393.8) avg_msec=27.937 (overall: 26.598)                                                                    LPUSH: rps=356.9 (overall: 393.3) avg_msec=28.604 (overall: 26.626)                                                                    LPUSH: rps=462.1 (overall: 394.3) avg_msec=22.924 (overall: 26.562)                                                                    LPUSH: rps=445.3 (overall: 394.9) avg_msec=25.603 (overall: 26.548)                                                                    LPUSH: rps=330.8 (overall: 394.1) avg_msec=30.697 (overall: 26.593)                                                                    LPUSH: rps=435.1 (overall: 394.7) avg_msec=22.426 (overall: 26.529)                                                                    LPUSH: rps=453.9 (overall: 395.4) avg_msec=25.292 (overall: 26.511)                                                                    LPUSH: rps=394.7 (overall: 395.4) avg_msec=26.970 (overall: 26.517)                                                                    LPUSH: rps=378.2 (overall: 395.2) avg_msec=26.694 (overall: 26.519)                                                                    LPUSH: rps=490.2 (overall: 396.3) avg_msec=21.450 (overall: 26.445)                                                                    LPUSH: rps=400.7 (overall: 396.4) avg_msec=26.824 (overall: 26.450)                                                                    LPUSH: rps=411.8 (overall: 396.6) avg_msec=25.177 (overall: 26.435)                                                                    LPUSH: rps=354.5 (overall: 396.0) avg_msec=26.743 (overall: 26.438)                                                                    LPUSH: rps=323.2 (overall: 395.1) avg_msec=35.217 (overall: 26.532)                                                                    LPUSH: rps=386.4 (overall: 394.9) avg_msec=26.007 (overall: 26.526)                                                                    LPUSH: rps=372.6 (overall: 394.7) avg_msec=30.028 (overall: 26.563)                                                                    LPUSH: rps=376.0 (overall: 394.5) avg_msec=27.110 (overall: 26.569)                                                                    LPUSH: rps=409.4 (overall: 394.7) avg_msec=22.476 (overall: 26.520)                                                                    LPUSH: rps=462.7 (overall: 395.4) avg_msec=25.868 (overall: 26.511)                                                                    LPUSH: rps=403.0 (overall: 395.5) avg_msec=25.819 (overall: 26.503)                                                                    LPUSH: rps=419.7 (overall: 395.8) avg_msec=23.208 (overall: 26.464)                                                                    LPUSH: rps=480.8 (overall: 396.7) avg_msec=23.758 (overall: 26.430)                                                                    LPUSH: rps=406.1 (overall: 396.8) avg_msec=25.796 (overall: 26.423)                                                                    ====== LPUSH ======
+  10000 requests completed in 25.19 seconds
+  20 parallel clients
+  3 bytes payload
+  keep alive: 1
+  host configuration "save": 3600 1 300 100 60 10000
+  host configuration "appendonly": no
+  multi-thread: no
+
+Latency by percentile distribution:
+0.000% <= 9.823 milliseconds (cumulative count 1)
+50.000% <= 18.943 milliseconds (cumulative count 5005)
+75.000% <= 39.103 milliseconds (cumulative count 7500)
+87.500% <= 45.887 milliseconds (cumulative count 8757)
+93.750% <= 50.527 milliseconds (cumulative count 9376)
+96.875% <= 55.039 milliseconds (cumulative count 9689)
+98.438% <= 61.023 milliseconds (cumulative count 9844)
+99.219% <= 67.071 milliseconds (cumulative count 9923)
+99.609% <= 72.127 milliseconds (cumulative count 9961)
+99.805% <= 77.567 milliseconds (cumulative count 9981)
+99.902% <= 80.255 milliseconds (cumulative count 9991)
+99.951% <= 82.943 milliseconds (cumulative count 9996)
+99.976% <= 83.647 milliseconds (cumulative count 9998)
+99.988% <= 87.103 milliseconds (cumulative count 9999)
+99.994% <= 98.687 milliseconds (cumulative count 10000)
+100.000% <= 98.687 milliseconds (cumulative count 10000)
+
+Cumulative distribution of latencies:
+0.000% <= 0.103 milliseconds (cumulative count 0)
+0.010% <= 10.103 milliseconds (cumulative count 1)
+0.020% <= 11.103 milliseconds (cumulative count 2)
+0.030% <= 12.103 milliseconds (cumulative count 3)
+0.040% <= 13.103 milliseconds (cumulative count 4)
+0.220% <= 14.103 milliseconds (cumulative count 22)
+2.840% <= 15.103 milliseconds (cumulative count 284)
+12.850% <= 16.103 milliseconds (cumulative count 1285)
+27.390% <= 17.103 milliseconds (cumulative count 2739)
+41.360% <= 18.111 milliseconds (cumulative count 4136)
+51.080% <= 19.103 milliseconds (cumulative count 5108)
+56.370% <= 20.111 milliseconds (cumulative count 5637)
+59.030% <= 21.103 milliseconds (cumulative count 5903)
+61.660% <= 22.111 milliseconds (cumulative count 6166)
+63.960% <= 23.103 milliseconds (cumulative count 6396)
+65.930% <= 24.111 milliseconds (cumulative count 6593)
+67.810% <= 25.103 milliseconds (cumulative count 6781)
+69.280% <= 26.111 milliseconds (cumulative count 6928)
+70.520% <= 27.103 milliseconds (cumulative count 7052)
+71.470% <= 28.111 milliseconds (cumulative count 7147)
+72.030% <= 29.103 milliseconds (cumulative count 7203)
+72.450% <= 30.111 milliseconds (cumulative count 7245)
+72.680% <= 31.103 milliseconds (cumulative count 7268)
+72.830% <= 32.111 milliseconds (cumulative count 7283)
+73.050% <= 33.119 milliseconds (cumulative count 7305)
+73.240% <= 34.111 milliseconds (cumulative count 7324)
+73.420% <= 35.103 milliseconds (cumulative count 7342)
+73.570% <= 36.127 milliseconds (cumulative count 7357)
+73.840% <= 37.119 milliseconds (cumulative count 7384)
+74.280% <= 38.111 milliseconds (cumulative count 7428)
+75.000% <= 39.103 milliseconds (cumulative count 7500)
+76.040% <= 40.127 milliseconds (cumulative count 7604)
+77.400% <= 41.119 milliseconds (cumulative count 7740)
+79.030% <= 42.111 milliseconds (cumulative count 7903)
+81.160% <= 43.103 milliseconds (cumulative count 8116)
+83.510% <= 44.127 milliseconds (cumulative count 8351)
+86.000% <= 45.119 milliseconds (cumulative count 8600)
+88.050% <= 46.111 milliseconds (cumulative count 8805)
+89.780% <= 47.103 milliseconds (cumulative count 8978)
+91.090% <= 48.127 milliseconds (cumulative count 9109)
+92.350% <= 49.119 milliseconds (cumulative count 9235)
+93.440% <= 50.111 milliseconds (cumulative count 9344)
+94.290% <= 51.103 milliseconds (cumulative count 9429)
+95.100% <= 52.127 milliseconds (cumulative count 9510)
+95.760% <= 53.119 milliseconds (cumulative count 9576)
+96.400% <= 54.111 milliseconds (cumulative count 9640)
+96.910% <= 55.103 milliseconds (cumulative count 9691)
+97.360% <= 56.127 milliseconds (cumulative count 9736)
+97.690% <= 57.119 milliseconds (cumulative count 9769)
+97.990% <= 58.111 milliseconds (cumulative count 9799)
+98.170% <= 59.103 milliseconds (cumulative count 9817)
+98.330% <= 60.127 milliseconds (cumulative count 9833)
+98.460% <= 61.119 milliseconds (cumulative count 9846)
+98.590% <= 62.111 milliseconds (cumulative count 9859)
+98.770% <= 63.103 milliseconds (cumulative count 9877)
+98.820% <= 64.127 milliseconds (cumulative count 9882)
+98.930% <= 65.119 milliseconds (cumulative count 9893)
+99.090% <= 66.111 milliseconds (cumulative count 9909)
+99.240% <= 67.135 milliseconds (cumulative count 9924)
+99.400% <= 68.159 milliseconds (cumulative count 9940)
+99.450% <= 69.119 milliseconds (cumulative count 9945)
+99.530% <= 70.143 milliseconds (cumulative count 9953)
+99.580% <= 71.103 milliseconds (cumulative count 9958)
+99.610% <= 72.127 milliseconds (cumulative count 9961)
+99.670% <= 73.151 milliseconds (cumulative count 9967)
+99.690% <= 74.111 milliseconds (cumulative count 9969)
+99.720% <= 75.135 milliseconds (cumulative count 9972)
+99.780% <= 76.159 milliseconds (cumulative count 9978)
+99.790% <= 77.119 milliseconds (cumulative count 9979)
+99.840% <= 78.143 milliseconds (cumulative count 9984)
+99.860% <= 79.103 milliseconds (cumulative count 9986)
+99.900% <= 80.127 milliseconds (cumulative count 9990)
+99.930% <= 81.151 milliseconds (cumulative count 9993)
+99.940% <= 82.111 milliseconds (cumulative count 9994)
+99.970% <= 83.135 milliseconds (cumulative count 9997)
+99.980% <= 84.159 milliseconds (cumulative count 9998)
+99.990% <= 87.103 milliseconds (cumulative count 9999)
+100.000% <= 99.135 milliseconds (cumulative count 10000)
+
+Summary:
+  throughput summary: 396.98 requests per second
+  latency summary (msec):
+          avg       min       p50       p95       p99       max
+       26.394     9.816    18.943    51.967    65.663    98.687
+ HSET: rps=49.0 (overall: 229.5) avg_msec=46.954 (overall: 46.954)                                                                  HSET: rps=399.2 (overall: 366.8) avg_msec=27.816 (overall: 30.106)                                                                   HSET: rps=359.6 (overall: 363.3) avg_msec=25.822 (overall: 28.080)                                                                   HSET: rps=319.5 (overall: 350.1) avg_msec=31.849 (overall: 29.123)                                                                   HSET: rps=371.0 (overall: 355.2) avg_msec=24.894 (overall: 28.045)                                                                   HSET: rps=480.9 (overall: 378.3) avg_msec=24.952 (overall: 27.321)                                                                   HSET: rps=393.1 (overall: 380.8) avg_msec=25.369 (overall: 26.980)                                                                   HSET: rps=392.6 (overall: 382.4) avg_msec=25.870 (overall: 26.825)                                                                   HSET: rps=184.7 (overall: 357.4) avg_msec=53.839 (overall: 28.590)                                                                   HSET: rps=191.6 (overall: 338.8) avg_msec=62.941 (overall: 30.772)                                                                   HSET: rps=298.9 (overall: 334.9) avg_msec=36.708 (overall: 31.297)                                                                   HSET: rps=429.1 (overall: 343.0) avg_msec=25.738 (overall: 30.696)                                                                   HSET: rps=395.4 (overall: 347.1) avg_msec=22.880 (overall: 30.001)                                                                   HSET: rps=321.2 (overall: 345.1) avg_msec=38.415 (overall: 30.590)                                                                   HSET: rps=316.4 (overall: 343.1) avg_msec=32.809 (overall: 30.734)                                                                   HSET: rps=440.6 (overall: 349.2) avg_msec=24.030 (overall: 30.205)                                                                   HSET: rps=471.6 (overall: 357.0) avg_msec=19.964 (overall: 29.350)                                                                   HSET: rps=259.9 (overall: 350.3) avg_msec=39.225 (overall: 29.850)                                                                   HSET: rps=187.7 (overall: 340.9) avg_msec=58.910 (overall: 30.773)                                                                   HSET: rps=280.1 (overall: 337.7) avg_msec=38.297 (overall: 31.101)                                                                   HSET: rps=317.2 (overall: 336.8) avg_msec=33.776 (overall: 31.221)                                                                   HSET: rps=117.6 (overall: 325.5) avg_msec=77.905 (overall: 32.091)                                                                   HSET: rps=359.8 (overall: 326.9) avg_msec=41.363 (overall: 32.526)                                                                   HSET: rps=377.2 (overall: 329.1) avg_msec=27.061 (overall: 32.254)                                                                   HSET: rps=321.8 (overall: 328.8) avg_msec=33.074 (overall: 32.288)                                                                   HSET: rps=398.5 (overall: 331.4) avg_msec=27.645 (overall: 32.077)                                                                   HSET: rps=397.3 (overall: 334.1) avg_msec=26.947 (overall: 31.834)                                                                   HSET: rps=399.2 (overall: 336.3) avg_msec=27.363 (overall: 31.650)                                                                   HSET: rps=272.1 (overall: 334.0) avg_msec=32.883 (overall: 31.686)                                                                   HSET: rps=300.3 (overall: 332.8) avg_msec=39.075 (overall: 31.926)                                                                   HSET: rps=372.5 (overall: 334.2) avg_msec=27.572 (overall: 31.750)                                                                   HSET: rps=328.2 (overall: 334.1) avg_msec=36.471 (overall: 31.888)                                                                   HSET: rps=365.2 (overall: 335.1) avg_msec=28.962 (overall: 31.784)                                                                   HSET: rps=413.1 (overall: 337.2) avg_msec=25.793 (overall: 31.580)                                                                   HSET: rps=430.1 (overall: 340.0) avg_msec=21.248 (overall: 31.189)                                                                   HSET: rps=445.3 (overall: 342.9) avg_msec=25.653 (overall: 30.995)                                                                   HSET: rps=427.0 (overall: 345.1) avg_msec=23.944 (overall: 30.765)                                                                   HSET: rps=334.5 (overall: 344.8) avg_msec=29.248 (overall: 30.725)                                                                   HSET: rps=463.7 (overall: 348.0) avg_msec=21.680 (overall: 30.399)                                                                   HSET: rps=376.4 (overall: 348.7) avg_msec=28.750 (overall: 30.356)                                                                   HSET: rps=352.1 (overall: 348.8) avg_msec=30.098 (overall: 30.350)                                                                   HSET: rps=359.4 (overall: 349.0) avg_msec=28.654 (overall: 30.307)                                                                   HSET: rps=475.1 (overall: 351.8) avg_msec=23.577 (overall: 30.105)                                                                   HSET: rps=398.5 (overall: 352.9) avg_msec=26.034 (overall: 30.001)                                                                   HSET: rps=419.1 (overall: 354.4) avg_msec=24.378 (overall: 29.854)                                                                   HSET: rps=437.5 (overall: 356.3) avg_msec=23.251 (overall: 29.668)                                                                   HSET: rps=496.3 (overall: 359.2) avg_msec=22.060 (overall: 29.449)                                                                   HSET: rps=455.3 (overall: 361.1) avg_msec=24.344 (overall: 29.323)                                                                   HSET: rps=449.6 (overall: 362.9) avg_msec=21.571 (overall: 29.123)                                                                   HSET: rps=476.7 (overall: 365.1) avg_msec=23.638 (overall: 28.987)                                                                   HSET: rps=428.6 (overall: 366.3) avg_msec=25.033 (overall: 28.899)                                                                   HSET: rps=406.3 (overall: 367.1) avg_msec=24.325 (overall: 28.796)                                                                   HSET: rps=509.5 (overall: 369.7) avg_msec=21.573 (overall: 28.615)                                                                   HSET: rps=442.9 (overall: 371.1) avg_msec=23.603 (overall: 28.501)                                                                   HSET: rps=432.8 (overall: 372.2) avg_msec=23.731 (overall: 28.402)                                                                   HSET: rps=459.2 (overall: 373.8) avg_msec=23.161 (overall: 28.279)                                                                   HSET: rps=389.8 (overall: 374.2) avg_msec=26.624 (overall: 28.246)                                                                   HSET: rps=455.3 (overall: 375.5) avg_msec=23.333 (overall: 28.149)                                                                   HSET: rps=352.3 (overall: 375.1) avg_msec=29.553 (overall: 28.171)                                                                   HSET: rps=333.3 (overall: 374.3) avg_msec=32.160 (overall: 28.234)                                                                   HSET: rps=418.4 (overall: 375.1) avg_msec=25.714 (overall: 28.184)                                                                   HSET: rps=480.6 (overall: 376.7) avg_msec=21.283 (overall: 28.050)                                                                   HSET: rps=403.4 (overall: 377.2) avg_msec=28.347 (overall: 28.056)                                                                   HSET: rps=370.7 (overall: 377.1) avg_msec=30.588 (overall: 28.093)                                                                   HSET: rps=423.2 (overall: 377.8) avg_msec=24.199 (overall: 28.021)                                                                   HSET: rps=438.9 (overall: 378.7) avg_msec=24.411 (overall: 27.960)                                                                   HSET: rps=444.8 (overall: 379.7) avg_msec=23.872 (overall: 27.887)                                                                   HSET: rps=393.3 (overall: 379.9) avg_msec=26.132 (overall: 27.861)                                                                   HSET: rps=422.7 (overall: 380.6) avg_msec=22.939 (overall: 27.777)                                                                   HSET: rps=431.5 (overall: 381.4) avg_msec=24.436 (overall: 27.719)                                                                   HSET: rps=471.3 (overall: 382.6) avg_msec=23.238 (overall: 27.645)                                                                   HSET: rps=407.0 (overall: 382.9) avg_msec=26.018 (overall: 27.622)                                                                   HSET: rps=453.0 (overall: 383.9) avg_msec=21.893 (overall: 27.522)                                                                   HSET: rps=369.7 (overall: 383.7) avg_msec=26.474 (overall: 27.507)                                                                   HSET: rps=507.6 (overall: 385.3) avg_msec=22.080 (overall: 27.416)                                                                   HSET: rps=376.5 (overall: 385.2) avg_msec=26.319 (overall: 27.403)                                                                   HSET: rps=419.5 (overall: 385.7) avg_msec=24.244 (overall: 27.354)                                                                   HSET: rps=445.3 (overall: 386.4) avg_msec=24.938 (overall: 27.321)                                                                   HSET: rps=450.0 (overall: 387.2) avg_msec=23.520 (overall: 27.264)                                                                   HSET: rps=413.3 (overall: 387.6) avg_msec=25.948 (overall: 27.246)                                                                   HSET: rps=442.1 (overall: 388.3) avg_msec=22.781 (overall: 27.181)                                                                   HSET: rps=488.8 (overall: 389.5) avg_msec=21.622 (overall: 27.098)                                                                   HSET: rps=475.5 (overall: 390.5) avg_msec=22.485 (overall: 27.027)                                                                   HSET: rps=429.7 (overall: 391.0) avg_msec=23.708 (overall: 26.985)                                                                   HSET: rps=438.2 (overall: 391.6) avg_msec=22.660 (overall: 26.927)                                                                   HSET: rps=427.0 (overall: 392.0) avg_msec=25.688 (overall: 26.911)                                                                   HSET: rps=439.8 (overall: 392.5) avg_msec=24.373 (overall: 26.880)                                                                   HSET: rps=449.3 (overall: 393.1) avg_msec=22.321 (overall: 26.820)                                                                   HSET: rps=367.3 (overall: 392.8) avg_msec=28.348 (overall: 26.837)                                                                   HSET: rps=489.0 (overall: 393.9) avg_msec=21.970 (overall: 26.771)                                                                   HSET: rps=469.0 (overall: 394.8) avg_msec=22.448 (overall: 26.711)                                                                   HSET: rps=431.2 (overall: 395.2) avg_msec=23.974 (overall: 26.679)                                                                   ====== HSET ======
+  10000 requests completed in 25.31 seconds
+  20 parallel clients
+  3 bytes payload
+  keep alive: 1
+  host configuration "save": 3600 1 300 100 60 10000
+  host configuration "appendonly": no
+  multi-thread: no
+
+Latency by percentile distribution:
+0.000% <= 7.519 milliseconds (cumulative count 1)
+50.000% <= 18.751 milliseconds (cumulative count 5009)
+75.000% <= 39.199 milliseconds (cumulative count 7501)
+87.500% <= 45.535 milliseconds (cumulative count 8750)
+93.750% <= 50.975 milliseconds (cumulative count 9377)
+96.875% <= 57.055 milliseconds (cumulative count 9688)
+98.438% <= 68.543 milliseconds (cumulative count 9844)
+99.219% <= 76.223 milliseconds (cumulative count 9922)
+99.609% <= 91.327 milliseconds (cumulative count 9961)
+99.805% <= 107.839 milliseconds (cumulative count 9981)
+99.902% <= 117.567 milliseconds (cumulative count 9991)
+99.951% <= 153.983 milliseconds (cumulative count 9996)
+99.976% <= 160.639 milliseconds (cumulative count 9998)
+99.988% <= 165.503 milliseconds (cumulative count 9999)
+99.994% <= 175.871 milliseconds (cumulative count 10000)
+100.000% <= 175.871 milliseconds (cumulative count 10000)
+
+Cumulative distribution of latencies:
+0.000% <= 0.103 milliseconds (cumulative count 0)
+0.020% <= 8.103 milliseconds (cumulative count 2)
+0.470% <= 14.103 milliseconds (cumulative count 47)
+5.380% <= 15.103 milliseconds (cumulative count 538)
+17.990% <= 16.103 milliseconds (cumulative count 1799)
+33.470% <= 17.103 milliseconds (cumulative count 3347)
+45.250% <= 18.111 milliseconds (cumulative count 4525)
+52.400% <= 19.103 milliseconds (cumulative count 5240)
+56.390% <= 20.111 milliseconds (cumulative count 5639)
+59.110% <= 21.103 milliseconds (cumulative count 5911)
+61.200% <= 22.111 milliseconds (cumulative count 6120)
+63.290% <= 23.103 milliseconds (cumulative count 6329)
+65.160% <= 24.111 milliseconds (cumulative count 6516)
+66.600% <= 25.103 milliseconds (cumulative count 6660)
+68.010% <= 26.111 milliseconds (cumulative count 6801)
+68.870% <= 27.103 milliseconds (cumulative count 6887)
+69.880% <= 28.111 milliseconds (cumulative count 6988)
+70.570% <= 29.103 milliseconds (cumulative count 7057)
+71.080% <= 30.111 milliseconds (cumulative count 7108)
+71.450% <= 31.103 milliseconds (cumulative count 7145)
+71.670% <= 32.111 milliseconds (cumulative count 7167)
+71.920% <= 33.119 milliseconds (cumulative count 7192)
+72.210% <= 34.111 milliseconds (cumulative count 7221)
+72.490% <= 35.103 milliseconds (cumulative count 7249)
+72.770% <= 36.127 milliseconds (cumulative count 7277)
+73.210% <= 37.119 milliseconds (cumulative count 7321)
+73.830% <= 38.111 milliseconds (cumulative count 7383)
+74.890% <= 39.103 milliseconds (cumulative count 7489)
+76.480% <= 40.127 milliseconds (cumulative count 7648)
+78.300% <= 41.119 milliseconds (cumulative count 7830)
+80.820% <= 42.111 milliseconds (cumulative count 8082)
+83.210% <= 43.103 milliseconds (cumulative count 8321)
+85.280% <= 44.127 milliseconds (cumulative count 8528)
+86.920% <= 45.119 milliseconds (cumulative count 8692)
+88.380% <= 46.111 milliseconds (cumulative count 8838)
+89.780% <= 47.103 milliseconds (cumulative count 8978)
+91.240% <= 48.127 milliseconds (cumulative count 9124)
+92.360% <= 49.119 milliseconds (cumulative count 9236)
+93.180% <= 50.111 milliseconds (cumulative count 9318)
+93.810% <= 51.103 milliseconds (cumulative count 9381)
+94.430% <= 52.127 milliseconds (cumulative count 9443)
+95.070% <= 53.119 milliseconds (cumulative count 9507)
+95.510% <= 54.111 milliseconds (cumulative count 9551)
+95.980% <= 55.103 milliseconds (cumulative count 9598)
+96.430% <= 56.127 milliseconds (cumulative count 9643)
+96.900% <= 57.119 milliseconds (cumulative count 9690)
+97.180% <= 58.111 milliseconds (cumulative count 9718)
+97.430% <= 59.103 milliseconds (cumulative count 9743)
+97.550% <= 60.127 milliseconds (cumulative count 9755)
+97.670% <= 61.119 milliseconds (cumulative count 9767)
+97.800% <= 62.111 milliseconds (cumulative count 9780)
+97.920% <= 63.103 milliseconds (cumulative count 9792)
+98.020% <= 64.127 milliseconds (cumulative count 9802)
+98.090% <= 65.119 milliseconds (cumulative count 9809)
+98.230% <= 66.111 milliseconds (cumulative count 9823)
+98.320% <= 67.135 milliseconds (cumulative count 9832)
+98.400% <= 68.159 milliseconds (cumulative count 9840)
+98.510% <= 69.119 milliseconds (cumulative count 9851)
+98.630% <= 70.143 milliseconds (cumulative count 9863)
+98.800% <= 71.103 milliseconds (cumulative count 9880)
+98.890% <= 72.127 milliseconds (cumulative count 9889)
+99.000% <= 73.151 milliseconds (cumulative count 9900)
+99.070% <= 74.111 milliseconds (cumulative count 9907)
+99.140% <= 75.135 milliseconds (cumulative count 9914)
+99.210% <= 76.159 milliseconds (cumulative count 9921)
+99.270% <= 77.119 milliseconds (cumulative count 9927)
+99.280% <= 78.143 milliseconds (cumulative count 9928)
+99.330% <= 79.103 milliseconds (cumulative count 9933)
+99.360% <= 80.127 milliseconds (cumulative count 9936)
+99.380% <= 81.151 milliseconds (cumulative count 9938)
+99.400% <= 82.111 milliseconds (cumulative count 9940)
+99.440% <= 83.135 milliseconds (cumulative count 9944)
+99.470% <= 84.159 milliseconds (cumulative count 9947)
+99.480% <= 85.119 milliseconds (cumulative count 9948)
+99.510% <= 86.143 milliseconds (cumulative count 9951)
+99.520% <= 87.103 milliseconds (cumulative count 9952)
+99.540% <= 88.127 milliseconds (cumulative count 9954)
+99.570% <= 89.151 milliseconds (cumulative count 9957)
+99.590% <= 90.111 milliseconds (cumulative count 9959)
+99.600% <= 91.135 milliseconds (cumulative count 9960)
+99.620% <= 92.159 milliseconds (cumulative count 9962)
+99.640% <= 93.119 milliseconds (cumulative count 9964)
+99.660% <= 94.143 milliseconds (cumulative count 9966)
+99.670% <= 96.127 milliseconds (cumulative count 9967)
+99.680% <= 97.151 milliseconds (cumulative count 9968)
+99.710% <= 98.111 milliseconds (cumulative count 9971)
+99.730% <= 99.135 milliseconds (cumulative count 9973)
+99.750% <= 100.159 milliseconds (cumulative count 9975)
+99.760% <= 101.119 milliseconds (cumulative count 9976)
+99.770% <= 103.103 milliseconds (cumulative count 9977)
+99.780% <= 104.127 milliseconds (cumulative count 9978)
+99.790% <= 106.111 milliseconds (cumulative count 9979)
+99.810% <= 108.159 milliseconds (cumulative count 9981)
+99.830% <= 112.127 milliseconds (cumulative count 9983)
+99.850% <= 113.151 milliseconds (cumulative count 9985)
+99.880% <= 114.111 milliseconds (cumulative count 9988)
+99.890% <= 117.119 milliseconds (cumulative count 9989)
+99.910% <= 118.143 milliseconds (cumulative count 9991)
+99.930% <= 119.103 milliseconds (cumulative count 9993)
+99.940% <= 140.159 milliseconds (cumulative count 9994)
+99.950% <= 147.199 milliseconds (cumulative count 9995)
+99.960% <= 154.111 milliseconds (cumulative count 9996)
+99.970% <= 157.183 milliseconds (cumulative count 9997)
+99.980% <= 161.151 milliseconds (cumulative count 9998)
+99.990% <= 166.143 milliseconds (cumulative count 9999)
+100.000% <= 176.127 milliseconds (cumulative count 10000)
+
+Summary:
+  throughput summary: 395.13 requests per second
+  latency summary (msec):
+          avg       min       p50       p95       p99       max
+       26.670     7.512    18.751    53.055    73.087   175.871
+
+# echo __D38__
+__D38__
+# echo DEMO SESSION COMPLETE
+DEMO SESSION COMPLETE
+# echo __D39__
+__D39__
+# 

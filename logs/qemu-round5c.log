@@ -1,0 +1,132 @@
+c[?7l[2J[0mSeaBIOS (version 1.16.3-debian-1.16.3-2)
+
+
+iPXE (https://ipxe.org) 00:03.0 CA00 PCI2.10 PnP PMM+3EFCADB0+3EF0ADB0 CA00
+Press Ctrl-B to configure iPXE (PCI 00:03.0)...                                                                               
+
+
+Booting from ROM..
+non UEFI or UEFI+CSM boot
+ACPI table not found (0x4746434d)
+System behaves poorly without PCID support.
+overriding mask for controller 2, vector_base 0
+---> Starting slogger2
+---> Starting PCI Services
+---> Starting fsevmgr
+---> Starting devb
+# ---> Mounting file systems
+Path=0 - Intel 82371SB
+ target=0 lun=0     Direct-Access(0) -          QEMU HARDDISK    Rev: 2.5+
+Path=1 - Intel 82371SB
+ target=0 lun=0            CD-ROM(5) - QEMU     QEMU DVD-ROM     Rev: 2.5+
+---> Mounting file systems
+---> Starting Networking
+---> Starting sshd
+Memory fault (core dumped) 
+---> Starting misc
+===== ROUND5C TESTS START =====
+290834:C 05 Dec 2026 18:44:03.881 * oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+290834:C 05 Dec 2026 18:44:03.885 * Redis version=7.4.5, bits=64, commit=00000000, modified=1, pid=290834, just started
+290834:C 05 Dec 2026 18:44:03.885 * Configuration loaded
+290834:M 05 Dec 2026 18:44:03.898 * Increased maximum number of open files to 10032 (it was originally set to 1000).
+290834:M 05 Dec 2026 18:44:03.899 * monotonic clock: POSIX clock_gettime
+                _._                                                  
+           _.-``__ ''-._                                             
+      _.-``    `.  `_.  ''-._           Redis Community Edition      
+  .-`` .-```.  ```\/    _.,_ ''-._     7.4.5 (00000000/1) 64 bit
+ (    '      ,       .-`  | `,    )     Running in standalone mode
+ |`-._`-...-` __...-.``-._|'` _.-'|     Port: 6379
+ |    `-._   `._    /     _.-'    |     PID: 290834
+  `-._    `-._  `-./  _.-'    _.-'                                   
+ |`-._`-._    `-.__.-'    _.-'_.-'|                                  
+ |    `-._`-._        _.-'_.-'    |           https://redis.io       
+  `-._    `-._`-.__.-'_.-'    _.-'                                   
+ |`-._`-._    `-.__.-'    _.-'_.-'|                                  
+ |    `-._`-._        _.-'_.-'    |                                  
+  `-._    `-._`-.__.-'_.-'    _.-'                                   
+      `-._    `-.__.-'    _.-'                                       
+          `-._        _.-'                                           
+              `-.__.-'                                               
+
+290834:M 05 Dec 2026 18:44:03.955 # WARNING: The TCP backlog setting of 511 cannot be enforced because SOMAXCONN is set to the lower value of 128.
+290834:M 05 Dec 2026 18:44:04.018 * Server initialized
+290834:M 05 Dec 2026 18:44:04.022 * Ready to accept connections tcp
+290834:M 05 Dec 2026 18:44:04.023 * Ready to accept connections unix
+server ready after 1 tries
+(integer) 3
+(integer) 2
+(integer) 3
+(integer) 1
+--- DBSIZE before BGSAVE ---
+(integer) 204
+--- INFO memory (round-5 replay) ---
+used_memory:1239394
+used_memory_rss:1205062
+--- BGSAVE attempt 1 ---
+290834:M 05 Dec 2026 18:44:07.249 * Background saving started by pid 503828
+Background saving started
+290834:M 05 Dec 2026 18:44:07.291 # Background saving terminated by signal 32
+rdb_last_bgsave_status:err
+rdb_saves:1
+total 16
+drwxr-xr-x  2 root root 4096 2026-12-05 18:44 .
+drwxrwxrwt  3 root root 4096 2026-12-05 18:44 ..
+--- BGSAVE attempt 2 ---
+290834:M 05 Dec 2026 18:44:07.701 * Background saving started by pid 557076
+Background saving started
+290834:M 05 Dec 2026 18:44:07.806 # Background saving terminated by signal 32
+rdb_last_bgsave_status:err
+rdb_saves:2
+total 16
+drwxr-xr-x  2 root root 4096 2026-12-05 18:44 .
+drwxrwxrwt  3 root root 4096 2026-12-05 18:44 ..
+290834:M 05 Dec 2026 18:44:08.155 * User requested shutdown...
+290834:M 05 Dec 2026 18:44:08.158 * Removing the unix socket file.
+290834:M 05 Dec 2026 18:44:08.160 # Redis is now ready to exit, bye bye...
+--- restart redis-server (expect RDB load) ---
+811026:C 05 Dec 2026 18:44:13.463 * oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+811026:C 05 Dec 2026 18:44:13.467 * Redis version=7.4.5, bits=64, commit=00000000, modified=1, pid=811026, just started
+811026:C 05 Dec 2026 18:44:13.468 * Configuration loaded
+811026:M 05 Dec 2026 18:44:13.484 * Increased maximum number of open files to 10032 (it was originally set to 1000).
+811026:M 05 Dec 2026 18:44:13.485 * monotonic clock: POSIX clock_gettime
+                _._                                                  
+           _.-``__ ''-._                                             
+      _.-``    `.  `_.  ''-._           Redis Community Edition      
+  .-`` .-```.  ```\/    _.,_ ''-._     7.4.5 (00000000/1) 64 bit
+ (    '      ,       .-`  | `,    )     Running in standalone mode
+ |`-._`-...-` __...-.``-._|'` _.-'|     Port: 6379
+ |    `-._   `._    /     _.-'    |     PID: 811026
+  `-._    `-._  `-./  _.-'    _.-'                                   
+ |`-._`-._    `-.__.-'    _.-'_.-'|                                  
+ |    `-._`-._        _.-'_.-'    |           https://redis.io       
+  `-._    `-._`-.__.-'_.-'    _.-'                                   
+ |`-._`-._    `-.__.-'    _.-'_.-'|                                  
+ |    `-._`-._        _.-'_.-'    |                                  
+  `-._    `-._`-.__.-'_.-'    _.-'                                   
+      `-._    `-.__.-'    _.-'                                       
+          `-._        _.-'                                           
+              `-.__.-'                                               
+
+811026:M 05 Dec 2026 18:44:13.534 # WARNING: The TCP backlog setting of 511 cannot be enforced because SOMAXCONN is set to the lower value of 128.
+811026:M 05 Dec 2026 18:44:13.734 * Server initialized
+811026:M 05 Dec 2026 18:44:13.739 * Ready to accept connections tcp
+811026:M 05 Dec 2026 18:44:13.739 * Ready to accept connections unix
+server ready after 1 tries
+--- verify RDB recovery ---
+(integer) 0
+(nil)
+(nil)
+(empty array)
+(empty array)
+(empty array)
+811026:M 05 Dec 2026 18:44:16.071 * User requested shutdown...
+811026:M 05 Dec 2026 18:44:16.074 * Removing the unix socket file.
+811026:M 05 Dec 2026 18:44:16.076 # Redis is now ready to exit, bye bye...
+===== ROUND5C TESTS END =====
+
+To exit QEMU, type <ctrl>a x
+
+[?7hProcess count:21
+Startup complete
+QNX noname 8.0.0 2026/10/30-09:10:05EDT x86pc x86_64
+qemu-system-x86_64: terminating on signal 15 from pid 9985 (<unknown process>)

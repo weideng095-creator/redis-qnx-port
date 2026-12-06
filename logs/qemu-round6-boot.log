@@ -1,0 +1,421 @@
+c[?7l[2J[0mSeaBIOS (version 1.16.3-debian-1.16.3-2)
+
+
+iPXE (https://ipxe.org) 00:03.0 CA00 PCI2.10 PnP PMM+3EFCADB0+3EF0ADB0 CA00
+Press Ctrl-B to configure iPXE (PCI 00:03.0)...                                                                               
+
+
+Booting from ROM..
+non UEFI or UEFI+CSM boot
+ACPI table not found (0x4746434d)
+System behaves poorly without PCID support.
+overriding mask for controller 2, vector_base 0
+---> Starting slogger2
+---> Starting PCI Services
+---> Starting fsevmgr
+---> Starting devb
+# Path=0 - Intel 82371SB
+ target=0 lun=0     Direct-Access(0) -          QEMU HARDDISK    Rev: 2.5+
+Path=1 - Intel 82371SB
+ target=0 lun=0            CD-ROM(5) - QEMU     QEMU DVD-ROM     Rev: 2.5+
+---> Mounting file systems
+---> Mounting file systems
+---> Starting Networking
+---> Starting sshd
+Memory fault (core dumped) 
+---> Starting misc
+===== ROUND6 TCL TARGET SERVER START =====
+307219:C 05 Dec 2026 19:29:41.467 * oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+307219:C 05 Dec 2026 19:29:41.473 * Redis version=7.4.5, bits=64, commit=00000000, modified=1, pid=307219, just started
+307219:C 05 Dec 2026 19:29:41.474 * Configuration loaded
+307219:M 05 Dec 2026 19:29:41.538 * Increased maximum number of open files to 10032 (it was originally set to 1000).
+307219:M 05 Dec 2026 19:29:41.541 * monotonic clock: POSIX clock_gettime
+                _._                                                  
+           _.-``__ ''-._                                             
+      _.-``    `.  `_.  ''-._           Redis Community Edition      
+  .-`` .-```.  ```\/    _.,_ ''-._     7.4.5 (00000000/1) 64 bit
+ (    '      ,       .-`  | `,    )     Running in standalone mode
+ |`-._`-...-` __...-.``-._|'` _.-'|     Port: 6379
+ |    `-._   `._    /     _.-'    |     PID: 307219
+  `-._    `-._  `-./  _.-'    _.-'                                   
+ |`-._`-._    `-.__.-'    _.-'_.-'|                                  
+ |    `-._`-._        _.-'_.-'    |           https://redis.io       
+  `-._    `-._`-.__.-'_.-'    _.-'                                   
+ |`-._`-._    `-.__.-'    _.-'_.-'|                                  
+ |    `-._`-._        _.-'_.-'    |                                  
+  `-._    `-._`-.__.-'_.-'    _.-'                                   
+      `-._    `-.__.-'    _.-'                                       
+          `-._        _.-'                                           
+              `-.__.-'                                               
+
+307219:M 05 Dec 2026 19:29:41.664 # WARNING: The TCP backlog setting of 511 cannot be enforced because SOMAXCONN is set to the lower value of 128.
+307219:M 05 Dec 2026 19:29:41.946 * Server initialized
+307219:M 05 Dec 2026 19:29:41.952 * Ready to accept connections tcp
+TCL TARGET SERVER READY after 1 tries
+redis_version:7.4.5
+os:QNX 8.0.0 x86pc
+multiplexing_api:epoll
+===== ROUND6 TCL TARGET SERVER UP =====
+307219:M 05 Dec 2026 19:32:07.597 # DEBUG LOG: ### Starting test INCR against non existing key in tests/unit/type/incr.tcl
+307219:M 05 Dec 2026 19:32:07.613 # DEBUG LOG: ### Starting test INCR against key created by incr itself in tests/unit/type/incr.tcl
+307219:M 05 Dec 2026 19:32:07.670 # DEBUG LOG: ### Starting test DECR against key created by incr in tests/unit/type/incr.tcl
+307219:M 05 Dec 2026 19:32:07.681 # DEBUG LOG: ### Starting test DECR against key is not exist and incr in tests/unit/type/incr.tcl
+307219:M 05 Dec 2026 19:32:07.695 # DEBUG LOG: ### Starting test INCR against key originally set with SET in tests/unit/type/incr.tcl
+307219:M 05 Dec 2026 19:32:07.707 # DEBUG LOG: ### Starting test INCR over 32bit value in tests/unit/type/incr.tcl
+307219:M 05 Dec 2026 19:32:07.716 # DEBUG LOG: ### Starting test INCRBY over 32bit value with over 32bit increment in tests/unit/type/incr.tcl
+307219:M 05 Dec 2026 19:32:07.725 # DEBUG LOG: ### Starting test INCR fails against key with spaces (left) in tests/unit/type/incr.tcl
+307219:M 05 Dec 2026 19:32:07.737 # DEBUG LOG: ### Starting test INCR fails against key with spaces (right) in tests/unit/type/incr.tcl
+307219:M 05 Dec 2026 19:32:07.761 # DEBUG LOG: ### Starting test INCR fails against key with spaces (both) in tests/unit/type/incr.tcl
+307219:M 05 Dec 2026 19:32:07.770 # DEBUG LOG: ### Starting test DECRBY negation overflow in tests/unit/type/incr.tcl
+307219:M 05 Dec 2026 19:32:07.780 # DEBUG LOG: ### Starting test INCR fails against a key holding a list in tests/unit/type/incr.tcl
+307219:M 05 Dec 2026 19:32:07.794 # DEBUG LOG: ### Starting test DECRBY over 32bit value with over 32bit increment, negative res in tests/unit/type/incr.tcl
+307219:M 05 Dec 2026 19:32:07.804 # DEBUG LOG: ### Starting test DECRBY against key is not exist in tests/unit/type/incr.tcl
+307219:M 05 Dec 2026 19:32:07.813 # DEBUG LOG: ### Starting test INCR uses shared objects in the 0-9999 range in tests/unit/type/incr.tcl
+307219:M 05 Dec 2026 19:32:07.836 # DEBUG LOG: ### Starting test INCR can modify objects in-place in tests/unit/type/incr.tcl
+307219:M 05 Dec 2026 19:32:07.855 # DEBUG LOG: ### Starting test INCRBYFLOAT against non existing key in tests/unit/type/incr.tcl
+307219:M 05 Dec 2026 19:32:07.876 # DEBUG LOG: ### Starting test INCRBYFLOAT against key originally set with SET in tests/unit/type/incr.tcl
+307219:M 05 Dec 2026 19:32:07.887 # DEBUG LOG: ### Starting test INCRBYFLOAT over 32bit value in tests/unit/type/incr.tcl
+307219:M 05 Dec 2026 19:32:07.899 # DEBUG LOG: ### Starting test INCRBYFLOAT over 32bit value with over 32bit increment in tests/unit/type/incr.tcl
+307219:M 05 Dec 2026 19:32:07.910 # DEBUG LOG: ### Starting test INCRBYFLOAT fails against key with spaces (left) in tests/unit/type/incr.tcl
+307219:M 05 Dec 2026 19:32:07.921 # DEBUG LOG: ### Starting test INCRBYFLOAT fails against key with spaces (right) in tests/unit/type/incr.tcl
+307219:M 05 Dec 2026 19:32:07.932 # DEBUG LOG: ### Starting test INCRBYFLOAT fails against key with spaces (both) in tests/unit/type/incr.tcl
+307219:M 05 Dec 2026 19:32:07.942 # DEBUG LOG: ### Starting test INCRBYFLOAT fails against a key holding a list in tests/unit/type/incr.tcl
+307219:M 05 Dec 2026 19:32:07.955 # DEBUG LOG: ### Starting test INCRBYFLOAT does not allow NaN or Infinity in tests/unit/type/incr.tcl
+307219:M 05 Dec 2026 19:32:07.965 # DEBUG LOG: ### Starting test INCRBYFLOAT decrement in tests/unit/type/incr.tcl
+307219:M 05 Dec 2026 19:32:07.976 # DEBUG LOG: ### Starting test string to double with null terminator in tests/unit/type/incr.tcl
+307219:M 05 Dec 2026 19:32:07.988 # DEBUG LOG: ### Starting test No negative zero in tests/unit/type/incr.tcl
+307219:M 05 Dec 2026 19:32:08.002 # DEBUG LOG: ### Starting test INCRBY INCRBYFLOAT DECRBY against unhappy path in tests/unit/type/incr.tcl
+307219:M 05 Dec 2026 19:32:08.022 # DEBUG LOG: ### Starting test incr operation should update encoding from raw to int in tests/unit/type/incr.tcl
+307219:M 05 Dec 2026 19:32:08.043 # DEBUG LOG: ### Starting test decr operation should update encoding from raw to int in tests/unit/type/incr.tcl
+307219:M 05 Dec 2026 19:32:08.062 # DEBUG LOG: ### Starting test incrby operation should update encoding from raw to int in tests/unit/type/incr.tcl
+307219:M 05 Dec 2026 19:32:08.080 # DEBUG LOG: ### Starting test decrby operation should update encoding from raw to int in tests/unit/type/incr.tcl
+307219:M 05 Dec 2026 19:32:08.449 # DEBUG LOG: ### Starting test SET and GET an item in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:32:08.459 # DEBUG LOG: ### Starting test SET and GET an empty item in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:32:08.473 # DEBUG LOG: ### Starting test Very big payload in GET/SET in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:32:09.409 # DEBUG LOG: ### Starting test Very big payload random access in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:32:45.820 # DEBUG LOG: ### Starting test SET 10000 numeric keys and access all them in reverse order in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:16.507 # DEBUG LOG: ### Starting test DBSIZE should be 10000 now in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:16.519 # DEBUG LOG: ### Starting test SETNX target key missing in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:16.533 # DEBUG LOG: ### Starting test SETNX target key exists in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:16.549 # DEBUG LOG: ### Starting test SETNX against not-expired volatile key in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:16.567 # DEBUG LOG: ### Starting test SETNX against expired volatile key in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:35.043 # DEBUG LOG: ### Starting test GETEX EX option in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:35.058 # DEBUG LOG: ### Starting test GETEX PX option in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:35.072 # DEBUG LOG: ### Starting test GETEX EXAT option in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:35.085 # DEBUG LOG: ### Starting test GETEX PXAT option in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:35.098 # DEBUG LOG: ### Starting test GETEX PERSIST option in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:35.112 # DEBUG LOG: ### Starting test GETEX no option in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:35.123 # DEBUG LOG: ### Starting test GETEX syntax errors in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:35.130 # DEBUG LOG: ### Starting test GETEX and GET expired key or not exist in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:35.146 # DEBUG LOG: ### Starting test GETEX no arguments in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:35.154 # DEBUG LOG: ### Starting test GETDEL command in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:35.166 # DEBUG LOG: ### Starting test GETDEL propagate as DEL command to replica in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:35.175 * Replica 10.0.2.2:<unknown-replica-port> asks for synchronization
+307219:M 05 Dec 2026 19:33:35.177 * Replication backlog created, my new replication IDs are '36a3c8df3edbdbd91d7dd544e8c69c54a21a5abb' and '0000000000000000000000000000000000000000'
+307219:M 05 Dec 2026 19:33:35.178 * Starting BGSAVE for SYNC with target: disk
+307219:M 05 Dec 2026 19:33:35.228 * Background saving started by pid 630804
+630804:C 05 Dec 2026 19:33:35.766 * DB saved on disk
+630804:C 05 Dec 2026 19:33:35.768 * Fork CoW for RDB: current 0 MB, peak 0 MB, average 0 MB
+307219:M 05 Dec 2026 19:33:35.862 * Background saving terminated with success
+307219:M 05 Dec 2026 19:33:35.903 * Synchronization with replica 10.0.2.2:<unknown-replica-port> succeeded
+307219:M 05 Dec 2026 19:33:35.912 * Connection with replica 10.0.2.2:<unknown-replica-port> lost.
+307219:M 05 Dec 2026 19:33:35.919 # DEBUG LOG: ### Starting test GETEX without argument does not propagate to replica in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:35.927 * Replica 10.0.2.2:<unknown-replica-port> asks for synchronization
+307219:M 05 Dec 2026 19:33:35.928 * Starting BGSAVE for SYNC with target: disk
+307219:M 05 Dec 2026 19:33:35.967 * Background saving started by pid 634900
+634900:C 05 Dec 2026 19:33:36.344 * DB saved on disk
+634900:C 05 Dec 2026 19:33:36.345 * Fork CoW for RDB: current 0 MB, peak 0 MB, average 0 MB
+307219:M 05 Dec 2026 19:33:36.377 * Background saving terminated with success
+307219:M 05 Dec 2026 19:33:36.418 * Synchronization with replica 10.0.2.2:<unknown-replica-port> succeeded
+307219:M 05 Dec 2026 19:33:36.426 * Connection with replica 10.0.2.2:<unknown-replica-port> lost.
+307219:M 05 Dec 2026 19:33:36.434 # DEBUG LOG: ### Starting test MGET in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:36.500 # DEBUG LOG: ### Starting test MGET against non existing key in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:36.510 # DEBUG LOG: ### Starting test MGET against non-string key in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:36.524 # DEBUG LOG: ### Starting test GETSET (set new value) in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:36.536 # DEBUG LOG: ### Starting test GETSET (replace old value) in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:36.548 # DEBUG LOG: ### Starting test MSET base case in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:36.559 # DEBUG LOG: ### Starting test MSET/MSETNX wrong number of args in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:36.571 # DEBUG LOG: ### Starting test MSET with already existing - same key twice in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:36.586 # DEBUG LOG: ### Starting test MSETNX with already existent key in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:36.601 # DEBUG LOG: ### Starting test MSETNX with not existing keys in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:36.613 # DEBUG LOG: ### Starting test MSETNX with not existing keys - same key twice in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:36.628 # DEBUG LOG: ### Starting test MSETNX with already existing keys - same key twice in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:36.638 # DEBUG LOG: ### Starting test STRLEN against non-existing key in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:36.646 # DEBUG LOG: ### Starting test STRLEN against integer-encoded value in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:36.657 # DEBUG LOG: ### Starting test STRLEN against plain string in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:36.675 # DEBUG LOG: ### Starting test SETBIT against non-existing key in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:36.690 # DEBUG LOG: ### Starting test SETBIT against string-encoded key in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:36.706 # DEBUG LOG: ### Starting test SETBIT against integer-encoded key in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:36.722 # DEBUG LOG: ### Starting test SETBIT against key with wrong type in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:36.734 # DEBUG LOG: ### Starting test SETBIT with out of range bit offset in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:36.748 # DEBUG LOG: ### Starting test SETBIT with non-bit argument in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:36.761 # DEBUG LOG: ### Starting test SETBIT fuzzing in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:42.949 # DEBUG LOG: ### Starting test GETBIT against non-existing key in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:42.961 # DEBUG LOG: ### Starting test GETBIT against string-encoded key in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:42.985 # DEBUG LOG: ### Starting test GETBIT against integer-encoded key in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:43.009 # DEBUG LOG: ### Starting test SETRANGE against non-existing key in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:43.032 # DEBUG LOG: ### Starting test SETRANGE against string-encoded key in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:43.059 # DEBUG LOG: ### Starting test SETRANGE against integer-encoded key in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:43.097 # DEBUG LOG: ### Starting test SETRANGE against key with wrong type in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:43.110 # DEBUG LOG: ### Starting test SETRANGE with out of range offset in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:43.126 # DEBUG LOG: ### Starting test GETRANGE against non-existing key in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:43.136 # DEBUG LOG: ### Starting test GETRANGE against wrong key type in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:43.148 # DEBUG LOG: ### Starting test GETRANGE against string value in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:43.174 # DEBUG LOG: ### Starting test GETRANGE against integer-encoded value in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:43.196 # DEBUG LOG: ### Starting test GETRANGE fuzzing in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:47.227 # DEBUG LOG: ### Starting test Coverage: SUBSTR in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:47.255 # DEBUG LOG: ### Starting test Extended SET can detect syntax errors in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:47.265 # DEBUG LOG: ### Starting test Extended SET NX option in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:47.287 # DEBUG LOG: ### Starting test Extended SET XX option in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:47.306 # DEBUG LOG: ### Starting test Extended SET GET option in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:47.322 # DEBUG LOG: ### Starting test Extended SET GET option with no previous value in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:47.334 # DEBUG LOG: ### Starting test Extended SET GET option with XX in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:47.349 # DEBUG LOG: ### Starting test Extended SET GET option with XX and no previous value in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:47.362 # DEBUG LOG: ### Starting test Extended SET GET option with NX in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:47.399 # DEBUG LOG: ### Starting test Extended SET GET option with NX and previous value in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:47.416 # DEBUG LOG: ### Starting test Extended SET GET with incorrect type should result in wrong type error in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:47.434 # DEBUG LOG: ### Starting test Extended SET EX option in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:47.449 # DEBUG LOG: ### Starting test Extended SET PX option in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:47.462 # DEBUG LOG: ### Starting test Extended SET EXAT option in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:47.474 # DEBUG LOG: ### Starting test Extended SET PXAT option in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:47.488 # DEBUG LOG: ### Starting test Extended SET using multiple options at once in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:47.505 # DEBUG LOG: ### Starting test GETRANGE with huge ranges, Github issue #1844 in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:47.521 # DEBUG LOG: ### Starting test LCS basic in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:47.543 # DEBUG LOG: ### Starting test LCS len in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:47.564 # DEBUG LOG: ### Starting test LCS indexes in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:47.575 # DEBUG LOG: ### Starting test LCS indexes with match len in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:47.585 # DEBUG LOG: ### Starting test LCS indexes with match len and minimum match len in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:47.599 # DEBUG LOG: ### Starting test SETRANGE with huge offset in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:47.612 # DEBUG LOG: ### Starting test APPEND modifies the encoding from int to raw in tests/unit/type/string.tcl
+307219:M 05 Dec 2026 19:33:47.947 # DEBUG LOG: ### Starting test HSET/HLEN - Small hash creation in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:47.969 # DEBUG LOG: ### Starting test Is the small hash encoded with a listpack? in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:47.993 # DEBUG LOG: ### Starting test HRANDFIELD - listpack in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:48.153 # DEBUG LOG: ### Starting test HRANDFIELD - hashtable in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:48.320 # DEBUG LOG: ### Starting test HRANDFIELD with RESP3 in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:48.339 # DEBUG LOG: ### Starting test HRANDFIELD count of 0 is handled correctly in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:48.348 # DEBUG LOG: ### Starting test HRANDFIELD count overflow in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:48.362 # DEBUG LOG: ### Starting test HRANDFIELD with <count> against non existing key in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:48.370 # DEBUG LOG: ### Starting test HRANDFIELD count of 0 is handled correctly - emptyarray in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:48.379 # DEBUG LOG: ### Starting test HRANDFIELD with <count> against non existing key - emptyarray in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:48.387 # DEBUG LOG: ### Starting test HRANDFIELD with <count> - hashtable in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:49.546 # DEBUG LOG: ### Starting test HRANDFIELD with <count> - listpack in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:50.627 # DEBUG LOG: ### Starting test HSET/HLEN - Big hash creation in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:52.229 # DEBUG LOG: ### Starting test Is the big hash encoded with an hash table? in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:52.239 # DEBUG LOG: ### Starting test HGET against the small hash in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:52.264 # DEBUG LOG: ### Starting test HGET against the big hash in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:53.764 # DEBUG LOG: ### Starting test HGET against non existing key in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:53.774 # DEBUG LOG: ### Starting test HSET in update and insert mode in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:53.795 # DEBUG LOG: ### Starting test HSETNX target key missing - small hash in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:53.805 # DEBUG LOG: ### Starting test HSETNX target key exists - small hash in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:53.816 # DEBUG LOG: ### Starting test HSETNX target key missing - big hash in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:53.826 # DEBUG LOG: ### Starting test HSETNX target key exists - big hash in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:53.838 # DEBUG LOG: ### Starting test HSET/HMSET wrong number of args in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:53.849 # DEBUG LOG: ### Starting test HMSET - small hash in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:53.857 # DEBUG LOG: ### Starting test HMSET - big hash in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:53.924 # DEBUG LOG: ### Starting test HMGET against non existing key and fields in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:53.936 # DEBUG LOG: ### Starting test Hash commands against wrong type in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:53.969 # DEBUG LOG: ### Starting test HMGET - small hash in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:53.978 # DEBUG LOG: ### Starting test HMGET - big hash in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:54.043 # DEBUG LOG: ### Starting test HKEYS - small hash in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:54.054 # DEBUG LOG: ### Starting test HKEYS - big hash in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:54.082 # DEBUG LOG: ### Starting test HVALS - small hash in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:54.100 # DEBUG LOG: ### Starting test HVALS - big hash in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:54.108 # DEBUG LOG: ### Starting test HGETALL - small hash in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:54.118 # DEBUG LOG: ### Starting test HGETALL - big hash in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:54.148 # DEBUG LOG: ### Starting test HGETALL against non-existing key in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:54.158 # DEBUG LOG: ### Starting test HDEL and return value in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:54.177 # DEBUG LOG: ### Starting test HDEL - more than a single value in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:54.191 # DEBUG LOG: ### Starting test HDEL - hash becomes empty before deleting all specified fields in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:54.203 # DEBUG LOG: ### Starting test HEXISTS in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:54.216 # DEBUG LOG: ### Starting test Is a ziplist encoded Hash promoted on big payload? in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:54.227 # DEBUG LOG: ### Starting test HINCRBY against non existing database key in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:54.237 # DEBUG LOG: ### Starting test HINCRBY HINCRBYFLOAT against non-integer increment value in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:54.251 # DEBUG LOG: ### Starting test HINCRBY against non existing hash key in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:54.270 # DEBUG LOG: ### Starting test HINCRBY against hash key created by hincrby itself in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:54.288 # DEBUG LOG: ### Starting test HINCRBY against hash key originally set with HSET in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:54.304 # DEBUG LOG: ### Starting test HINCRBY over 32bit value in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:54.318 # DEBUG LOG: ### Starting test HINCRBY over 32bit value with over 32bit increment in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:54.331 # DEBUG LOG: ### Starting test HINCRBY fails against hash value with spaces (left) in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:54.346 # DEBUG LOG: ### Starting test HINCRBY fails against hash value with spaces (right) in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:54.359 # DEBUG LOG: ### Starting test HINCRBY can detect overflows in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:54.371 # DEBUG LOG: ### Starting test HINCRBYFLOAT against non existing database key in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:54.381 # DEBUG LOG: ### Starting test HINCRBYFLOAT against non existing hash key in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:54.396 # DEBUG LOG: ### Starting test HINCRBYFLOAT against hash key created by hincrby itself in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:54.409 # DEBUG LOG: ### Starting test HINCRBYFLOAT against hash key originally set with HSET in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:54.423 # DEBUG LOG: ### Starting test HINCRBYFLOAT over 32bit value in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:54.436 # DEBUG LOG: ### Starting test HINCRBYFLOAT over 32bit value with over 32bit increment in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:54.451 # DEBUG LOG: ### Starting test HINCRBYFLOAT fails against hash value with spaces (left) in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:54.465 # DEBUG LOG: ### Starting test HINCRBYFLOAT fails against hash value with spaces (right) in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:54.478 # DEBUG LOG: ### Starting test HINCRBYFLOAT fails against hash value that contains a null-terminator in the middle in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:54.488 # DEBUG LOG: ### Starting test HSTRLEN against the small hash in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:54.507 # DEBUG LOG: ### Starting test HSTRLEN against the big hash in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:56.127 # DEBUG LOG: ### Starting test HSTRLEN against non existing field in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:56.145 # DEBUG LOG: ### Starting test HSTRLEN corner cases in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:56.214 # DEBUG LOG: ### Starting test HINCRBYFLOAT over hash-max-listpack-value encoded with a listpack in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:56.267 # DEBUG LOG: ### Starting test Hash ziplist regression test for large keys in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:56.286 # DEBUG LOG: ### Starting test Hash fuzzing #1 - 10 fields in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:56.706 # DEBUG LOG: ### Starting test Hash fuzzing #2 - 10 fields in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:33:57.083 # DEBUG LOG: ### Starting test Hash fuzzing #1 - 512 fields in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:34:13.988 # DEBUG LOG: ### Starting test Hash fuzzing #2 - 512 fields in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:34:28.029 # DEBUG LOG: ### Starting test Stress test the hash ziplist -> hashtable encoding conversion in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:34:39.564 # DEBUG LOG: ### Starting test Test HINCRBYFLOAT for correct float representation (issue #2846) in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:34:39.577 # DEBUG LOG: ### Starting test Hash ziplist of various encodings in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:34:39.715 # DEBUG LOG: ### Starting test Hash ziplist of various encodings - sanitize dump in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:34:39.741 # DEBUG LOG: ### Starting test HINCRBYFLOAT does not allow NaN or Infinity in tests/unit/type/hash.tcl
+307219:M 05 Dec 2026 19:34:40.080 # DEBUG LOG: ### Starting test SADD, SCARD, SISMEMBER, SMISMEMBER, SMEMBERS basics - listpack in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:40.108 # DEBUG LOG: ### Starting test SADD, SCARD, SISMEMBER, SMISMEMBER, SMEMBERS basics - hashtable in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:40.346 # DEBUG LOG: ### Starting test SADD, SCARD, SISMEMBER, SMISMEMBER, SMEMBERS basics - intset in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:40.374 # DEBUG LOG: ### Starting test SMISMEMBER SMEMBERS SCARD against non set in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:40.387 # DEBUG LOG: ### Starting test SMISMEMBER SMEMBERS SCARD against non existing key in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:40.400 # DEBUG LOG: ### Starting test SMISMEMBER requires one or more members in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:40.413 # DEBUG LOG: ### Starting test SADD against non set in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:40.422 # DEBUG LOG: ### Starting test SADD a non-integer against a small intset in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:40.438 # DEBUG LOG: ### Starting test SADD a non-integer against a large intset in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:40.619 # DEBUG LOG: ### Starting test SADD an integer larger than 64 bits in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:40.636 # DEBUG LOG: ### Starting test SADD an integer larger than 64 bits to a large intset in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:40.822 # DEBUG LOG: ### Starting test SADD overflows the maximum allowed integers in an intset - single in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:41.552 # DEBUG LOG: ### Starting test SADD overflows the maximum allowed elements in a listpack - single in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:41.742 # DEBUG LOG: ### Starting test SADD overflows the maximum allowed integers in an intset - multiple in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:41.802 # DEBUG LOG: ### Starting test SADD overflows the maximum allowed elements in a listpack - multiple in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:41.820 # DEBUG LOG: ### Starting test SADD overflows the maximum allowed integers in an intset - single_multiple in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:41.882 # DEBUG LOG: ### Starting test SADD overflows the maximum allowed elements in a listpack - single_multiple in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:41.903 # DEBUG LOG: ### Starting test Variadic SADD in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:41.917 # DEBUG LOG: ### Starting test Set encoding after DEBUG RELOAD in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:44.442 * DB saved on disk
+307219:M 05 Dec 2026 19:34:44.452 * Loading RDB produced by version 7.4.5
+307219:M 05 Dec 2026 19:34:44.453 * RDB age 0 seconds
+307219:M 05 Dec 2026 19:34:44.454 * RDB memory usage when created 3.72 Mb
+307219:M 05 Dec 2026 19:34:44.467 * Done loading RDB, keys loaded: 7, keys expired: 0.
+307219:M 05 Dec 2026 19:34:44.469 * DB reloaded by DEBUG RELOAD
+307219:M 05 Dec 2026 19:34:44.483 # DEBUG LOG: ### Starting test SREM basics - $type in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:44.501 # DEBUG LOG: ### Starting test SREM basics - $type in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:44.693 # DEBUG LOG: ### Starting test SREM basics - intset in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:44.720 # DEBUG LOG: ### Starting test SREM with multiple arguments in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:44.736 # DEBUG LOG: ### Starting test SREM variadic version with more args needed to destroy the key in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:44.749 # DEBUG LOG: ### Starting test SINTERCARD with illegal arguments in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:44.774 # DEBUG LOG: ### Starting test SINTERCARD against non-set should throw error in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:44.790 # DEBUG LOG: ### Starting test SINTERCARD against non-existing key in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:45.703 # DEBUG LOG: ### Starting test Generated sets must be encoded correctly - regular in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:45.716 # DEBUG LOG: ### Starting test SINTER with two sets - regular in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:45.724 # DEBUG LOG: ### Starting test SINTERCARD with two sets - regular in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:45.737 # DEBUG LOG: ### Starting test SINTERSTORE with two sets - regular in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:45.749 # DEBUG LOG: ### Starting test SINTERSTORE with two sets, after a DEBUG RELOAD - regular in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:45.897 * DB saved on disk
+307219:M 05 Dec 2026 19:34:45.905 * Loading RDB produced by version 7.4.5
+307219:M 05 Dec 2026 19:34:45.906 * RDB age 0 seconds
+307219:M 05 Dec 2026 19:34:45.906 * RDB memory usage when created 3.80 Mb
+307219:M 05 Dec 2026 19:34:45.920 * Done loading RDB, keys loaded: 14, keys expired: 0.
+307219:M 05 Dec 2026 19:34:45.922 * DB reloaded by DEBUG RELOAD
+307219:M 05 Dec 2026 19:34:45.934 # DEBUG LOG: ### Starting test SUNION with two sets - regular in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:45.955 # DEBUG LOG: ### Starting test SUNIONSTORE with two sets - regular in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:45.976 # DEBUG LOG: ### Starting test SINTER against three sets - regular in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:45.984 # DEBUG LOG: ### Starting test SINTERCARD against three sets - regular in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:45.996 # DEBUG LOG: ### Starting test SINTERSTORE with three sets - regular in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:46.007 # DEBUG LOG: ### Starting test SUNION with non existing keys - regular in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:46.027 # DEBUG LOG: ### Starting test SDIFF with two sets - regular in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:46.037 # DEBUG LOG: ### Starting test SDIFF with three sets - regular in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:46.045 # DEBUG LOG: ### Starting test SDIFFSTORE with three sets - regular in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:46.058 # DEBUG LOG: ### Starting test SINTER/SUNION/SDIFF with three same sets - regular in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:46.974 # DEBUG LOG: ### Starting test Generated sets must be encoded correctly - intset in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:46.988 # DEBUG LOG: ### Starting test SINTER with two sets - intset in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:46.997 # DEBUG LOG: ### Starting test SINTERCARD with two sets - intset in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:47.012 # DEBUG LOG: ### Starting test SINTERSTORE with two sets - intset in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:47.025 # DEBUG LOG: ### Starting test SINTERSTORE with two sets, after a DEBUG RELOAD - intset in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:47.155 * DB saved on disk
+307219:M 05 Dec 2026 19:34:47.162 * Loading RDB produced by version 7.4.5
+307219:M 05 Dec 2026 19:34:47.163 * RDB age 0 seconds
+307219:M 05 Dec 2026 19:34:47.164 * RDB memory usage when created 3.90 Mb
+307219:M 05 Dec 2026 19:34:47.173 * Done loading RDB, keys loaded: 14, keys expired: 0.
+307219:M 05 Dec 2026 19:34:47.175 * DB reloaded by DEBUG RELOAD
+307219:M 05 Dec 2026 19:34:47.186 # DEBUG LOG: ### Starting test SUNION with two sets - intset in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:47.203 # DEBUG LOG: ### Starting test SUNIONSTORE with two sets - intset in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:47.221 # DEBUG LOG: ### Starting test SINTER against three sets - intset in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:47.230 # DEBUG LOG: ### Starting test SINTERCARD against three sets - intset in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:47.241 # DEBUG LOG: ### Starting test SINTERSTORE with three sets - intset in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:47.251 # DEBUG LOG: ### Starting test SUNION with non existing keys - intset in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:47.269 # DEBUG LOG: ### Starting test SDIFF with two sets - intset in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:47.280 # DEBUG LOG: ### Starting test SDIFF with three sets - intset in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:47.293 # DEBUG LOG: ### Starting test SDIFFSTORE with three sets - intset in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:47.307 # DEBUG LOG: ### Starting test SINTER/SUNION/SDIFF with three same sets - intset in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:47.329 # DEBUG LOG: ### Starting test SINTERSTORE with two listpack sets where result is intset in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:47.352 # DEBUG LOG: ### Starting test SINTERSTORE with two hashtable sets where result is intset in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:47.846 # DEBUG LOG: ### Starting test SUNION hashtable and listpack in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:47.877 # DEBUG LOG: ### Starting test SDIFF with first set empty in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:47.889 # DEBUG LOG: ### Starting test SDIFF with same set two times in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:34:47.900 # DEBUG LOG: ### Starting test SDIFF fuzzing in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:35:37.692 # DEBUG LOG: ### Starting test SDIFF against non-set should throw error in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:35:37.763 # DEBUG LOG: ### Starting test SDIFF should handle non existing key as empty in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:35:37.778 # DEBUG LOG: ### Starting test SDIFFSTORE against non-set should throw error in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:35:37.806 # DEBUG LOG: ### Starting test SDIFFSTORE should handle non existing key as empty in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:35:37.838 # DEBUG LOG: ### Starting test SINTER against non-set should throw error in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:35:37.852 # DEBUG LOG: ### Starting test SINTER should handle non existing key as empty in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:35:37.865 # DEBUG LOG: ### Starting test SINTER with same integer elements but different encoding in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:35:37.883 # DEBUG LOG: ### Starting test SINTERSTORE against non-set should throw error in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:35:37.909 # DEBUG LOG: ### Starting test SINTERSTORE against non existing keys should delete dstkey in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:35:37.934 # DEBUG LOG: ### Starting test SUNION against non-set should throw error in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:35:37.951 # DEBUG LOG: ### Starting test SUNION should handle non existing key as empty in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:35:37.964 # DEBUG LOG: ### Starting test SUNIONSTORE against non-set should throw error in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:35:37.993 # DEBUG LOG: ### Starting test SUNIONSTORE should handle non existing key as empty in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:35:38.023 # DEBUG LOG: ### Starting test SUNIONSTORE against non existing keys should delete dstkey in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:35:38.037 # DEBUG LOG: ### Starting test SPOP basics - listpack in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:35:38.061 # DEBUG LOG: ### Starting test SPOP with <count>=1 - listpack in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:35:38.087 # DEBUG LOG: ### Starting test SRANDMEMBER - listpack in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:35:38.339 # DEBUG LOG: ### Starting test SPOP basics - intset in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:35:38.362 # DEBUG LOG: ### Starting test SPOP with <count>=1 - intset in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:35:38.391 # DEBUG LOG: ### Starting test SRANDMEMBER - intset in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:35:38.586 # DEBUG LOG: ### Starting test SPOP integer from listpack set in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:35:38.622 # DEBUG LOG: ### Starting test SPOP with <count> - listpack in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:35:38.695 # DEBUG LOG: ### Starting test SPOP with <count> - intset in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:35:38.773 # DEBUG LOG: ### Starting test SPOP with <count> - hashtable in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:35:38.847 # DEBUG LOG: ### Starting test SPOP using integers, testing Knuth's and Floyd's algorithm in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:35:38.912 # DEBUG LOG: ### Starting test SPOP using integers with Knuth's algorithm in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:35:38.923 # DEBUG LOG: ### Starting test SPOP new implementation: code path #1 intset in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:35:38.968 # DEBUG LOG: ### Starting test SPOP new implementation: code path #2 intset in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:35:39.019 # DEBUG LOG: ### Starting test SPOP new implementation: code path #3 intset in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:35:39.064 # DEBUG LOG: ### Starting test SPOP new implementation: code path #1 listpack in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:35:39.113 # DEBUG LOG: ### Starting test SPOP new implementation: code path #2 listpack in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:35:39.163 # DEBUG LOG: ### Starting test SPOP new implementation: code path #3 listpack in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:35:39.218 # DEBUG LOG: ### Starting test SPOP new implementation: code path #1 propagate as DEL or UNLINK in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:35:39.236 * Replica 10.0.2.2:<unknown-replica-port> asks for synchronization
+307219:M 05 Dec 2026 19:35:39.237 * Starting BGSAVE for SYNC with target: disk
+307219:M 05 Dec 2026 19:35:39.277 * Background saving started by pid 638996
+638996:C 05 Dec 2026 19:35:39.516 * DB saved on disk
+638996:C 05 Dec 2026 19:35:39.517 * Fork CoW for RDB: current 0 MB, peak 0 MB, average 0 MB
+307219:M 05 Dec 2026 19:35:39.527 * Background saving terminated with success
+307219:M 05 Dec 2026 19:35:39.535 * Synchronization with replica 10.0.2.2:<unknown-replica-port> succeeded
+307219:M 05 Dec 2026 19:35:39.550 * Connection with replica 10.0.2.2:<unknown-replica-port> lost.
+307219:M 05 Dec 2026 19:35:39.558 # DEBUG LOG: ### Starting test SRANDMEMBER count of 0 is handled correctly in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:35:39.567 # DEBUG LOG: ### Starting test SRANDMEMBER with <count> against non existing key in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:35:39.578 # DEBUG LOG: ### Starting test SRANDMEMBER count overflow in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:35:39.590 # DEBUG LOG: ### Starting test SRANDMEMBER count of 0 is handled correctly - emptyarray in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:35:39.599 # DEBUG LOG: ### Starting test SRANDMEMBER with <count> against non existing key - emptyarray in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:35:39.607 # DEBUG LOG: ### Starting test SRANDMEMBER with <count> - listpack in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:35:39.789 # DEBUG LOG: ### Starting test SRANDMEMBER with <count> - intset in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:35:39.997 # DEBUG LOG: ### Starting test SRANDMEMBER with <count> - hashtable in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:35:40.266 # DEBUG LOG: ### Starting test SRANDMEMBER histogram distribution - listpack in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:35:41.537 # DEBUG LOG: ### Starting test SRANDMEMBER histogram distribution - intset in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:35:42.567 # DEBUG LOG: ### Starting test SRANDMEMBER histogram distribution - hashtable in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:35:43.789 # DEBUG LOG: ### Starting test SRANDMEMBER with a dict containing long chain in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:38:20.656 * Background saving started by pid 643092
+643092:signal-handler (1796499665) Received SIGUSR1 in child, exiting now.
+307219:M 05 Dec 2026 19:41:05.596 # Background saving terminated by signal 16
+307219:M 05 Dec 2026 19:41:05.611 # DEBUG LOG: ### Starting test SADD, SCARD, SISMEMBER, SMISMEMBER, SMEMBERS basics - listpack in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:41:05.640 # DEBUG LOG: ### Starting test SADD, SCARD, SISMEMBER, SMISMEMBER, SMEMBERS basics - hashtable in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:41:05.945 # DEBUG LOG: ### Starting test SADD, SCARD, SISMEMBER, SMISMEMBER, SMEMBERS basics - intset in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:41:05.980 # DEBUG LOG: ### Starting test SMISMEMBER SMEMBERS SCARD against non set in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:41:05.994 # DEBUG LOG: ### Starting test SMISMEMBER SMEMBERS SCARD against non existing key in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:41:06.007 # DEBUG LOG: ### Starting test SMISMEMBER requires one or more members in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:41:06.021 # DEBUG LOG: ### Starting test SADD against non set in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:41:06.031 # DEBUG LOG: ### Starting test SADD a non-integer against a small intset in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:41:06.053 # DEBUG LOG: ### Starting test SADD a non-integer against a large intset in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:41:06.262 # DEBUG LOG: ### Starting test SADD an integer larger than 64 bits in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:41:06.280 # DEBUG LOG: ### Starting test SADD an integer larger than 64 bits to a large intset in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:41:06.542 # DEBUG LOG: ### Starting test SADD overflows the maximum allowed integers in an intset - single in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:41:07.219 # DEBUG LOG: ### Starting test SADD overflows the maximum allowed elements in a listpack - single in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:41:07.451 # DEBUG LOG: ### Starting test SADD overflows the maximum allowed integers in an intset - multiple in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:41:07.523 # DEBUG LOG: ### Starting test SADD overflows the maximum allowed elements in a listpack - multiple in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:41:07.542 # DEBUG LOG: ### Starting test SADD overflows the maximum allowed integers in an intset - single_multiple in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:41:07.611 # DEBUG LOG: ### Starting test SADD overflows the maximum allowed elements in a listpack - single_multiple in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:41:07.643 # DEBUG LOG: ### Starting test Variadic SADD in tests/unit/type/set.tcl
+307219:M 05 Dec 2026 19:41:07.661 # DEBUG LOG: ### Starting test Set encoding after DEBUG RELOAD in tests/unit/type/set.tcl
+qemu-system-x86_64: terminating on signal 15 from pid 780 (/opt/hatch/bin/hatch-execd)

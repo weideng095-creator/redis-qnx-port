@@ -1,0 +1,16 @@
+Cleanup: may take some time... OK
+Starting test server at port 21079
+[ready]: 20418
+Testing integration/aof
+[ignore]: Not supported on external server
+[1/1 done]: integration/aof (0 seconds)
+
+                   The End
+
+Execution time of different units:
+  0 seconds - integration/aof
+
+\o/ All tests passed without errors!
+
+Cleanup: may take some time... OK
+exit=0

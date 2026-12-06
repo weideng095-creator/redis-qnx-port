@@ -1,0 +1,64 @@
+QNX_HOST=/home/hatch/qnx800/host/linux/x86_64
+QNX_TARGET=/home/hatch/qnx800/target/qnx
+MAKEFLAGS=-I/home/hatch/qnx800/target/qnx/usr/include
+cd src && make all
+make[1]: Entering directory '/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src'
+    [34mCC[0m [33mMakefile.dep[0m
+    [34mCC[0m [33mthreads_mngr.o[0m
+    [34mCC[0m [33mae.o[0m
+    [34mCC[0m [33manet.o[0m
+    [34mCC[0m [33mdict.o[0m
+    [34mCC[0m [33mebuckets.o[0m
+In file included from ae_epoll.c:11,
+                 from ae.c:35:
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include/sys/epoll.h:75:1: warning: function declaration isn't a prototype [-Wstrict-prototypes]
+   75 | void epoll_server_info_release();
+      | ^~~~
+    [34mCC[0m [33mmstr.o[0m
+    [34mCC[0m [33mkvstore.o[0m
+    [34mCC[0m [33mserver.o[0m
+    [34mCC[0m [33msds.o[0m
+    [34mCC[0m [33mzmalloc.o[0m
+    [34mCC[0m [33mlzf_c.o[0m
+    [34mCC[0m [33mlzf_d.o[0m
+    [34mCC[0m [33mpqsort.o[0m
+    [34mCC[0m [33mzipmap.o[0m
+pqsort.c:49: warning: "min" redefined
+   49 | #define min(a, b)       (a) < (b) ? a : b
+      | 
+In file included from pqsort.c:43:
+/home/hatch/qnx800/target/qnx/usr/include/stdlib.h:248: note: this is the location of the previous definition
+  248 | #  define min(a,b) (((a) < (b)) ? (a) : (b))
+      | 
+    [34mCC[0m [33msha1.o[0m
+    [34mCC[0m [33mziplist.o[0m
+    [34mCC[0m [33mrelease.o[0m
+    [34mCC[0m [33mnetworking.o[0m
+    [34mCC[0m [33mutil.o[0m
+util.c: In function 'getTimeZone':
+util.c:1037:21: error: storage size of 'tz' isn't known
+ 1037 |     struct timezone tz;
+      |                     ^~
+util.c:1037:21: warning: unused variable 'tz' [-Wunused-variable]
+util.c:1043:1: warning: control reaches end of non-void function [-Wreturn-type]
+ 1043 | }
+      | ^
+make[1]: *** [Makefile:448: util.o] Error 1
+make[1]: *** Waiting for unfinished jobs....
+In file included from networking.c:14:
+networking.c: In function '_writevToClient':
+networking.c:1846:22: error: 'IOV_MAX' undeclared (first use in this function); did you mean 'INT_MAX'?
+ 1846 |     int iovmax = min(IOV_MAX, c->conn->iovcnt);
+      |                      ^~~~~~~
+server.h:88:21: note: in definition of macro 'min'
+   88 | #define min(a, b) ((a) < (b) ? (a) : (b))
+      |                     ^
+networking.c:1846:22: note: each undeclared identifier is reported only once for each function it appears in
+ 1846 |     int iovmax = min(IOV_MAX, c->conn->iovcnt);
+      |                      ^~~~~~~
+server.h:88:21: note: in definition of macro 'min'
+   88 | #define min(a, b) ((a) < (b) ? (a) : (b))
+      |                     ^
+make[1]: *** [Makefile:448: networking.o] Error 1
+make[1]: Leaving directory '/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src'
+make: *** [Makefile:6: all] Error 2

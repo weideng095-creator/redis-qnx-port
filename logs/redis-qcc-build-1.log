@@ -1,0 +1,159 @@
+QNX_HOST=/home/hatch/qnx800/host/linux/x86_64
+QNX_TARGET=/home/hatch/qnx800/target/qnx
+MAKEFLAGS=-I/home/hatch/qnx800/target/qnx/usr/include
+cd src && make all
+make[1]: Entering directory '/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src'
+    [34mCC[0m [33mMakefile.dep[0m
+rm -rf redis-server redis-sentinel redis-cli redis-benchmark redis-check-rdb redis-check-aof *.o *.gcda *.gcno *.gcov redis.info lcov-html Makefile.dep *.so
+rm -f threads_mngr.d adlist.d quicklist.d ae.d anet.d dict.d ebuckets.d mstr.d kvstore.d server.d sds.d zmalloc.d lzf_c.d lzf_d.d pqsort.d zipmap.d sha1.d ziplist.d release.d networking.d util.d object.d db.d replication.d rdb.d t_string.d t_list.d t_set.d t_zset.d t_hash.d config.d aof.d pubsub.d multi.d debug.d sort.d intset.d syncio.d cluster.d cluster_legacy.d crc16.d endianconv.d slowlog.d eval.d bio.d rio.d rand.d memtest.d syscheck.d crcspeed.d crc64.d bitops.d sentinel.d notify.d setproctitle.d blocked.d hyperloglog.d latency.d sparkline.d redis-check-rdb.d redis-check-aof.d geo.d lazyfree.d module.d evict.d expire.d geohash.d geohash_helper.d childinfo.d defrag.d siphash.d rax.d t_stream.d listpack.d localtime.d lolwut.d lolwut5.d lolwut6.d acl.d tracking.d socket.d tls.d sha256.d timeout.d setcpuaffinity.d monotonic.d mt19937-64.d resp_parser.d call_reply.d script_lua.d script.d functions.d function_lua.d commands.d strl.d connection.d unix.d logreqres.d anet.d adlist.d dict.d redis-cli.d zmalloc.d release.d ae.d redisassert.d crcspeed.d crc64.d siphash.d crc16.d monotonic.d cli_common.d mt19937-64.d strl.d cli_commands.d ae.d anet.d redis-benchmark.d adlist.d dict.d zmalloc.d redisassert.d release.d crcspeed.d crc64.d siphash.d crc16.d monotonic.d cli_common.d mt19937-64.d strl.d
+    [34mGEN[0m [33mcommands.def[0m
+(cd ../deps && make distclean)
+make[2]: Entering directory '/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps'
+(cd hiredis && make clean) > /dev/null || true
+(cd linenoise && make clean) > /dev/null || true
+(cd lua && make clean) > /dev/null || true
+(cd jemalloc && [ -f Makefile ] && make distclean) > /dev/null || true
+(cd hdr_histogram && make clean) > /dev/null || true
+(cd fpconv && make clean) > /dev/null || true
+(rm -f .make-*)
+make[2]: Leaving directory '/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps'
+(cd modules && make clean)
+make[2]: Entering directory '/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/modules'
+rm -rf *.xo *.so
+make[2]: Leaving directory '/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/modules'
+(cd ../tests/modules && make clean)
+make[2]: Entering directory '/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/tests/modules'
+rm -f commandfilter.so basics.so testrdb.so fork.so infotest.so propagate.so misc.so hooks.so blockonkeys.so blockonbackground.so scan.so datatype.so datatype2.so auth.so keyspace_events.so blockedclient.so getkeys.so getchannels.so test_lazyfree.so timer.so defragtest.so keyspecs.so hash.so zset.so stream.so mallocsize.so aclcheck.so list.so subcommands.so reply.so cmdintrospection.so eventloop.so moduleconfigs.so moduleconfigstwo.so publish.so usercall.so postnotifications.so moduleauthtwo.so rdbloadsave.so crash.so commandfilter.xo basics.xo testrdb.xo fork.xo infotest.xo propagate.xo misc.xo hooks.xo blockonkeys.xo blockonbackground.xo scan.xo datatype.xo datatype2.xo auth.xo keyspace_events.xo blockedclient.xo getkeys.xo getchannels.xo test_lazyfree.xo timer.xo defragtest.xo keyspecs.xo hash.xo zset.xo stream.xo mallocsize.xo aclcheck.xo list.xo subcommands.xo reply.xo cmdintrospection.xo eventloop.xo moduleconfigs.xo moduleconfigstwo.xo publish.xo usercall.xo postnotifications.xo moduleauthtwo.xo rdbloadsave.xo crash.xo
+make[2]: Leaving directory '/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/tests/modules'
+(rm -f .make-*)
+echo STD=-pedantic -DREDIS_STATIC='' -std=gnu11 >> .make-settings
+echo WARN=-Wall -W -Wno-missing-field-initializers -Werror=deprecated-declarations -Wstrict-prototypes >> .make-settings
+echo OPT=-O3 -flto=auto -fno-omit-frame-pointer >> .make-settings
+echo MALLOC=libc >> .make-settings
+echo BUILD_TLS= >> .make-settings
+echo USE_SYSTEMD= >> .make-settings
+echo CFLAGS=-I/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include >> .make-settings
+echo LDFLAGS=-L/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/x86_64/usr/local/lib >> .make-settings
+echo REDIS_CFLAGS= >> .make-settings
+echo REDIS_LDFLAGS= >> .make-settings
+echo PREV_FINAL_CFLAGS=-pedantic -DREDIS_STATIC='' -std=gnu11 -Wall -W -Wno-missing-field-initializers -Werror=deprecated-declarations -Wstrict-prototypes -O3 -flto=auto -fno-omit-frame-pointer -g -ggdb -I/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include  -I../deps/hiredis -I../deps/linenoise -I../deps/lua/src -I../deps/hdr_histogram -I../deps/fpconv >> .make-settings
+echo PREV_FINAL_LDFLAGS=-L/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/x86_64/usr/local/lib -O3 -flto=auto -fno-omit-frame-pointer  -g -ggdb -rdynamic >> .make-settings
+(cd ../deps && make hiredis linenoise lua hdr_histogram fpconv)
+make[2]: Entering directory '/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps'
+(cd hiredis && make clean) > /dev/null || true
+(cd linenoise && make clean) > /dev/null || true
+(cd lua && make clean) > /dev/null || true
+(cd jemalloc && [ -f Makefile ] && make distclean) > /dev/null || true
+(cd hdr_histogram && make clean) > /dev/null || true
+Processing json files...
+Linking container command to subcommands...
+Checking all commands...
+Generating commands.def...
+All done, exiting.
+(cd fpconv && make clean) > /dev/null || true
+(rm -f .make-*)
+(echo "-I/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include" > .make-cflags)
+(echo "-L/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/x86_64/usr/local/lib" > .make-ldflags)
+[32;1mMAKE[0m [37;1mhiredis[0m
+[32;1mMAKE[0m [37;1mlinenoise[0m
+cd hiredis && make static 
+[32;1mMAKE[0m [37;1mlua[0m
+cd linenoise && make
+cd lua/src && make all CFLAGS="-Wall -DLUA_ANSI -DENABLE_CJSON_GLOBAL -DREDIS_STATIC='' -DLUA_USE_MKSTEMP -I/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include -O2 " MYLDFLAGS="-L/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/x86_64/usr/local/lib" AR="x86_64-pc-nto-qnx8.0.0-ar rc"
+[32;1mMAKE[0m [37;1mhdr_histogram[0m
+cd hdr_histogram && make
+make[3]: Entering directory '/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis'
+make[3]: Entering directory '/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/linenoise'
+qcc -Vgcc_ntox86_64  -Wall -Os -g -I/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include -c linenoise.c
+make[3]: Entering directory '/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/lua/src'
+qcc -Vgcc_ntox86_64 -Wall -DLUA_ANSI -DENABLE_CJSON_GLOBAL -DREDIS_STATIC='' -DLUA_USE_MKSTEMP -I/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include -O2    -c -o lapi.o lapi.c
+make[3]: Entering directory '/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hdr_histogram'
+qcc -Vgcc_ntox86_64 -std=c99 -Wall -Os -g -I/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include -DHDR_MALLOC_INCLUDE=\"hdr_redis_malloc.h\" -c  hdr_histogram.c 
+qcc -Vgcc_ntox86_64 -std=c99 -c -O3 -fPIC  -I/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include -Wall -Wextra -Werror -Wstrict-prototypes -Wwrite-strings -Wno-missing-field-initializers -g -ggdb  -pedantic alloc.c
+qcc -Vgcc_ntox86_64 -std=c99 -c -O3 -fPIC  -I/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include -Wall -Wextra -Werror -Wstrict-prototypes -Wwrite-strings -Wno-missing-field-initializers -g -ggdb  -pedantic net.c
+qcc -Vgcc_ntox86_64 -std=c99 -c -O3 -fPIC  -I/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include -Wall -Wextra -Werror -Wstrict-prototypes -Wwrite-strings -Wno-missing-field-initializers -g -ggdb  -pedantic hiredis.c
+x86_64-pc-nto-qnx8.0.0-ar rcs libhdrhistogram.a hdr_histogram.o
+make[3]: Leaving directory '/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hdr_histogram'
+[32;1mMAKE[0m [37;1mfpconv[0m
+cd fpconv && make
+make[3]: Entering directory '/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/fpconv'
+qcc -Vgcc_ntox86_64  -Wall -Os -g -I/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include -c  fpconv_dtoa.c 
+make[3]: Leaving directory '/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/linenoise'
+qcc -Vgcc_ntox86_64 -Wall -DLUA_ANSI -DENABLE_CJSON_GLOBAL -DREDIS_STATIC='' -DLUA_USE_MKSTEMP -I/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include -O2    -c -o lcode.o lcode.c
+x86_64-pc-nto-qnx8.0.0-ar rcs libfpconv.a fpconv_dtoa.o
+qcc -Vgcc_ntox86_64 -std=c99 -c -O3 -fPIC  -I/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include -Wall -Wextra -Werror -Wstrict-prototypes -Wwrite-strings -Wno-missing-field-initializers -g -ggdb  -pedantic sds.c
+make[3]: Leaving directory '/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/fpconv'
+qcc -Vgcc_ntox86_64 -Wall -DLUA_ANSI -DENABLE_CJSON_GLOBAL -DREDIS_STATIC='' -DLUA_USE_MKSTEMP -I/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include -O2    -c -o ldebug.o ldebug.c
+qcc -Vgcc_ntox86_64 -std=c99 -c -O3 -fPIC  -I/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include -Wall -Wextra -Werror -Wstrict-prototypes -Wwrite-strings -Wno-missing-field-initializers -g -ggdb  -pedantic async.c
+qcc -Vgcc_ntox86_64 -Wall -DLUA_ANSI -DENABLE_CJSON_GLOBAL -DREDIS_STATIC='' -DLUA_USE_MKSTEMP -I/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include -O2    -c -o ldo.o ldo.c
+qcc -Vgcc_ntox86_64 -std=c99 -c -O3 -fPIC  -I/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include -Wall -Wextra -Werror -Wstrict-prototypes -Wwrite-strings -Wno-missing-field-initializers -g -ggdb  -pedantic read.c
+qcc -Vgcc_ntox86_64 -Wall -DLUA_ANSI -DENABLE_CJSON_GLOBAL -DREDIS_STATIC='' -DLUA_USE_MKSTEMP -I/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include -O2    -c -o ldump.o ldump.c
+qcc -Vgcc_ntox86_64 -std=c99 -c -O3 -fPIC  -I/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include -Wall -Wextra -Werror -Wstrict-prototypes -Wwrite-strings -Wno-missing-field-initializers -g -ggdb  -pedantic sockcompat.c
+qcc -Vgcc_ntox86_64 -Wall -DLUA_ANSI -DENABLE_CJSON_GLOBAL -DREDIS_STATIC='' -DLUA_USE_MKSTEMP -I/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include -O2    -c -o lfunc.o lfunc.c
+qcc -Vgcc_ntox86_64 -Wall -DLUA_ANSI -DENABLE_CJSON_GLOBAL -DREDIS_STATIC='' -DLUA_USE_MKSTEMP -I/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include -O2    -c -o lgc.o lgc.c
+qcc -Vgcc_ntox86_64 -Wall -DLUA_ANSI -DENABLE_CJSON_GLOBAL -DREDIS_STATIC='' -DLUA_USE_MKSTEMP -I/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include -O2    -c -o llex.o llex.c
+qcc -Vgcc_ntox86_64 -Wall -DLUA_ANSI -DENABLE_CJSON_GLOBAL -DREDIS_STATIC='' -DLUA_USE_MKSTEMP -I/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include -O2    -c -o lmem.o lmem.c
+x86_64-pc-nto-qnx8.0.0-ar rcs libhiredis.a alloc.o net.o hiredis.o sds.o async.o read.o sockcompat.o
+make[3]: Leaving directory '/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis'
+qcc -Vgcc_ntox86_64 -Wall -DLUA_ANSI -DENABLE_CJSON_GLOBAL -DREDIS_STATIC='' -DLUA_USE_MKSTEMP -I/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include -O2    -c -o lobject.o lobject.c
+qcc -Vgcc_ntox86_64 -Wall -DLUA_ANSI -DENABLE_CJSON_GLOBAL -DREDIS_STATIC='' -DLUA_USE_MKSTEMP -I/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include -O2    -c -o lopcodes.o lopcodes.c
+qcc -Vgcc_ntox86_64 -Wall -DLUA_ANSI -DENABLE_CJSON_GLOBAL -DREDIS_STATIC='' -DLUA_USE_MKSTEMP -I/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include -O2    -c -o lparser.o lparser.c
+qcc -Vgcc_ntox86_64 -Wall -DLUA_ANSI -DENABLE_CJSON_GLOBAL -DREDIS_STATIC='' -DLUA_USE_MKSTEMP -I/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include -O2    -c -o lstate.o lstate.c
+qcc -Vgcc_ntox86_64 -Wall -DLUA_ANSI -DENABLE_CJSON_GLOBAL -DREDIS_STATIC='' -DLUA_USE_MKSTEMP -I/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include -O2    -c -o lstring.o lstring.c
+qcc -Vgcc_ntox86_64 -Wall -DLUA_ANSI -DENABLE_CJSON_GLOBAL -DREDIS_STATIC='' -DLUA_USE_MKSTEMP -I/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include -O2    -c -o ltable.o ltable.c
+qcc -Vgcc_ntox86_64 -Wall -DLUA_ANSI -DENABLE_CJSON_GLOBAL -DREDIS_STATIC='' -DLUA_USE_MKSTEMP -I/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include -O2    -c -o ltm.o ltm.c
+qcc -Vgcc_ntox86_64 -Wall -DLUA_ANSI -DENABLE_CJSON_GLOBAL -DREDIS_STATIC='' -DLUA_USE_MKSTEMP -I/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include -O2    -c -o lundump.o lundump.c
+qcc -Vgcc_ntox86_64 -Wall -DLUA_ANSI -DENABLE_CJSON_GLOBAL -DREDIS_STATIC='' -DLUA_USE_MKSTEMP -I/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include -O2    -c -o lvm.o lvm.c
+qcc -Vgcc_ntox86_64 -Wall -DLUA_ANSI -DENABLE_CJSON_GLOBAL -DREDIS_STATIC='' -DLUA_USE_MKSTEMP -I/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include -O2    -c -o lzio.o lzio.c
+qcc -Vgcc_ntox86_64 -Wall -DLUA_ANSI -DENABLE_CJSON_GLOBAL -DREDIS_STATIC='' -DLUA_USE_MKSTEMP -I/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include -O2    -c -o strbuf.o strbuf.c
+qcc -Vgcc_ntox86_64 -Wall -DLUA_ANSI -DENABLE_CJSON_GLOBAL -DREDIS_STATIC='' -DLUA_USE_MKSTEMP -I/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include -O2    -c -o fpconv.o fpconv.c
+qcc -Vgcc_ntox86_64 -Wall -DLUA_ANSI -DENABLE_CJSON_GLOBAL -DREDIS_STATIC='' -DLUA_USE_MKSTEMP -I/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include -O2    -c -o lauxlib.o lauxlib.c
+qcc -Vgcc_ntox86_64 -Wall -DLUA_ANSI -DENABLE_CJSON_GLOBAL -DREDIS_STATIC='' -DLUA_USE_MKSTEMP -I/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include -O2    -c -o lbaselib.o lbaselib.c
+qcc -Vgcc_ntox86_64 -Wall -DLUA_ANSI -DENABLE_CJSON_GLOBAL -DREDIS_STATIC='' -DLUA_USE_MKSTEMP -I/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include -O2    -c -o ldblib.o ldblib.c
+qcc -Vgcc_ntox86_64 -Wall -DLUA_ANSI -DENABLE_CJSON_GLOBAL -DREDIS_STATIC='' -DLUA_USE_MKSTEMP -I/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include -O2    -c -o liolib.o liolib.c
+qcc -Vgcc_ntox86_64 -Wall -DLUA_ANSI -DENABLE_CJSON_GLOBAL -DREDIS_STATIC='' -DLUA_USE_MKSTEMP -I/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include -O2    -c -o lmathlib.o lmathlib.c
+qcc -Vgcc_ntox86_64 -Wall -DLUA_ANSI -DENABLE_CJSON_GLOBAL -DREDIS_STATIC='' -DLUA_USE_MKSTEMP -I/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include -O2    -c -o loslib.o loslib.c
+qcc -Vgcc_ntox86_64 -Wall -DLUA_ANSI -DENABLE_CJSON_GLOBAL -DREDIS_STATIC='' -DLUA_USE_MKSTEMP -I/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include -O2    -c -o ltablib.o ltablib.c
+qcc -Vgcc_ntox86_64 -Wall -DLUA_ANSI -DENABLE_CJSON_GLOBAL -DREDIS_STATIC='' -DLUA_USE_MKSTEMP -I/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include -O2    -c -o lstrlib.o lstrlib.c
+qcc -Vgcc_ntox86_64 -Wall -DLUA_ANSI -DENABLE_CJSON_GLOBAL -DREDIS_STATIC='' -DLUA_USE_MKSTEMP -I/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include -O2    -c -o loadlib.o loadlib.c
+qcc -Vgcc_ntox86_64 -Wall -DLUA_ANSI -DENABLE_CJSON_GLOBAL -DREDIS_STATIC='' -DLUA_USE_MKSTEMP -I/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include -O2    -c -o linit.o linit.c
+qcc -Vgcc_ntox86_64 -Wall -DLUA_ANSI -DENABLE_CJSON_GLOBAL -DREDIS_STATIC='' -DLUA_USE_MKSTEMP -I/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include -O2    -c -o lua_cjson.o lua_cjson.c
+qcc -Vgcc_ntox86_64 -Wall -DLUA_ANSI -DENABLE_CJSON_GLOBAL -DREDIS_STATIC='' -DLUA_USE_MKSTEMP -I/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include -O2    -c -o lua_struct.o lua_struct.c
+qcc -Vgcc_ntox86_64 -Wall -DLUA_ANSI -DENABLE_CJSON_GLOBAL -DREDIS_STATIC='' -DLUA_USE_MKSTEMP -I/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include -O2    -c -o lua_cmsgpack.o lua_cmsgpack.c
+qcc -Vgcc_ntox86_64 -Wall -DLUA_ANSI -DENABLE_CJSON_GLOBAL -DREDIS_STATIC='' -DLUA_USE_MKSTEMP -I/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include -O2    -c -o lua_bit.o lua_bit.c
+qcc -Vgcc_ntox86_64 -Wall -DLUA_ANSI -DENABLE_CJSON_GLOBAL -DREDIS_STATIC='' -DLUA_USE_MKSTEMP -I/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include -O2    -c -o lua.o lua.c
+qcc -Vgcc_ntox86_64 -Wall -DLUA_ANSI -DENABLE_CJSON_GLOBAL -DREDIS_STATIC='' -DLUA_USE_MKSTEMP -I/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include -O2    -c -o luac.o luac.c
+qcc -Vgcc_ntox86_64 -Wall -DLUA_ANSI -DENABLE_CJSON_GLOBAL -DREDIS_STATIC='' -DLUA_USE_MKSTEMP -I/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include -O2    -c -o print.o print.c
+x86_64-pc-nto-qnx8.0.0-ar rc liblua.a lapi.o lcode.o ldebug.o ldo.o ldump.o lfunc.o lgc.o llex.o lmem.o lobject.o lopcodes.o lparser.o lstate.o lstring.o ltable.o ltm.o lundump.o lvm.o lzio.o strbuf.o fpconv.o lauxlib.o lbaselib.o ldblib.o liolib.o lmathlib.o loslib.o ltablib.o lstrlib.o loadlib.o linit.o lua_cjson.o lua_struct.o lua_cmsgpack.o lua_bit.o	# DLL needs all object files
+x86_64-pc-nto-qnx8.0.0-ranlib liblua.a
+qcc -Vgcc_ntox86_64 -o lua -L/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/x86_64/usr/local/lib lua.o liblua.a -lm 
+qcc -Vgcc_ntox86_64 -o luac -L/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/x86_64/usr/local/lib luac.o print.o liblua.a -lm 
+make[3]: Leaving directory '/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/lua/src'
+make[2]: Leaving directory '/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps'
+    [34mCC[0m [33mthreads_mngr.o[0m
+    [34mCC[0m [33madlist.o[0m
+    [34mCC[0m [33mquicklist.o[0m
+    [34mCC[0m [33mae.o[0m
+In file included from /home/hatch/qnx800/target/qnx/usr/include/sys/types.h:30,
+                 from threads_mngr.h:13,
+                 from threads_mngr.c:9:
+/home/hatch/qnx800/target/qnx/usr/include/sys/platform.h:172:18: error: #error This version of XOPEN_SOURCE is not supported
+  172 |                 #error This version of XOPEN_SOURCE is not supported
+      |                  ^~~~~
+In file included from /home/hatch/qnx800/target/qnx/usr/include/stdint.h:23,
+                 from monotonic.h:15,
+                 from ae.h:15,
+                 from ae.c:12:
+/home/hatch/qnx800/target/qnx/usr/include/sys/platform.h:172:18: error: #error This version of XOPEN_SOURCE is not supported
+  172 |                 #error This version of XOPEN_SOURCE is not supported
+      |                  ^~~~~
+make[1]: *** [Makefile:448: threads_mngr.o] Error 1
+make[1]: *** Waiting for unfinished jobs....
+In file included from ae_epoll.c:11,
+                 from ae.c:35:
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/usr/include/sys/epoll.h:75:1: warning: function declaration isn't a prototype [-Wstrict-prototypes]
+   75 | void epoll_server_info_release();
+      | ^~~~
+make[1]: *** [Makefile:448: ae.o] Error 1
+make[1]: Leaving directory '/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src'
+make: *** [Makefile:6: all] Error 2

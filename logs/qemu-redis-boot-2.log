@@ -1,0 +1,94 @@
+
+non UEFI or UEFI+CSM boot
+ACPI table not found (0x4746434d)
+System behaves poorly without PCID support.
+overriding mask for controller 2, vector_base 0
+---> Starting slogger2
+---> Starting PCI Services
+---> Starting fsevmgr
+# ---> Starting devb
+Path=0 - Intel 82371SB---> Mounting file systems
+
+ target=0 lun=0     Direct-Access(0) -          QEMU HARDDISK    Rev: 2.5+
+Path=1 - Intel 82371SB
+ target=0 lun=0            CD-ROM(5) - QEMU     QEMU DVD-ROM     Rev: 2.5+
+---> Mounting file systems
+---> Starting Networking
+---> Starting sshd
+Memory fault (core dumped) 
+---> Starting misc
+=== REDIS QNX SMOKE TEST START ===
+282642:C 05 Dec 2026 18:27:56.900 * oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+282642:C 05 Dec 2026 18:27:56.908 * Redis version=7.4.5, bits=64, commit=00000000, modified=1, pid=282642, just started
+282642:C 05 Dec 2026 18:27:56.908 * Configuration loaded
+282642:M 05 Dec 2026 18:27:56.920 * Increased maximum number of open files to 10032 (it was originally set to 1000).
+282642:M 05 Dec 2026 18:27:56.921 * monotonic clock: POSIX clock_gettime
+                _._                                                  
+           _.-``__ ''-._                                             
+      _.-``    `.  `_.  ''-._           Redis Community Edition      
+  .-`` .-```.  ```\/    _.,_ ''-._     7.4.5 (00000000/1) 64 bit
+ (    '      ,       .-`  | `,    )     Running in standalone mode
+ |`-._`-...-` __...-.``-._|'` _.-'|     Port: 6379
+ |    `-._   `._    /     _.-'    |     PID: 282642
+  `-._    `-._  `-./  _.-'    _.-'                                   
+ |`-._`-._    `-.__.-'    _.-'_.-'|                                  
+ |    `-._`-._        _.-'_.-'    |           https://redis.io       
+  `-._    `-._`-.__.-'_.-'    _.-'                                   
+ |`-._`-._    `-.__.-'    _.-'_.-'|                                  
+ |    `-._`-._        _.-'_.-'    |                                  
+  `-._    `-._`-.__.-'_.-'    _.-'                                   
+      `-._    `-.__.-'    _.-'                                       
+          `-._        _.-'                                           
+              `-.__.-'                                               
+
+282642:M 05 Dec 2026 18:27:56.970 # WARNING: The TCP backlog setting of 511 cannot be enforced because SOMAXCONN is set to the lower value of 128.
+282642:M 05 Dec 2026 18:27:57.056 * Server initialized
+282642:M 05 Dec 2026 18:27:57.060 * Ready to accept connections tcp
+282642:M 05 Dec 2026 18:27:57.061 * Ready to accept connections unix
+--- redis-cli over TCP ---
+PONG
+OK
+"hello"
+(integer) 1
+(integer) 1
+(integer) 1
+--- redis-cli over unix socket ---
+PONG
+--- redis INFO server ---
+# Server
+redis_version:7.4.5
+redis_git_sha1:00000000
+redis_git_dirty:1
+redis_build_id:98673f914f34d15
+redis_mode:standalone
+os:QNX 8.0.0 x86pc
+arch_bits:64
+monotonic_clock:POSIX clock_gettime
+multiplexing_api:epoll
+atomicvar_api:c11-builtin
+gcc_version:12.2.0
+process_id:282642
+process_supervised:no
+run_id:2d3a683c5567bf0b0bfb29928b4b4790f2ce6461
+tcp_port:6379
+server_time_usec:1796495287587005
+uptime_in_seconds:11
+uptime_in_days:0
+hz:10
+configured_hz:10
+lru_clock:1333175
+executable:/system/usr/local/bin/redis-server
+config_file:/system/usr/local/etc/redis.conf
+io_threads_active:0
+listener0:name=tcp,bind=127.0.0.1,port=6379
+listener1:name=unix,bind=/tmp/redis.sock
+282642:M 05 Dec 2026 18:28:07.665 * User requested shutdown...
+282642:M 05 Dec 2026 18:28:07.668 * Removing the unix socket file.
+282642:M 05 Dec 2026 18:28:07.670 # Redis is now ready to exit, bye bye...
+=== REDIS QNX SMOKE TEST END ===
+
+To exit QEMU, type <ctrl>a x
+
+[?7hProcess count:21
+Startup complete
+QNX noname 8.0.0 2026/10/30-09:10:05EDT x86pc x86_64

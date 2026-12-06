@@ -1,0 +1,112 @@
+c[?7l[2J[0mSeaBIOS (version 1.16.3-debian-1.16.3-2)
+
+
+iPXE (https://ipxe.org) 00:03.0 CA00 PCI2.10 PnP PMM+3EFCADB0+3EF0ADB0 CA00
+Press Ctrl-B to configure iPXE (PCI 00:03.0)...                                                                               
+
+
+Booting from ROM..
+non UEFI or UEFI+CSM boot
+ACPI table not found (0x4746434d)
+System behaves poorly without PCID support.
+overriding mask for controller 2, vector_base 0
+---> Starting slogger2
+---> Starting PCI Services
+---> Starting fsevmgr
+---> Starting devb
+# ---> Mounting file systems
+Path=0 - Intel 82371SB
+ target=0 lun=0     Direct-Access(0) -          QEMU HARDDISK    Rev: 2.5+
+Path=1 - Intel 82371SB
+ target=0 lun=0            CD-ROM(5) - QEMU     QEMU DVD-ROM     Rev: 2.5+
+---> Mounting file systems
+---> Starting Networking
+---> Starting sshd
+Memory fault (core dumped) 
+---> Starting misc
+===== ROUND5B TESTS START =====
+319508:C 05 Dec 2026 18:41:33.517 * oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+319508:C 05 Dec 2026 18:41:33.535 * Redis version=7.4.5, bits=64, commit=00000000, modified=1, pid=319508, just started
+319508:C 05 Dec 2026 18:41:33.537 * Configuration loaded
+319508:M 05 Dec 2026 18:41:33.563 * Increased maximum number of open files to 10032 (it was originally set to 1000).
+319508:M 05 Dec 2026 18:41:33.566 * monotonic clock: POSIX clock_gettime
+                _._                                                  
+           _.-``__ ''-._                                             
+      _.-``    `.  `_.  ''-._           Redis Community Edition      
+  .-`` .-```.  ```\/    _.,_ ''-._     7.4.5 (00000000/1) 64 bit
+ (    '      ,       .-`  | `,    )     Running in standalone mode
+ |`-._`-...-` __...-.``-._|'` _.-'|     Port: 6379
+ |    `-._   `._    /     _.-'    |     PID: 319508
+  `-._    `-._  `-./  _.-'    _.-'                                   
+ |`-._`-._    `-.__.-'    _.-'_.-'|                                  
+ |    `-._`-._        _.-'_.-'    |           https://redis.io       
+  `-._    `-._`-.__.-'_.-'    _.-'                                   
+ |`-._`-._    `-.__.-'    _.-'_.-'|                                  
+ |    `-._`-._        _.-'_.-'    |                                  
+  `-._    `-._`-.__.-'_.-'    _.-'                                   
+      `-._    `-.__.-'    _.-'                                       
+          `-._        _.-'                                           
+              `-.__.-'                                               
+
+319508:M 05 Dec 2026 18:41:33.676 # WARNING: The TCP backlog setting of 511 cannot be enforced because SOMAXCONN is set to the lower value of 128.
+319508:M 05 Dec 2026 18:41:33.744 * Server initialized
+319508:M 05 Dec 2026 18:41:33.751 * Ready to accept connections tcp
+319508:M 05 Dec 2026 18:41:33.752 * Ready to accept connections unix
+server ready after 1 tries
+(integer) 20
+--- TEST1 SAVE (synchronous) ---
+319508:M 05 Dec 2026 18:41:36.161 * DB saved on disk
+OK
+total 16
+drwxr-xr-x  2 root root 4096 2026-12-05 18:41 .
+drwxrwxrwt  3 root root 4096 2026-12-05 18:41 ..
+-rw-r--r--  1 root root  415 2026-12-05 18:41 dump.rdb
+--- TEST2 BGSAVE (first) ---
+319508:M 05 Dec 2026 18:41:36.367 * Background saving started by pid 471059
+Background saving started
+471059:C 05 Dec 2026 18:41:36.541 * DB saved on disk
+471059:C 05 Dec 2026 18:41:36.542 * Fork CoW for RDB: current 0 MB, peak 0 MB, average 0 MB
+319508:M 05 Dec 2026 18:41:36.577 * Background saving terminated with success
+rdb_last_bgsave_status:ok
+rdb_saves:2
+total 16
+drwxr-xr-x  2 root root 4096 2026-12-05 18:41 .
+drwxrwxrwt  3 root root 4096 2026-12-05 18:41 ..
+-rw-r--r--  1 root root  415 2026-12-05 18:41 dump.rdb
+--- TEST3 BGSAVE (second) ---
+319508:M 05 Dec 2026 18:41:38.237 * Background saving started by pid 618518
+Background saving started
+618518:C 05 Dec 2026 18:41:38.475 * DB saved on disk
+618518:C 05 Dec 2026 18:41:38.476 * Fork CoW for RDB: current 0 MB, peak 0 MB, average 0 MB
+319508:M 05 Dec 2026 18:41:38.576 * Background saving terminated with success
+rdb_last_bgsave_status:ok
+rdb_saves:3
+total 16
+drwxr-xr-x  2 root root 4096 2026-12-05 18:41 .
+drwxrwxrwt  3 root root 4096 2026-12-05 18:41 ..
+-rw-r--r--  1 root root  415 2026-12-05 18:41 dump.rdb
+--- TEST4 BGSAVE on empty DB ---
+319508:M 05 Dec 2026 18:41:40.047 * DB saved on disk
+OK
+319508:M 05 Dec 2026 18:41:40.175 * Background saving started by pid 811027
+Background saving started
+811027:C 05 Dec 2026 18:41:40.421 * DB saved on disk
+811027:C 05 Dec 2026 18:41:40.423 * Fork CoW for RDB: current 0 MB, peak 0 MB, average 0 MB
+319508:M 05 Dec 2026 18:41:40.522 * Background saving terminated with success
+rdb_last_bgsave_status:ok
+rdb_saves:4
+total 16
+drwxr-xr-x  2 root root 4096 2026-12-05 18:41 .
+drwxrwxrwt  3 root root 4096 2026-12-05 18:41 ..
+-rw-r--r--  1 root root   88 2026-12-05 18:41 dump.rdb
+319508:M 05 Dec 2026 18:41:41.975 * User requested shutdown...
+319508:M 05 Dec 2026 18:41:41.979 * Removing the unix socket file.
+319508:M 05 Dec 2026 18:41:41.981 # Redis is now ready to exit, bye bye...
+===== ROUND5B TESTS END =====
+
+To exit QEMU, type <ctrl>a x
+
+[?7hProcess count:21
+Startup complete
+QNX noname 8.0.0 2026/10/30-09:10:05EDT x86pc x86_64
+qemu-system-x86_64: terminating on signal 15 from pid 780 (/opt/hatch/bin/hatch-execd)

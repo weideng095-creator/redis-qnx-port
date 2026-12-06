@@ -1,0 +1,66 @@
+
+non UEFI or UEFI+CSM boot
+ACPI table not found (0x4746434d)
+System behaves poorly without PCID support.
+overriding mask for controller 2, vector_base 0
+---> Starting slogger2
+---> Starting PCI Services
+---> Starting fsevmgr
+---> Starting devb
+# ---> Mounting file systems
+Path=0 - Intel 82371SB
+ target=0 lun=0     Direct-Access(0) -          QEMU HARDDISK    Rev: 2.5+
+Path=1 - Intel 82371SB
+ target=0 lun=0            CD-ROM(5) - QEMU     QEMU DVD-ROM     Rev: 2.5+
+---> Mounting file systems
+---> Starting Networking
+---> Starting sshd
+Memory fault (core dumped) 
+---> Starting misc
+=== REDIS QNX SMOKE TEST START ===
+282642:C 05 Dec 2026 18:24:23.222 * oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+282642:C 05 Dec 2026 18:24:23.227 * Redis version=7.4.5, bits=64, commit=00000000, modified=1, pid=282642, just started
+282642:C 05 Dec 2026 18:24:23.228 * Configuration loaded
+282642:M 05 Dec 2026 18:24:23.247 * Increased maximum number of open files to 10032 (it was originally set to 1000).
+282642:M 05 Dec 2026 18:24:23.248 * monotonic clock: POSIX clock_gettime
+                _._                                                  
+           _.-``__ ''-._                                             
+      _.-``    `.  `_.  ''-._           Redis Community Edition      
+  .-`` .-```.  ```\/    _.,_ ''-._     7.4.5 (00000000/1) 64 bit
+ (    '      ,       .-`  | `,    )     Running in standalone mode
+ |`-._`-...-` __...-.``-._|'` _.-'|     Port: 6379
+ |    `-._   `._    /     _.-'    |     PID: 282642
+  `-._    `-._  `-./  _.-'    _.-'                                   
+ |`-._`-._    `-.__.-'    _.-'_.-'|                                  
+ |    `-._`-._        _.-'_.-'    |           https://redis.io       
+  `-._    `-._`-.__.-'_.-'    _.-'                                   
+ |`-._`-._    `-.__.-'    _.-'_.-'|                                  
+ |    `-._`-._        _.-'_.-'    |                                  
+  `-._    `-._`-.__.-'_.-'    _.-'                                   
+      `-._    `-.__.-'    _.-'                                       
+          `-._        _.-'                                           
+              `-.__.-'                                               
+
+282642:M 05 Dec 2026 18:24:23.312 # WARNING: The TCP backlog setting of 511 cannot be enforced because SOMAXCONN is set to the lower value of 128.
+282642:M 05 Dec 2026 18:24:23.382 * Server initialized
+282642:M 05 Dec 2026 18:24:23.386 * Ready to accept connections tcp
+282642:M 05 Dec 2026 18:24:23.387 * Ready to accept connections unix
+--- redis-cli over TCP ---
+ldd:FATAL: Could not load library libepoll.so.1
+ldd:FATAL: Could not load library libepoll.so.1
+ldd:FATAL: Could not load library libepoll.so.1
+ldd:FATAL: Could not load library libepoll.so.1
+ldd:FATAL: Could not load library libepoll.so.1
+ldd:FATAL: Could not load library libepoll.so.1
+--- redis-cli over unix socket ---
+ldd:FATAL: Could not load library libepoll.so.1
+--- redis INFO server ---
+ldd:FATAL: Could not load library libepoll.so.1
+ldd:FATAL: Could not load library libepoll.so.1
+=== REDIS QNX SMOKE TEST END ===
+
+To exit QEMU, type <ctrl>a x
+
+[?7hProcess count:23
+Startup complete
+QNX noname 8.0.0 2026/10/30-09:10:05EDT x86pc x86_64

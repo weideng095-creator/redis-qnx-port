@@ -1,0 +1,157 @@
+c[?7l[2J[0mSeaBIOS (version 1.16.3-debian-1.16.3-2)
+
+
+iPXE (https://ipxe.org) 00:03.0 CA00 PCI2.10 PnP PMM+3EFCADB0+3EF0ADB0 CA00
+Press Ctrl-B to configure iPXE (PCI 00:03.0)...                                                                               
+
+
+Booting from ROM..
+non UEFI or UEFI+CSM boot
+ACPI table not found (0x4746434d)
+System behaves poorly without PCID support.
+overriding mask for controller 2, vector_base 0
+---> Starting slogger2
+---> Starting PCI Services
+---> Starting fsevmgr
+---> Starting devb
+# ---> Mounting file systems
+Path=0 - Intel 82371SB
+ target=0 lun=0     Direct-Access(0) -          QEMU HARDDISK    Rev: 2.5+
+Path=1 - Intel 82371SB
+ target=0 lun=0            CD-ROM(5) - QEMU     QEMU DVD-ROM     Rev: 2.5+
+---> Mounting file systems
+---> Starting Networking
+---> Starting sshd
+Memory fault (core dumped) 
+---> Starting misc
+===== ROUND5L POST-FIX VERIFICATION START =====
+--- shell limits ---
+unlimited
+--- probe control: original lzf (expect death) ---
+PROBE: calling lzf_compress(in_len=100)
+Memory fault (core dumped) 
+original probe exit status: 139
+--- probe variant: INIT_HTAB=1 build (record result) ---
+PROBE: calling lzf_compress(in_len=100)
+Memory fault (core dumped) 
+init-htab probe exit status: 139
+--- probe variant: patch 0006 build (expect survive) ---
+PROBE: calling lzf_compress(in_len=100)
+PROBE: lzf_compress returned 9
+PROBE: survived
+fixed probe exit status: 0
+--- RDB phase: stock snapshot config, compression ON (default) ---
+331796:C 05 Dec 2026 19:24:05.049 * oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+331796:C 05 Dec 2026 19:24:05.055 * Redis version=7.4.5, bits=64, commit=00000000, modified=1, pid=331796, just started
+331796:C 05 Dec 2026 19:24:05.056 * Configuration loaded
+331796:M 05 Dec 2026 19:24:05.102 * Increased maximum number of open files to 10032 (it was originally set to 1000).
+331796:M 05 Dec 2026 19:24:05.104 * monotonic clock: POSIX clock_gettime
+                _._                                                  
+           _.-``__ ''-._                                             
+      _.-``    `.  `_.  ''-._           Redis Community Edition      
+  .-`` .-```.  ```\/    _.,_ ''-._     7.4.5 (00000000/1) 64 bit
+ (    '      ,       .-`  | `,    )     Running in standalone mode
+ |`-._`-...-` __...-.``-._|'` _.-'|     Port: 6379
+ |    `-._   `._    /     _.-'    |     PID: 331796
+  `-._    `-._  `-./  _.-'    _.-'                                   
+ |`-._`-._    `-.__.-'    _.-'_.-'|                                  
+ |    `-._`-._        _.-'_.-'    |           https://redis.io       
+  `-._    `-._`-.__.-'_.-'    _.-'                                   
+ |`-._`-._    `-.__.-'    _.-'_.-'|                                  
+ |    `-._`-._        _.-'_.-'    |                                  
+  `-._    `-._`-.__.-'_.-'    _.-'                                   
+      `-._    `-.__.-'    _.-'                                       
+          `-._        _.-'                                           
+              `-.__.-'                                               
+
+331796:M 05 Dec 2026 19:24:05.199 # WARNING: The TCP backlog setting of 511 cannot be enforced because SOMAXCONN is set to the lower value of 128.
+331796:M 05 Dec 2026 19:24:05.247 * Server initialized
+331796:M 05 Dec 2026 19:24:05.258 * Ready to accept connections tcp
+331796:M 05 Dec 2026 19:24:05.289 * Ready to accept connections unix
+server ready after 1 tries
+1) "rdbcompression"
+2) "yes"
+(integer) 205
+--- BGSAVE (patched server, compression ON) ---
+331796:M 05 Dec 2026 19:24:08.334 * Background saving started by pid 499731
+Background saving started
+499731:C 05 Dec 2026 19:24:08.534 * DB saved on disk
+499731:C 05 Dec 2026 19:24:08.535 * Fork CoW for RDB: current 0 MB, peak 0 MB, average 0 MB
+331796:M 05 Dec 2026 19:24:08.556 * Background saving terminated with success
+rdb_last_bgsave_status:ok
+rdb_last_bgsave_time_sec:0
+total 24
+drwxr-xr-x  2 root root 4096 2026-12-05 19:24 .
+drwxrwxrwt  3 root root 4096 2026-12-05 19:24 ..
+-rw-r--r--  1 root root 3815 2026-12-05 19:24 dump.rdb
+used_memory:1314133
+used_memory_rss:1297493
+total_system_memory:0
+--- shutdown and restart for RDB recovery ---
+331796:M 05 Dec 2026 19:24:10.837 * User requested shutdown...
+331796:M 05 Dec 2026 19:24:10.841 * Removing the unix socket file.
+331796:M 05 Dec 2026 19:24:10.844 # Redis is now ready to exit, bye bye...
+794642:C 05 Dec 2026 19:24:14.333 * oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+794642:C 05 Dec 2026 19:24:14.338 * Redis version=7.4.5, bits=64, commit=00000000, modified=1, pid=794642, just started
+794642:C 05 Dec 2026 19:24:14.339 * Configuration loaded
+794642:M 05 Dec 2026 19:24:14.358 * Increased maximum number of open files to 10032 (it was originally set to 1000).
+794642:M 05 Dec 2026 19:24:14.360 * monotonic clock: POSIX clock_gettime
+                _._                                                  
+           _.-``__ ''-._                                             
+      _.-``    `.  `_.  ''-._           Redis Community Edition      
+  .-`` .-```.  ```\/    _.,_ ''-._     7.4.5 (00000000/1) 64 bit
+ (    '      ,       .-`  | `,    )     Running in standalone mode
+ |`-._`-...-` __...-.``-._|'` _.-'|     Port: 6379
+ |    `-._   `._    /     _.-'    |     PID: 794642
+  `-._    `-._  `-./  _.-'    _.-'                                   
+ |`-._`-._    `-.__.-'    _.-'_.-'|                                  
+ |    `-._`-._        _.-'_.-'    |           https://redis.io       
+  `-._    `-._`-.__.-'_.-'    _.-'                                   
+ |`-._`-._    `-.__.-'    _.-'_.-'|                                  
+ |    `-._`-._        _.-'_.-'    |                                  
+  `-._    `-._`-.__.-'_.-'    _.-'                                   
+      `-._    `-.__.-'    _.-'                                       
+          `-._        _.-'                                           
+              `-.__.-'                                               
+
+794642:M 05 Dec 2026 19:24:14.455 # WARNING: The TCP backlog setting of 511 cannot be enforced because SOMAXCONN is set to the lower value of 128.
+794642:M 05 Dec 2026 19:24:14.600 * Server initialized
+794642:M 05 Dec 2026 19:24:14.608 * Loading RDB produced by version 7.4.5
+794642:M 05 Dec 2026 19:24:14.610 * RDB age 6 seconds
+794642:M 05 Dec 2026 19:24:14.611 * RDB memory usage when created 1.21 Mb
+794642:M 05 Dec 2026 19:24:14.622 * Done loading RDB, keys loaded: 205, keys expired: 0.
+794642:M 05 Dec 2026 19:24:14.626 * DB loaded from disk: 0.023 seconds
+794642:M 05 Dec 2026 19:24:14.628 * Ready to accept connections tcp
+794642:M 05 Dec 2026 19:24:14.629 * Ready to accept connections unix
+server ready after 1 tries
+DBSIZE after restart:
+(integer) 205
+sample recovery checks:
+"rvalue-1"
+"rvalue-200"
+"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+1) "z"
+2) "y"
+3) "x"
+1) "f1"
+2) "v1"
+3) "f2"
+4) "v2"
+1) "ma"
+2) "mb"
+3) "mc"
+1) "m1"
+2) "1.5"
+3) "m2"
+4) "2.5"
+794642:M 05 Dec 2026 19:24:17.170 * User requested shutdown...
+794642:M 05 Dec 2026 19:24:17.172 * Removing the unix socket file.
+794642:M 05 Dec 2026 19:24:17.175 # Redis is now ready to exit, bye bye...
+===== ROUND5L POST-FIX VERIFICATION END =====
+
+To exit QEMU, type <ctrl>a x
+
+[?7hProcess count:21
+Startup complete
+QNX noname 8.0.0 2026/10/30-09:10:05EDT x86pc x86_64
+qemu-system-x86_64: terminating on signal 15 from pid 780 (/opt/hatch/bin/hatch-execd)

@@ -1,0 +1,1389 @@
+c[?7l[2J[0mSeaBIOS (version 1.16.3-debian-1.16.3-2)
+
+
+iPXE (https://ipxe.org) 00:03.0 CA00 PCI2.10 PnP PMM+3EFCADB0+3EF0ADB0 CA00
+Press Ctrl-B to configure iPXE (PCI 00:03.0)...                                                                               
+
+
+Booting from ROM..
+non UEFI or UEFI+CSM boot
+ACPI table not found (0x4746434d)
+System behaves poorly without PCID support.
+overriding mask for controller 2, vector_base 0
+---> Starting slogger2
+---> Starting PCI Services
+---> Starting fsevmgr
+---> Starting devb
+# ---> Mounting file systems
+Path=0 - Intel 82371SB
+ target=0 lun=0     Direct-Access(0) -          QEMU HARDDISK    Rev: 2.5+
+Path=1 - Intel 82371SB
+ target=0 lun=0            CD-ROM(5) - QEMU     QEMU DVD-ROM     Rev: 2.5+
+---> Mounting file systems
+---> Starting Networking
+---> Starting sshd
+Memory fault (core dumped) 
+---> Starting misc
+===== ROUND6 TCL TARGET SERVER START =====
+315411:C 05 Dec 2026 19:46:40.112 * oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+315411:C 05 Dec 2026 19:46:40.118 * Redis version=7.4.5, bits=64, commit=00000000, modified=1, pid=315411, just started
+315411:C 05 Dec 2026 19:46:40.120 * Configuration loaded
+315411:M 05 Dec 2026 19:46:40.136 * Increased maximum number of open files to 10032 (it was originally set to 1000).
+315411:M 05 Dec 2026 19:46:40.138 * monotonic clock: POSIX clock_gettime
+                _._                                                  
+           _.-``__ ''-._                                             
+      _.-``    `.  `_.  ''-._           Redis Community Edition      
+  .-`` .-```.  ```\/    _.,_ ''-._     7.4.5 (00000000/1) 64 bit
+ (    '      ,       .-`  | `,    )     Running in standalone mode
+ |`-._`-...-` __...-.``-._|'` _.-'|     Port: 6379
+ |    `-._   `._    /     _.-'    |     PID: 315411
+  `-._    `-._  `-./  _.-'    _.-'                                   
+ |`-._`-._    `-.__.-'    _.-'_.-'|                                  
+ |    `-._`-._        _.-'_.-'    |           https://redis.io       
+  `-._    `-._`-.__.-'_.-'    _.-'                                   
+ |`-._`-._    `-.__.-'    _.-'_.-'|                                  
+ |    `-._`-._        _.-'_.-'    |                                  
+  `-._    `-._`-.__.-'_.-'    _.-'                                   
+      `-._    `-.__.-'    _.-'                                       
+          `-._        _.-'                                           
+              `-.__.-'                                               
+
+315411:M 05 Dec 2026 19:46:40.229 # WARNING: The TCP backlog setting of 511 cannot be enforced because SOMAXCONN is set to the lower value of 128.
+315411:M 05 Dec 2026 19:46:40.287 * Server initialized
+315411:M 05 Dec 2026 19:46:40.298 * Loading RDB produced by version 7.4.5
+315411:M 05 Dec 2026 19:46:40.299 * RDB age 661 seconds
+315411:M 05 Dec 2026 19:46:40.301 * RDB memory usage when created 4.01 Mb
+315411:M 05 Dec 2026 19:46:40.335 * Done loading RDB, keys loaded: 26, keys expired: 0.
+315411:M 05 Dec 2026 19:46:40.338 * DB loaded from disk: 0.047 seconds
+315411:M 05 Dec 2026 19:46:40.340 * Ready to accept connections tcp
+TCL TARGET SERVER READY after 1 tries
+redis_version:7.4.5
+os:QNX 8.0.0 x86pc
+multiplexing_api:epoll
+===== ROUND6 TCL TARGET SERVER UP =====
+315411:M 05 Dec 2026 19:46:58.477 # DEBUG LOG: ### Starting test SADD, SCARD, SISMEMBER, SMISMEMBER, SMEMBERS basics - listpack in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:46:58.527 # DEBUG LOG: ### Starting test SADD, SCARD, SISMEMBER, SMISMEMBER, SMEMBERS basics - hashtable in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:46:58.856 # DEBUG LOG: ### Starting test SADD, SCARD, SISMEMBER, SMISMEMBER, SMEMBERS basics - intset in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:46:58.886 # DEBUG LOG: ### Starting test SMISMEMBER SMEMBERS SCARD against non set in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:46:58.903 # DEBUG LOG: ### Starting test SMISMEMBER SMEMBERS SCARD against non existing key in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:46:58.920 # DEBUG LOG: ### Starting test SMISMEMBER requires one or more members in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:46:58.939 # DEBUG LOG: ### Starting test SADD against non set in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:46:58.952 # DEBUG LOG: ### Starting test SADD a non-integer against a small intset in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:46:58.972 # DEBUG LOG: ### Starting test SADD a non-integer against a large intset in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:46:59.267 # DEBUG LOG: ### Starting test SADD an integer larger than 64 bits in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:46:59.284 # DEBUG LOG: ### Starting test SADD an integer larger than 64 bits to a large intset in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:46:59.467 # DEBUG LOG: ### Starting test SADD overflows the maximum allowed integers in an intset - single in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:00.301 # DEBUG LOG: ### Starting test SADD overflows the maximum allowed elements in a listpack - single in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:00.538 # DEBUG LOG: ### Starting test SADD overflows the maximum allowed integers in an intset - multiple in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:00.604 # DEBUG LOG: ### Starting test SADD overflows the maximum allowed elements in a listpack - multiple in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:00.622 # DEBUG LOG: ### Starting test SADD overflows the maximum allowed integers in an intset - single_multiple in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:00.687 # DEBUG LOG: ### Starting test SADD overflows the maximum allowed elements in a listpack - single_multiple in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:00.710 # DEBUG LOG: ### Starting test Variadic SADD in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:00.724 # DEBUG LOG: ### Starting test Set encoding after DEBUG RELOAD in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:03.510 * DB saved on disk
+315411:M 05 Dec 2026 19:47:03.518 * Loading RDB produced by version 7.4.5
+315411:M 05 Dec 2026 19:47:03.519 * RDB age 0 seconds
+315411:M 05 Dec 2026 19:47:03.520 * RDB memory usage when created 1.57 Mb
+315411:M 05 Dec 2026 19:47:03.529 * Done loading RDB, keys loaded: 7, keys expired: 0.
+315411:M 05 Dec 2026 19:47:03.532 * DB reloaded by DEBUG RELOAD
+315411:M 05 Dec 2026 19:47:03.564 # DEBUG LOG: ### Starting test SREM basics - $type in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:03.581 # DEBUG LOG: ### Starting test SREM basics - $type in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:03.796 # DEBUG LOG: ### Starting test SREM basics - intset in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:03.818 # DEBUG LOG: ### Starting test SREM with multiple arguments in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:03.835 # DEBUG LOG: ### Starting test SREM variadic version with more args needed to destroy the key in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:03.848 # DEBUG LOG: ### Starting test SINTERCARD with illegal arguments in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:03.871 # DEBUG LOG: ### Starting test SINTERCARD against non-set should throw error in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:03.891 # DEBUG LOG: ### Starting test SINTERCARD against non-existing key in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:05.524 # DEBUG LOG: ### Starting test Generated sets must be encoded correctly - regular in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:05.545 # DEBUG LOG: ### Starting test SINTER with two sets - regular in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:05.572 # DEBUG LOG: ### Starting test SINTERCARD with two sets - regular in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:05.591 # DEBUG LOG: ### Starting test SINTERSTORE with two sets - regular in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:05.609 # DEBUG LOG: ### Starting test SINTERSTORE with two sets, after a DEBUG RELOAD - regular in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:06.061 * DB saved on disk
+315411:M 05 Dec 2026 19:47:06.071 * Loading RDB produced by version 7.4.5
+315411:M 05 Dec 2026 19:47:06.072 * RDB age 1 seconds
+315411:M 05 Dec 2026 19:47:06.073 * RDB memory usage when created 1.71 Mb
+315411:M 05 Dec 2026 19:47:06.087 * Done loading RDB, keys loaded: 14, keys expired: 0.
+315411:M 05 Dec 2026 19:47:06.090 * DB reloaded by DEBUG RELOAD
+315411:M 05 Dec 2026 19:47:06.105 # DEBUG LOG: ### Starting test SUNION with two sets - regular in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:06.131 # DEBUG LOG: ### Starting test SUNIONSTORE with two sets - regular in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:06.154 # DEBUG LOG: ### Starting test SINTER against three sets - regular in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:06.164 # DEBUG LOG: ### Starting test SINTERCARD against three sets - regular in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:06.178 # DEBUG LOG: ### Starting test SINTERSTORE with three sets - regular in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:06.192 # DEBUG LOG: ### Starting test SUNION with non existing keys - regular in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:06.214 # DEBUG LOG: ### Starting test SDIFF with two sets - regular in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:06.232 # DEBUG LOG: ### Starting test SDIFF with three sets - regular in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:06.248 # DEBUG LOG: ### Starting test SDIFFSTORE with three sets - regular in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:06.260 # DEBUG LOG: ### Starting test SINTER/SUNION/SDIFF with three same sets - regular in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:07.753 # DEBUG LOG: ### Starting test Generated sets must be encoded correctly - intset in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:07.768 # DEBUG LOG: ### Starting test SINTER with two sets - intset in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:07.778 # DEBUG LOG: ### Starting test SINTERCARD with two sets - intset in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:07.791 # DEBUG LOG: ### Starting test SINTERSTORE with two sets - intset in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:07.808 # DEBUG LOG: ### Starting test SINTERSTORE with two sets, after a DEBUG RELOAD - intset in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:07.958 * DB saved on disk
+315411:M 05 Dec 2026 19:47:07.965 * Loading RDB produced by version 7.4.5
+315411:M 05 Dec 2026 19:47:07.966 * RDB age 0 seconds
+315411:M 05 Dec 2026 19:47:07.967 * RDB memory usage when created 1.82 Mb
+315411:M 05 Dec 2026 19:47:07.976 * Done loading RDB, keys loaded: 14, keys expired: 0.
+315411:M 05 Dec 2026 19:47:07.978 * DB reloaded by DEBUG RELOAD
+315411:M 05 Dec 2026 19:47:07.995 # DEBUG LOG: ### Starting test SUNION with two sets - intset in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:08.038 # DEBUG LOG: ### Starting test SUNIONSTORE with two sets - intset in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:08.066 # DEBUG LOG: ### Starting test SINTER against three sets - intset in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:08.076 # DEBUG LOG: ### Starting test SINTERCARD against three sets - intset in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:08.091 # DEBUG LOG: ### Starting test SINTERSTORE with three sets - intset in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:08.103 # DEBUG LOG: ### Starting test SUNION with non existing keys - intset in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:08.121 # DEBUG LOG: ### Starting test SDIFF with two sets - intset in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:08.131 # DEBUG LOG: ### Starting test SDIFF with three sets - intset in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:08.141 # DEBUG LOG: ### Starting test SDIFFSTORE with three sets - intset in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:08.154 # DEBUG LOG: ### Starting test SINTER/SUNION/SDIFF with three same sets - intset in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:08.173 # DEBUG LOG: ### Starting test SINTERSTORE with two listpack sets where result is intset in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:08.197 # DEBUG LOG: ### Starting test SINTERSTORE with two hashtable sets where result is intset in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:08.743 # DEBUG LOG: ### Starting test SUNION hashtable and listpack in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:08.774 # DEBUG LOG: ### Starting test SDIFF with first set empty in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:08.787 # DEBUG LOG: ### Starting test SDIFF with same set two times in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:08.799 # DEBUG LOG: ### Starting test SDIFF fuzzing in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:55.377 # DEBUG LOG: ### Starting test SDIFF against non-set should throw error in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:55.401 # DEBUG LOG: ### Starting test SDIFF should handle non existing key as empty in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:55.415 # DEBUG LOG: ### Starting test SDIFFSTORE against non-set should throw error in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:55.443 # DEBUG LOG: ### Starting test SDIFFSTORE should handle non existing key as empty in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:55.475 # DEBUG LOG: ### Starting test SINTER against non-set should throw error in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:55.494 # DEBUG LOG: ### Starting test SINTER should handle non existing key as empty in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:55.509 # DEBUG LOG: ### Starting test SINTER with same integer elements but different encoding in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:55.527 # DEBUG LOG: ### Starting test SINTERSTORE against non-set should throw error in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:55.555 # DEBUG LOG: ### Starting test SINTERSTORE against non existing keys should delete dstkey in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:55.578 # DEBUG LOG: ### Starting test SUNION against non-set should throw error in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:55.594 # DEBUG LOG: ### Starting test SUNION should handle non existing key as empty in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:55.605 # DEBUG LOG: ### Starting test SUNIONSTORE against non-set should throw error in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:55.638 # DEBUG LOG: ### Starting test SUNIONSTORE should handle non existing key as empty in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:55.671 # DEBUG LOG: ### Starting test SUNIONSTORE against non existing keys should delete dstkey in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:55.682 # DEBUG LOG: ### Starting test SPOP basics - listpack in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:55.704 # DEBUG LOG: ### Starting test SPOP with <count>=1 - listpack in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:55.723 # DEBUG LOG: ### Starting test SRANDMEMBER - listpack in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:55.855 # DEBUG LOG: ### Starting test SPOP basics - intset in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:55.876 # DEBUG LOG: ### Starting test SPOP with <count>=1 - intset in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:55.905 # DEBUG LOG: ### Starting test SRANDMEMBER - intset in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:56.085 # DEBUG LOG: ### Starting test SPOP integer from listpack set in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:56.119 # DEBUG LOG: ### Starting test SPOP with <count> - listpack in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:56.188 # DEBUG LOG: ### Starting test SPOP with <count> - intset in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:56.257 # DEBUG LOG: ### Starting test SPOP with <count> - hashtable in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:56.332 # DEBUG LOG: ### Starting test SPOP using integers, testing Knuth's and Floyd's algorithm in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:56.398 # DEBUG LOG: ### Starting test SPOP using integers with Knuth's algorithm in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:56.407 # DEBUG LOG: ### Starting test SPOP new implementation: code path #1 intset in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:56.451 # DEBUG LOG: ### Starting test SPOP new implementation: code path #2 intset in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:56.495 # DEBUG LOG: ### Starting test SPOP new implementation: code path #3 intset in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:56.536 # DEBUG LOG: ### Starting test SPOP new implementation: code path #1 listpack in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:56.575 # DEBUG LOG: ### Starting test SPOP new implementation: code path #2 listpack in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:56.617 # DEBUG LOG: ### Starting test SPOP new implementation: code path #3 listpack in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:56.655 # DEBUG LOG: ### Starting test SPOP new implementation: code path #1 propagate as DEL or UNLINK in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:56.667 * Replica 10.0.2.2:<unknown-replica-port> asks for synchronization
+315411:M 05 Dec 2026 19:47:56.668 * Starting BGSAVE for SYNC with target: disk
+315411:M 05 Dec 2026 19:47:56.749 * Background saving started by pid 618516
+618516:C 05 Dec 2026 19:47:56.879 * DB saved on disk
+618516:C 05 Dec 2026 19:47:56.880 * Fork CoW for RDB: current 0 MB, peak 0 MB, average 0 MB
+315411:M 05 Dec 2026 19:47:56.972 * Background saving terminated with success
+315411:M 05 Dec 2026 19:47:56.984 * Synchronization with replica 10.0.2.2:<unknown-replica-port> succeeded
+315411:M 05 Dec 2026 19:47:56.999 * Connection with replica 10.0.2.2:<unknown-replica-port> lost.
+315411:M 05 Dec 2026 19:47:57.007 # DEBUG LOG: ### Starting test SRANDMEMBER count of 0 is handled correctly in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:57.014 # DEBUG LOG: ### Starting test SRANDMEMBER with <count> against non existing key in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:57.022 # DEBUG LOG: ### Starting test SRANDMEMBER count overflow in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:57.031 # DEBUG LOG: ### Starting test SRANDMEMBER count of 0 is handled correctly - emptyarray in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:57.040 # DEBUG LOG: ### Starting test SRANDMEMBER with <count> against non existing key - emptyarray in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:57.049 # DEBUG LOG: ### Starting test SRANDMEMBER with <count> - listpack in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:57.259 # DEBUG LOG: ### Starting test SRANDMEMBER with <count> - intset in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:57.440 # DEBUG LOG: ### Starting test SRANDMEMBER with <count> - hashtable in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:57.646 # DEBUG LOG: ### Starting test SRANDMEMBER histogram distribution - listpack in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:58.616 # DEBUG LOG: ### Starting test SRANDMEMBER histogram distribution - intset in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:47:59.592 # DEBUG LOG: ### Starting test SRANDMEMBER histogram distribution - hashtable in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:48:00.711 # DEBUG LOG: ### Starting test SMOVE basics - from regular set to intset in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:48:00.776 # DEBUG LOG: ### Starting test SMOVE basics - from intset to regular set in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:48:00.809 # DEBUG LOG: ### Starting test SMOVE non existing key in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:48:00.846 # DEBUG LOG: ### Starting test SMOVE non existing src set in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:48:00.876 # DEBUG LOG: ### Starting test SMOVE from regular set to non existing destination set in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:48:00.913 # DEBUG LOG: ### Starting test SMOVE from intset to non existing destination set in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:48:00.942 # DEBUG LOG: ### Starting test SMOVE wrong src key type in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:48:00.953 # DEBUG LOG: ### Starting test SMOVE wrong dst key type in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:48:00.963 # DEBUG LOG: ### Starting test SMOVE with identical source and destination in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:48:00.978 # DEBUG LOG: ### Starting test SMOVE only notify dstset when the addition is successful in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:48:01.011 # DEBUG LOG: ### Starting test intsets implementation stress testing in tests/unit/type/set.tcl
+315411:M 05 Dec 2026 19:48:33.504 # DEBUG LOG: ### Starting test packed node check compression with insert and pop in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:33.553 # DEBUG LOG: ### Starting test packed node check compression combined with trim in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:33.578 # DEBUG LOG: ### Starting test packed node check compression with lset in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:33.604 # DEBUG LOG: ### Starting test plain node check compression with insert and pop in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:34.006 # DEBUG LOG: ### Starting test plain node check compression combined with trim in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:34.169 # DEBUG LOG: ### Starting test plain node check compression with lset in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:34.721 # DEBUG LOG: ### Starting test Test LPUSH and LPOP on plain nodes in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:34.864 * DB saved on disk
+315411:M 05 Dec 2026 19:48:34.870 * Loading RDB produced by version 7.4.5
+315411:M 05 Dec 2026 19:48:34.871 * RDB age 0 seconds
+315411:M 05 Dec 2026 19:48:34.872 * RDB memory usage when created 3.03 Mb
+315411:M 05 Dec 2026 19:48:34.873 * Done loading RDB, keys loaded: 1, keys expired: 0.
+315411:M 05 Dec 2026 19:48:34.875 * DB reloaded by DEBUG RELOAD
+315411:M 05 Dec 2026 19:48:34.885 # DEBUG LOG: ### Starting test Test LINDEX and LINSERT on plain nodes in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:34.913 # DEBUG LOG: ### Starting test Test LTRIM on plain nodes in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:34.941 # DEBUG LOG: ### Starting test Test LREM on plain nodes in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:34.970 # DEBUG LOG: ### Starting test Test LPOS on plain nodes in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:34.998 # DEBUG LOG: ### Starting test Test LMOVE on plain nodes in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:35.032 # DEBUG LOG: ### Starting test Test LSET with packed / plain combinations in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:35.241 # DEBUG LOG: ### Starting test Test LSET with packed is split in the middle in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:35.281 # DEBUG LOG: ### Starting test Test LSET with packed consist only one item in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:35.516 # DEBUG LOG: ### Starting test Crash due to delete entry from a compress quicklist node in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:35.564 # DEBUG LOG: ### Starting test Crash due to split quicklist node wrongly in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:35.588 # DEBUG LOG: ### Starting test Test LPUSH and LPOP on plain nodes in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:35.780 * DB saved on disk
+315411:M 05 Dec 2026 19:48:35.790 * Loading RDB produced by version 7.4.5
+315411:M 05 Dec 2026 19:48:35.791 * RDB age 0 seconds
+315411:M 05 Dec 2026 19:48:35.792 * RDB memory usage when created 3.16 Mb
+315411:M 05 Dec 2026 19:48:35.793 * Done loading RDB, keys loaded: 1, keys expired: 0.
+315411:M 05 Dec 2026 19:48:35.797 * DB reloaded by DEBUG RELOAD
+315411:M 05 Dec 2026 19:48:35.811 # DEBUG LOG: ### Starting test Test LINDEX and LINSERT on plain nodes in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:35.839 # DEBUG LOG: ### Starting test Test LTRIM on plain nodes in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:35.872 # DEBUG LOG: ### Starting test Test LREM on plain nodes in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:35.906 # DEBUG LOG: ### Starting test Test LPOS on plain nodes in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:35.929 # DEBUG LOG: ### Starting test Test LMOVE on plain nodes in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:35.960 # DEBUG LOG: ### Starting test Test LSET with packed / plain combinations in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:36.184 # DEBUG LOG: ### Starting test Test LSET with packed is split in the middle in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:36.222 # DEBUG LOG: ### Starting test Test LSET with packed consist only one item in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:36.446 # DEBUG LOG: ### Starting test Crash due to delete entry from a compress quicklist node in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:36.479 # DEBUG LOG: ### Starting test Crash due to split quicklist node wrongly in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:37.188 # DEBUG LOG: ### Starting test LPOS basic usage - quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:37.244 # DEBUG LOG: ### Starting test LPOS RANK (positive, negative and zero rank) option in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:37.261 # DEBUG LOG: ### Starting test LPOS COUNT option in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:37.274 # DEBUG LOG: ### Starting test LPOS COUNT + RANK option in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:37.283 # DEBUG LOG: ### Starting test LPOS non existing key in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:37.292 # DEBUG LOG: ### Starting test LPOS no match in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:37.301 # DEBUG LOG: ### Starting test LPOS MAXLEN in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:37.315 # DEBUG LOG: ### Starting test LPOS when RANK is greater than matches in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:37.326 # DEBUG LOG: ### Starting test LPUSH, RPUSH, LLENGTH, LINDEX, LPOP - quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:37.458 # DEBUG LOG: ### Starting test LPOP/RPOP with wrong number of arguments in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:37.467 # DEBUG LOG: ### Starting test RPOP/LPOP with the optional count argument - quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:37.527 # DEBUG LOG: ### Starting test LPOS basic usage - listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:37.538 # DEBUG LOG: ### Starting test LPOS RANK (positive, negative and zero rank) option in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:37.557 # DEBUG LOG: ### Starting test LPOS COUNT option in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:37.571 # DEBUG LOG: ### Starting test LPOS COUNT + RANK option in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:37.581 # DEBUG LOG: ### Starting test LPOS non existing key in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:37.589 # DEBUG LOG: ### Starting test LPOS no match in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:37.599 # DEBUG LOG: ### Starting test LPOS MAXLEN in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:37.614 # DEBUG LOG: ### Starting test LPOS when RANK is greater than matches in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:37.625 # DEBUG LOG: ### Starting test LPUSH, RPUSH, LLENGTH, LINDEX, LPOP - listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:37.669 # DEBUG LOG: ### Starting test LPOP/RPOP with wrong number of arguments in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:37.679 # DEBUG LOG: ### Starting test RPOP/LPOP with the optional count argument - listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:37.700 # DEBUG LOG: ### Starting test LPOP/RPOP with the count 0 returns an empty array in RESP3 in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:37.711 # DEBUG LOG: ### Starting test LPOP/RPOP against non existing key in RESP3 in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:37.723 # DEBUG LOG: ### Starting test LPOP/RPOP with <count> against non existing key in RESP3 in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:37.743 # DEBUG LOG: ### Starting test LPOP/RPOP with the count 0 returns an empty array in RESP2 in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:37.757 # DEBUG LOG: ### Starting test LPOP/RPOP against non existing key in RESP2 in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:37.781 # DEBUG LOG: ### Starting test LPOP/RPOP with <count> against non existing key in RESP2 in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:37.800 # DEBUG LOG: ### Starting test Variadic RPUSH/LPUSH in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:37.818 # DEBUG LOG: ### Starting test DEL a list in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:37.832 # DEBUG LOG: ### Starting test BLPOP: single existing list - quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:37.938 # DEBUG LOG: ### Starting test BLPOP: multiple existing lists - quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:38.067 # DEBUG LOG: ### Starting test BLPOP: second list has an entry - quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:38.138 # DEBUG LOG: ### Starting test BLMPOP_LEFT: single existing list - quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:38.217 # DEBUG LOG: ### Starting test BLMPOP_LEFT: multiple existing lists - quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:38.359 # DEBUG LOG: ### Starting test BLMPOP_LEFT: second list has an entry - quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:38.436 # DEBUG LOG: ### Starting test BRPOPLPUSH - quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:38.535 # DEBUG LOG: ### Starting test BLMOVE left left - quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:38.612 # DEBUG LOG: ### Starting test BLMOVE left right - quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:38.689 # DEBUG LOG: ### Starting test BLMOVE right left - quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:38.768 # DEBUG LOG: ### Starting test BLMOVE right right - quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:38.868 # DEBUG LOG: ### Starting test BLPOP: single existing list - listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:38.906 # DEBUG LOG: ### Starting test BLPOP: multiple existing lists - listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:38.944 # DEBUG LOG: ### Starting test BLPOP: second list has an entry - listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:38.972 # DEBUG LOG: ### Starting test BLMPOP_LEFT: single existing list - listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:39.003 # DEBUG LOG: ### Starting test BLMPOP_LEFT: multiple existing lists - listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:39.041 # DEBUG LOG: ### Starting test BLMPOP_LEFT: second list has an entry - listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:39.072 # DEBUG LOG: ### Starting test BRPOPLPUSH - listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:39.102 # DEBUG LOG: ### Starting test BLMOVE left left - listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:39.129 # DEBUG LOG: ### Starting test BLMOVE left right - listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:39.159 # DEBUG LOG: ### Starting test BLMOVE right left - listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:39.193 # DEBUG LOG: ### Starting test BLMOVE right right - listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:39.228 # DEBUG LOG: ### Starting test BLPOP, LPUSH + DEL should not awake blocked client in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:39.257 # DEBUG LOG: ### Starting test BLPOP, LPUSH + DEL + SET should not awake blocked client in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:39.294 # DEBUG LOG: ### Starting test BLMPOP_LEFT, LPUSH + DEL should not awake blocked client in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:39.322 # DEBUG LOG: ### Starting test BLMPOP_LEFT, LPUSH + DEL + SET should not awake blocked client in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:39.351 # DEBUG LOG: ### Starting test BLPOP with same key multiple times should work (issue #801) in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:39.382 # DEBUG LOG: ### Starting test MULTI/EXEC is isolated from the point of view of BLPOP in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:39.406 # DEBUG LOG: ### Starting test BLPOP with variadic LPUSH in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:39.430 # DEBUG LOG: ### Starting test MULTI/EXEC is isolated from the point of view of BLMPOP_LEFT in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:39.455 # DEBUG LOG: ### Starting test BLMPOP_LEFT with variadic LPUSH in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:39.479 # DEBUG LOG: ### Starting test BRPOPLPUSH with zero timeout should block indefinitely in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:39.506 # DEBUG LOG: ### Starting test BLMOVE left left with zero timeout should block indefinitely in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:39.530 # DEBUG LOG: ### Starting test BLMOVE left right with zero timeout should block indefinitely in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:39.552 # DEBUG LOG: ### Starting test BLMOVE right left with zero timeout should block indefinitely in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:39.579 # DEBUG LOG: ### Starting test BLMOVE right right with zero timeout should block indefinitely in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:39.601 # DEBUG LOG: ### Starting test BLMOVE (left, left) with a client BLPOPing the target list in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:39.634 # DEBUG LOG: ### Starting test BLMOVE (left, right) with a client BLPOPing the target list in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:39.664 # DEBUG LOG: ### Starting test BLMOVE (right, left) with a client BLPOPing the target list in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:39.697 # DEBUG LOG: ### Starting test BLMOVE (right, right) with a client BLPOPing the target list in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:39.733 # DEBUG LOG: ### Starting test BRPOPLPUSH with wrong source type in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:39.755 # DEBUG LOG: ### Starting test BRPOPLPUSH with wrong destination type in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:39.796 # DEBUG LOG: ### Starting test BRPOPLPUSH maintains order of elements after failure in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:39.820 # DEBUG LOG: ### Starting test BRPOPLPUSH with multiple blocked clients in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:39.856 # DEBUG LOG: ### Starting test BLMPOP with multiple blocked clients in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:39.914 # DEBUG LOG: ### Starting test Linked LMOVEs in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:39.953 # DEBUG LOG: ### Starting test Circular BRPOPLPUSH in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:39.989 # DEBUG LOG: ### Starting test Self-referential BRPOPLPUSH in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:40.016 # DEBUG LOG: ### Starting test BRPOPLPUSH inside a transaction in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:40.041 # DEBUG LOG: ### Starting test PUSH resulting from BRPOPLPUSH affect WATCH in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:40.080 # DEBUG LOG: ### Starting test BRPOPLPUSH does not affect WATCH while still blocked in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:40.121 # DEBUG LOG: ### Starting test BRPOPLPUSH timeout in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:41.153 # DEBUG LOG: ### Starting test SWAPDB awakes blocked client in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:41.181 # DEBUG LOG: ### Starting test SWAPDB wants to wake blocked client, but the key already expired in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:41.191 * Replica 10.0.2.2:<unknown-replica-port> asks for synchronization
+315411:M 05 Dec 2026 19:48:41.192 * Starting BGSAVE for SYNC with target: disk
+315411:M 05 Dec 2026 19:48:41.242 * Background saving started by pid 622612
+622612:C 05 Dec 2026 19:48:41.352 * DB saved on disk
+622612:C 05 Dec 2026 19:48:41.353 * Fork CoW for RDB: current 0 MB, peak 0 MB, average 0 MB
+315411:M 05 Dec 2026 19:48:41.380 * Background saving terminated with success
+315411:M 05 Dec 2026 19:48:41.389 * Synchronization with replica 10.0.2.2:<unknown-replica-port> succeeded
+315411:M 05 Dec 2026 19:48:41.547 * Connection with replica 10.0.2.2:<unknown-replica-port> lost.
+315411:M 05 Dec 2026 19:48:41.560 # DEBUG LOG: ### Starting test MULTI + LPUSH + EXPIRE + DEBUG SLEEP on blocked client, key already expired in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:41.570 * Replica 10.0.2.2:<unknown-replica-port> asks for synchronization
+315411:M 05 Dec 2026 19:48:41.571 * Starting BGSAVE for SYNC with target: disk
+315411:M 05 Dec 2026 19:48:41.615 * Background saving started by pid 626708
+626708:C 05 Dec 2026 19:48:41.747 * DB saved on disk
+626708:C 05 Dec 2026 19:48:41.752 * Fork CoW for RDB: current 0 MB, peak 0 MB, average 0 MB
+315411:M 05 Dec 2026 19:48:41.829 * Background saving terminated with success
+315411:M 05 Dec 2026 19:48:41.837 * Synchronization with replica 10.0.2.2:<unknown-replica-port> succeeded
+315411:M 05 Dec 2026 19:48:42.075 * Connection with replica 10.0.2.2:<unknown-replica-port> lost.
+315411:M 05 Dec 2026 19:48:42.086 # DEBUG LOG: ### Starting test BLPOP unblock but the key is expired and then block again - reprocessing command in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:43.143 # DEBUG LOG: ### Starting test BLPOP when new key is moved into place in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:43.171 # DEBUG LOG: ### Starting test BLPOP when result key is created by SORT..STORE in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:43.201 # DEBUG LOG: ### Starting test BLMPOP_LEFT when new key is moved into place in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:43.230 # DEBUG LOG: ### Starting test BLMPOP_LEFT when result key is created by SORT..STORE in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:43.276 # DEBUG LOG: ### Starting test BLPOP: timeout value out of range in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:43.291 # DEBUG LOG: ### Starting test BLPOP: with single empty list argument in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:43.321 # DEBUG LOG: ### Starting test BLPOP: with negative timeout in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:43.336 # DEBUG LOG: ### Starting test BLPOP: with non-integer timeout in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:43.375 # DEBUG LOG: ### Starting test BLPOP: with zero timeout should block indefinitely in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:43.510 # DEBUG LOG: ### Starting test BLPOP: with 0.001 timeout should not block indefinitely in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:43.529 # DEBUG LOG: ### Starting test BLPOP: second argument is not a list in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:43.547 # DEBUG LOG: ### Starting test BLPOP: timeout in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:44.575 # DEBUG LOG: ### Starting test BLPOP: arguments are empty in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:44.627 # DEBUG LOG: ### Starting test BRPOP: with single empty list argument in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:44.658 # DEBUG LOG: ### Starting test BRPOP: with negative timeout in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:44.673 # DEBUG LOG: ### Starting test BRPOP: with non-integer timeout in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:44.699 # DEBUG LOG: ### Starting test BRPOP: with zero timeout should block indefinitely in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:44.724 # DEBUG LOG: ### Starting test BRPOP: with 0.001 timeout should not block indefinitely in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:44.763 # DEBUG LOG: ### Starting test BRPOP: second argument is not a list in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:44.788 # DEBUG LOG: ### Starting test BRPOP: timeout in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:45.900 # DEBUG LOG: ### Starting test BRPOP: arguments are empty in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:45.934 # DEBUG LOG: ### Starting test BLMPOP_LEFT: with single empty list argument in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:45.956 # DEBUG LOG: ### Starting test BLMPOP_LEFT: with negative timeout in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:45.969 # DEBUG LOG: ### Starting test BLMPOP_LEFT: with non-integer timeout in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:45.986 # DEBUG LOG: ### Starting test BLMPOP_LEFT: with zero timeout should block indefinitely in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:46.011 # DEBUG LOG: ### Starting test BLMPOP_LEFT: with 0.001 timeout should not block indefinitely in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:46.043 # DEBUG LOG: ### Starting test BLMPOP_LEFT: second argument is not a list in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:46.060 # DEBUG LOG: ### Starting test BLMPOP_LEFT: timeout in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:47.127 # DEBUG LOG: ### Starting test BLMPOP_LEFT: arguments are empty in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:47.167 # DEBUG LOG: ### Starting test BLMPOP_RIGHT: with single empty list argument in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:47.194 # DEBUG LOG: ### Starting test BLMPOP_RIGHT: with negative timeout in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:47.211 # DEBUG LOG: ### Starting test BLMPOP_RIGHT: with non-integer timeout in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:47.232 # DEBUG LOG: ### Starting test BLMPOP_RIGHT: with zero timeout should block indefinitely in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:47.253 # DEBUG LOG: ### Starting test BLMPOP_RIGHT: with 0.001 timeout should not block indefinitely in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:47.284 # DEBUG LOG: ### Starting test BLMPOP_RIGHT: second argument is not a list in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:47.300 # DEBUG LOG: ### Starting test BLMPOP_RIGHT: timeout in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:48.349 # DEBUG LOG: ### Starting test BLMPOP_RIGHT: arguments are empty in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:48.384 # DEBUG LOG: ### Starting test BLPOP inside a transaction in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:48.405 # DEBUG LOG: ### Starting test BLMPOP_LEFT inside a transaction in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:48.424 # DEBUG LOG: ### Starting test BLMPOP propagate as pop with count command to replica in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:48.436 * Replica 10.0.2.2:<unknown-replica-port> asks for synchronization
+315411:M 05 Dec 2026 19:48:48.437 * Starting BGSAVE for SYNC with target: disk
+315411:M 05 Dec 2026 19:48:48.472 * Background saving started by pid 630804
+630804:C 05 Dec 2026 19:48:48.636 * DB saved on disk
+630804:C 05 Dec 2026 19:48:48.637 * Fork CoW for RDB: current 0 MB, peak 0 MB, average 0 MB
+315411:M 05 Dec 2026 19:48:48.679 * Background saving terminated with success
+315411:M 05 Dec 2026 19:48:48.686 * Synchronization with replica 10.0.2.2:<unknown-replica-port> succeeded
+315411:M 05 Dec 2026 19:48:48.792 * Connection with replica 10.0.2.2:<unknown-replica-port> lost.
+315411:M 05 Dec 2026 19:48:48.800 # DEBUG LOG: ### Starting test LPUSHX, RPUSHX - generic in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:48.817 # DEBUG LOG: ### Starting test LPUSHX, RPUSHX - quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:48.891 # DEBUG LOG: ### Starting test LINSERT - quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:48.990 # DEBUG LOG: ### Starting test LPUSHX, RPUSHX - listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:49.012 # DEBUG LOG: ### Starting test LINSERT - listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:49.057 # DEBUG LOG: ### Starting test LINSERT raise error on bad syntax in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:49.067 # DEBUG LOG: ### Starting test LINSERT against non-list value error in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:49.077 # DEBUG LOG: ### Starting test LINSERT against non existing key in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:49.089 # DEBUG LOG: ### Starting test LINDEX consistency test - listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:50.215 # DEBUG LOG: ### Starting test LINDEX random access - listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:51.106 # DEBUG LOG: ### Starting test Check if list is still ok after a DEBUG RELOAD - listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:51.280 * DB saved on disk
+315411:M 05 Dec 2026 19:48:51.286 * Loading RDB produced by version 7.4.5
+315411:M 05 Dec 2026 19:48:51.287 * RDB age 0 seconds
+315411:M 05 Dec 2026 19:48:51.287 * RDB memory usage when created 3.52 Mb
+315411:M 05 Dec 2026 19:48:51.288 * Done loading RDB, keys loaded: 5, keys expired: 0.
+315411:M 05 Dec 2026 19:48:51.290 * DB reloaded by DEBUG RELOAD
+315411:M 05 Dec 2026 19:48:53.020 # DEBUG LOG: ### Starting test LINDEX consistency test - listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:55.229 # DEBUG LOG: ### Starting test LINDEX random access - listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:56.682 # DEBUG LOG: ### Starting test Check if list is still ok after a DEBUG RELOAD - listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:48:56.908 * DB saved on disk
+315411:M 05 Dec 2026 19:48:56.914 * Loading RDB produced by version 7.4.5
+315411:M 05 Dec 2026 19:48:56.915 * RDB age 0 seconds
+315411:M 05 Dec 2026 19:48:56.915 * RDB memory usage when created 3.50 Mb
+315411:M 05 Dec 2026 19:48:56.916 * Done loading RDB, keys loaded: 5, keys expired: 0.
+315411:M 05 Dec 2026 19:48:56.918 * DB reloaded by DEBUG RELOAD
+315411:M 05 Dec 2026 19:49:00.511 # DEBUG LOG: ### Starting test LINDEX consistency test - quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:01.744 # DEBUG LOG: ### Starting test LINDEX random access - quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:02.459 # DEBUG LOG: ### Starting test Check if list is still ok after a DEBUG RELOAD - quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:02.615 * DB saved on disk
+315411:M 05 Dec 2026 19:49:02.621 * Loading RDB produced by version 7.4.5
+315411:M 05 Dec 2026 19:49:02.622 * RDB age 0 seconds
+315411:M 05 Dec 2026 19:49:02.623 * RDB memory usage when created 3.50 Mb
+315411:M 05 Dec 2026 19:49:02.624 * Done loading RDB, keys loaded: 5, keys expired: 0.
+315411:M 05 Dec 2026 19:49:02.626 * DB reloaded by DEBUG RELOAD
+315411:M 05 Dec 2026 19:49:04.414 # DEBUG LOG: ### Starting test LINDEX consistency test - quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:06.936 # DEBUG LOG: ### Starting test LINDEX random access - quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:08.382 # DEBUG LOG: ### Starting test Check if list is still ok after a DEBUG RELOAD - quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:08.569 * DB saved on disk
+315411:M 05 Dec 2026 19:49:08.575 * Loading RDB produced by version 7.4.5
+315411:M 05 Dec 2026 19:49:08.576 * RDB age 0 seconds
+315411:M 05 Dec 2026 19:49:08.576 * RDB memory usage when created 3.52 Mb
+315411:M 05 Dec 2026 19:49:08.578 * Done loading RDB, keys loaded: 5, keys expired: 0.
+315411:M 05 Dec 2026 19:49:08.580 * DB reloaded by DEBUG RELOAD
+315411:M 05 Dec 2026 19:49:12.641 # DEBUG LOG: ### Starting test LLEN against non-list value error in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:12.653 # DEBUG LOG: ### Starting test LLEN against non existing key in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:12.662 # DEBUG LOG: ### Starting test LINDEX against non-list value error in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:12.672 # DEBUG LOG: ### Starting test LINDEX against non existing key in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:12.681 # DEBUG LOG: ### Starting test LPUSH against non-list value error in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:12.690 # DEBUG LOG: ### Starting test RPUSH against non-list value error in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:12.699 # DEBUG LOG: ### Starting test RPOPLPUSH base case - quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:12.773 # DEBUG LOG: ### Starting test LMOVE left left base case - quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:12.845 # DEBUG LOG: ### Starting test LMOVE left right base case - quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:12.925 # DEBUG LOG: ### Starting test LMOVE right left base case - quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:13.000 # DEBUG LOG: ### Starting test LMOVE right right base case - quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:13.082 # DEBUG LOG: ### Starting test RPOPLPUSH with the same list as src and dst - quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:13.150 # DEBUG LOG: ### Starting test LMOVE left left with the same list as src and dst - quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:13.220 # DEBUG LOG: ### Starting test LMOVE left right with the same list as src and dst - quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:13.287 # DEBUG LOG: ### Starting test LMOVE right left with the same list as src and dst - quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:13.352 # DEBUG LOG: ### Starting test LMOVE right right with the same list as src and dst - quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:13.425 # DEBUG LOG: ### Starting test RPOPLPUSH with quicklist source and existing target quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:13.613 # DEBUG LOG: ### Starting test LMOVE left left with quicklist source and existing target quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:13.769 # DEBUG LOG: ### Starting test LMOVE left right with quicklist source and existing target quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:13.913 # DEBUG LOG: ### Starting test LMOVE right left with quicklist source and existing target quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:14.053 # DEBUG LOG: ### Starting test LMOVE right right with quicklist source and existing target quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:14.183 # DEBUG LOG: ### Starting test RPOPLPUSH with quicklist source and existing target listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:14.258 # DEBUG LOG: ### Starting test LMOVE left left with quicklist source and existing target listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:14.332 # DEBUG LOG: ### Starting test LMOVE left right with quicklist source and existing target listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:14.408 # DEBUG LOG: ### Starting test LMOVE right left with quicklist source and existing target listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:14.485 # DEBUG LOG: ### Starting test LMOVE right right with quicklist source and existing target listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:14.579 # DEBUG LOG: ### Starting test RPOPLPUSH base case - listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:14.624 # DEBUG LOG: ### Starting test LMOVE left left base case - listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:14.663 # DEBUG LOG: ### Starting test LMOVE left right base case - listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:14.706 # DEBUG LOG: ### Starting test LMOVE right left base case - listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:14.751 # DEBUG LOG: ### Starting test LMOVE right right base case - listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:14.789 # DEBUG LOG: ### Starting test RPOPLPUSH with the same list as src and dst - listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:14.825 # DEBUG LOG: ### Starting test LMOVE left left with the same list as src and dst - listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:14.865 # DEBUG LOG: ### Starting test LMOVE left right with the same list as src and dst - listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:14.890 # DEBUG LOG: ### Starting test LMOVE right left with the same list as src and dst - listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:14.910 # DEBUG LOG: ### Starting test LMOVE right right with the same list as src and dst - listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:14.931 # DEBUG LOG: ### Starting test RPOPLPUSH with listpack source and existing target quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:15.006 # DEBUG LOG: ### Starting test LMOVE left left with listpack source and existing target quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:15.082 # DEBUG LOG: ### Starting test LMOVE left right with listpack source and existing target quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:15.159 # DEBUG LOG: ### Starting test LMOVE right left with listpack source and existing target quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:15.231 # DEBUG LOG: ### Starting test LMOVE right right with listpack source and existing target quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:15.304 # DEBUG LOG: ### Starting test RPOPLPUSH with listpack source and existing target listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:15.334 # DEBUG LOG: ### Starting test LMOVE left left with listpack source and existing target listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:15.364 # DEBUG LOG: ### Starting test LMOVE left right with listpack source and existing target listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:15.395 # DEBUG LOG: ### Starting test LMOVE right left with listpack source and existing target listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:15.424 # DEBUG LOG: ### Starting test LMOVE right right with listpack source and existing target listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:15.455 # DEBUG LOG: ### Starting test RPOPLPUSH against non existing key in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:15.473 # DEBUG LOG: ### Starting test RPOPLPUSH against non list src key in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:15.490 # DEBUG LOG: ### Starting test RPOPLPUSH against non list dst key - quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:15.564 # DEBUG LOG: ### Starting test RPOPLPUSH against non list dst key - listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:15.601 # DEBUG LOG: ### Starting test RPOPLPUSH against non existing src key in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:15.618 # DEBUG LOG: ### Starting test Basic LPOP/RPOP/LMPOP - quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:15.755 # DEBUG LOG: ### Starting test Basic LPOP/RPOP/LMPOP - listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:15.797 # DEBUG LOG: ### Starting test LPOP/RPOP/LMPOP against empty list in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:15.820 # DEBUG LOG: ### Starting test LPOP/RPOP/LMPOP NON-BLOCK or BLOCK against non list value in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:15.854 # DEBUG LOG: ### Starting test Mass RPOP/LPOP - listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:16.866 # DEBUG LOG: ### Starting test Mass RPOP/LPOP - listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:18.832 # DEBUG LOG: ### Starting test LMPOP with illegal argument in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:18.932 # DEBUG LOG: ### Starting test LMPOP single existing list - quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:19.183 # DEBUG LOG: ### Starting test LMPOP multiple existing lists - quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:19.445 # DEBUG LOG: ### Starting test LMPOP single existing list - listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:19.506 # DEBUG LOG: ### Starting test LMPOP multiple existing lists - listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:19.565 # DEBUG LOG: ### Starting test LMPOP propagate as pop with count command to replica in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:19.576 * Replica 10.0.2.2:<unknown-replica-port> asks for synchronization
+315411:M 05 Dec 2026 19:49:19.577 * Starting BGSAVE for SYNC with target: disk
+315411:M 05 Dec 2026 19:49:19.610 * Background saving started by pid 634900
+634900:C 05 Dec 2026 19:49:19.807 * DB saved on disk
+634900:C 05 Dec 2026 19:49:19.808 * Fork CoW for RDB: current 0 MB, peak 0 MB, average 0 MB
+315411:M 05 Dec 2026 19:49:19.833 * Background saving terminated with success
+315411:M 05 Dec 2026 19:49:19.839 * Synchronization with replica 10.0.2.2:<unknown-replica-port> succeeded
+315411:M 05 Dec 2026 19:49:19.866 * Connection with replica 10.0.2.2:<unknown-replica-port> lost.
+315411:M 05 Dec 2026 19:49:19.873 # DEBUG LOG: ### Starting test LRANGE basics - quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:19.954 # DEBUG LOG: ### Starting test LRANGE inverted indexes - quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:20.028 # DEBUG LOG: ### Starting test LRANGE out of range indexes including the full list - quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:20.091 # DEBUG LOG: ### Starting test LRANGE out of range negative end index - quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:20.157 # DEBUG LOG: ### Starting test LRANGE basics - listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:20.184 # DEBUG LOG: ### Starting test LRANGE inverted indexes - listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:20.211 # DEBUG LOG: ### Starting test LRANGE out of range indexes including the full list - listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:20.228 # DEBUG LOG: ### Starting test LRANGE out of range negative end index - listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:20.247 # DEBUG LOG: ### Starting test LRANGE against non existing key in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:20.255 # DEBUG LOG: ### Starting test LRANGE with start > end yields an empty array for backward compatibility in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:20.274 # DEBUG LOG: ### Starting test LTRIM basics - quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:21.014 # DEBUG LOG: ### Starting test LTRIM out of range negative end index - quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:21.168 # DEBUG LOG: ### Starting test LSET - quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:21.235 # DEBUG LOG: ### Starting test LSET out of range index - quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:21.244 # DEBUG LOG: ### Starting test LTRIM basics - listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:21.473 # DEBUG LOG: ### Starting test LTRIM out of range negative end index - listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:21.512 # DEBUG LOG: ### Starting test LSET - listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:21.537 # DEBUG LOG: ### Starting test LSET out of range index - listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:21.546 # DEBUG LOG: ### Starting test LSET against non existing key in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:21.554 # DEBUG LOG: ### Starting test LSET against non list value in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:21.565 # DEBUG LOG: ### Starting test LREM remove all the occurrences - quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:21.635 # DEBUG LOG: ### Starting test LREM remove the first occurrence - quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:21.646 # DEBUG LOG: ### Starting test LREM remove non existing element - quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:21.657 # DEBUG LOG: ### Starting test LREM starting from tail with negative count - quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:21.730 # DEBUG LOG: ### Starting test LREM starting from tail with negative count (2) - quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:21.740 # DEBUG LOG: ### Starting test LREM deleting objects that may be int encoded - quicklist in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:21.803 # DEBUG LOG: ### Starting test LREM remove all the occurrences - listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:21.833 # DEBUG LOG: ### Starting test LREM remove the first occurrence - listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:21.843 # DEBUG LOG: ### Starting test LREM remove non existing element - listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:21.854 # DEBUG LOG: ### Starting test LREM starting from tail with negative count - listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:21.885 # DEBUG LOG: ### Starting test LREM starting from tail with negative count (2) - listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:21.895 # DEBUG LOG: ### Starting test LREM deleting objects that may be int encoded - listpack in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:21.915 # DEBUG LOG: ### Starting test Regression for bug 593 - chaining BRPOPLPUSH with other blocking cmds in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:21.949 # DEBUG LOG: ### Starting test BLPOP/BLMOVE should increase dirty in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:21.993 # DEBUG LOG: ### Starting test client unblock tests in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:22.064 # DEBUG LOG: ### Starting test client unblock tests in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:22.126 # DEBUG LOG: ### Starting test List listpack -> quicklist encoding conversion in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:22.197 # DEBUG LOG: ### Starting test List listpack -> quicklist encoding conversion in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:22.437 # DEBUG LOG: ### Starting test List quicklist -> listpack encoding conversion in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:22.813 # DEBUG LOG: ### Starting test List encoding conversion when RDB loading in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:23.177 * DB saved on disk
+315411:M 05 Dec 2026 19:49:23.196 * Loading RDB produced by version 7.4.5
+315411:M 05 Dec 2026 19:49:23.198 * RDB age 1 seconds
+315411:M 05 Dec 2026 19:49:23.201 * RDB memory usage when created 3.64 Mb
+315411:M 05 Dec 2026 19:49:23.204 * Done loading RDB, keys loaded: 14, keys expired: 0.
+315411:M 05 Dec 2026 19:49:23.210 * DB reloaded by DEBUG RELOAD
+315411:M 05 Dec 2026 19:49:23.436 * DB saved on disk
+315411:M 05 Dec 2026 19:49:23.445 * Loading RDB produced by version 7.4.5
+315411:M 05 Dec 2026 19:49:23.446 * RDB age 0 seconds
+315411:M 05 Dec 2026 19:49:23.448 * RDB memory usage when created 3.61 Mb
+315411:M 05 Dec 2026 19:49:23.449 * Done loading RDB, keys loaded: 14, keys expired: 0.
+315411:M 05 Dec 2026 19:49:23.452 * DB reloaded by DEBUG RELOAD
+315411:M 05 Dec 2026 19:49:23.703 * DB saved on disk
+315411:M 05 Dec 2026 19:49:23.718 * Loading RDB produced by version 7.4.5
+315411:M 05 Dec 2026 19:49:23.719 * RDB age 0 seconds
+315411:M 05 Dec 2026 19:49:23.719 * RDB memory usage when created 3.60 Mb
+315411:M 05 Dec 2026 19:49:23.720 * Done loading RDB, keys loaded: 14, keys expired: 0.
+315411:M 05 Dec 2026 19:49:23.723 * DB reloaded by DEBUG RELOAD
+315411:M 05 Dec 2026 19:49:23.740 # DEBUG LOG: ### Starting test List invalid list-max-listpack-size config in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:23.887 # DEBUG LOG: ### Starting test List of various encodings in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:24.070 # DEBUG LOG: ### Starting test List of various encodings - sanitize dump in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:24.098 # DEBUG LOG: ### Starting test Unblock fairness is kept while pipelining in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:24.139 # DEBUG LOG: ### Starting test Unblock fairness is kept during nested unblock in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:24.199 # DEBUG LOG: ### Starting test Blocking command accounted only once in commandstats in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:24.238 # DEBUG LOG: ### Starting test Blocking command accounted only once in commandstats after timeout in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:24.273 # DEBUG LOG: ### Starting test Command being unblocked cause another command to get unblocked execution order test in tests/unit/type/list.tcl
+315411:M 05 Dec 2026 19:49:24.286 * Replica 10.0.2.2:<unknown-replica-port> asks for synchronization
+315411:M 05 Dec 2026 19:49:24.287 * Starting BGSAVE for SYNC with target: disk
+315411:M 05 Dec 2026 19:49:24.321 * Background saving started by pid 638996
+638996:C 05 Dec 2026 19:49:24.560 * DB saved on disk
+638996:C 05 Dec 2026 19:49:24.561 * Fork CoW for RDB: current 0 MB, peak 0 MB, average 0 MB
+315411:M 05 Dec 2026 19:49:24.645 * Background saving terminated with success
+315411:M 05 Dec 2026 19:49:24.653 * Synchronization with replica 10.0.2.2:<unknown-replica-port> succeeded
+315411:M 05 Dec 2026 19:49:24.693 * Connection with replica 10.0.2.2:<unknown-replica-port> lost.
+315411:M 05 Dec 2026 19:49:25.059 # DEBUG LOG: ### Starting test LTRIM stress testing - quicklist in tests/unit/type/list-2.tcl
+315411:M 05 Dec 2026 19:50:47.006 # DEBUG LOG: ### Starting test LTRIM stress testing - listpack in tests/unit/type/list-2.tcl
+315411:M 05 Dec 2026 19:52:09.475 # DEBUG LOG: ### Starting test Check encoding - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:09.490 # DEBUG LOG: ### Starting test ZSET basic ZADD and score update - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:09.512 # DEBUG LOG: ### Starting test ZSET element can't be set to NaN with ZADD - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:09.521 # DEBUG LOG: ### Starting test ZSET element can't be set to NaN with ZINCRBY - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:09.529 # DEBUG LOG: ### Starting test ZADD with options syntax error with incomplete pair - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:09.540 # DEBUG LOG: ### Starting test ZADD XX option without key - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:09.554 # DEBUG LOG: ### Starting test ZADD XX existing key - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:09.568 # DEBUG LOG: ### Starting test ZADD XX returns the number of elements actually added - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:09.582 # DEBUG LOG: ### Starting test ZADD XX updates existing elements score - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:09.601 # DEBUG LOG: ### Starting test ZADD GT updates existing elements when new scores are greater - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:09.619 # DEBUG LOG: ### Starting test ZADD LT updates existing elements when new scores are lower - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:09.640 # DEBUG LOG: ### Starting test ZADD GT XX updates existing elements when new scores are greater and skips new elements - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:09.658 # DEBUG LOG: ### Starting test ZADD LT XX updates existing elements when new scores are lower and skips new elements - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:09.676 # DEBUG LOG: ### Starting test ZADD XX and NX are not compatible - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:09.686 # DEBUG LOG: ### Starting test ZADD NX with non existing key - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:09.697 # DEBUG LOG: ### Starting test ZADD NX only add new elements without updating old ones - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:09.713 # DEBUG LOG: ### Starting test ZADD GT and NX are not compatible - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:09.722 # DEBUG LOG: ### Starting test ZADD LT and NX are not compatible - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:09.732 # DEBUG LOG: ### Starting test ZADD LT and GT are not compatible - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:09.741 # DEBUG LOG: ### Starting test ZADD INCR LT/GT replies with nill if score not updated - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:09.759 # DEBUG LOG: ### Starting test ZADD INCR LT/GT with inf - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:09.797 # DEBUG LOG: ### Starting test ZADD INCR works like ZINCRBY - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:09.810 # DEBUG LOG: ### Starting test ZADD INCR works with a single score-elemenet pair - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:09.821 # DEBUG LOG: ### Starting test ZADD CH option changes return value to all changed elements - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:09.833 # DEBUG LOG: ### Starting test ZINCRBY calls leading to NaN result in error - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:09.843 # DEBUG LOG: ### Starting test ZINCRBY against invalid incr value - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:09.855 # DEBUG LOG: ### Starting test ZADD - Variadic version base case - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:09.867 # DEBUG LOG: ### Starting test ZADD - Return value is the number of actually added items - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:09.876 # DEBUG LOG: ### Starting test ZADD - Variadic version does not add nothing on single parsing err - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:09.887 # DEBUG LOG: ### Starting test ZADD - Variadic version will raise error on missing arg - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:09.895 # DEBUG LOG: ### Starting test ZINCRBY does not work variadic even if shares ZADD implementation - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:09.908 # DEBUG LOG: ### Starting test ZCARD basics - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:09.920 # DEBUG LOG: ### Starting test ZREM removes key after last element is removed - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:09.938 # DEBUG LOG: ### Starting test ZREM variadic version - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:09.953 # DEBUG LOG: ### Starting test ZREM variadic version -- remove elements after key deletion - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:09.965 # DEBUG LOG: ### Starting test ZRANGE basics - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:09.997 # DEBUG LOG: ### Starting test ZREVRANGE basics - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:10.031 # DEBUG LOG: ### Starting test ZRANK/ZREVRANK basics - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:10.067 # DEBUG LOG: ### Starting test ZRANK - after deletion - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:10.081 # DEBUG LOG: ### Starting test ZINCRBY - can create a new sorted set - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:10.093 # DEBUG LOG: ### Starting test ZINCRBY - increment and decrement - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:10.115 # DEBUG LOG: ### Starting test ZINCRBY return value - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:10.124 # DEBUG LOG: ### Starting test ZRANGEBYSCORE/ZREVRANGEBYSCORE/ZCOUNT basics - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:10.197 # DEBUG LOG: ### Starting test ZRANGEBYSCORE with WITHSCORES - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:10.224 # DEBUG LOG: ### Starting test ZRANGEBYSCORE with LIMIT - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:10.320 # DEBUG LOG: ### Starting test ZRANGEBYSCORE with LIMIT and WITHSCORES - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:10.343 # DEBUG LOG: ### Starting test ZRANGEBYSCORE with non-value min or max - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:10.353 # DEBUG LOG: ### Starting test ZRANGEBYLEX/ZREVRANGEBYLEX/ZLEXCOUNT basics - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:10.408 # DEBUG LOG: ### Starting test ZLEXCOUNT advanced - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:10.443 # DEBUG LOG: ### Starting test ZRANGEBYLEX with LIMIT - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:10.531 # DEBUG LOG: ### Starting test ZRANGEBYLEX with invalid lex range specifiers - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:10.546 # DEBUG LOG: ### Starting test ZREMRANGEBYSCORE basics - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:10.716 # DEBUG LOG: ### Starting test ZREMRANGEBYSCORE with non-value min or max - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:10.727 # DEBUG LOG: ### Starting test ZREMRANGEBYRANK basics - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:10.817 # DEBUG LOG: ### Starting test ZREMRANGEBYLEX basics - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:11.032 # DEBUG LOG: ### Starting test ZUNIONSTORE against non-existing key doesn't set destination - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:11.045 # DEBUG LOG: ### Starting test ZUNION/ZINTER/ZINTERCARD/ZDIFF against non-existing key - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:11.062 # DEBUG LOG: ### Starting test ZUNIONSTORE with empty set - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:11.078 # DEBUG LOG: ### Starting test ZUNION/ZINTER/ZINTERCARD/ZDIFF with empty set - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:11.098 # DEBUG LOG: ### Starting test ZUNIONSTORE basics - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:11.122 # DEBUG LOG: ### Starting test ZUNION/ZINTER/ZINTERCARD/ZDIFF with integer members - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:11.148 # DEBUG LOG: ### Starting test ZUNIONSTORE with weights - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:11.159 # DEBUG LOG: ### Starting test ZUNION with weights - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:11.169 # DEBUG LOG: ### Starting test ZUNIONSTORE with a regular set and weights - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:11.187 # DEBUG LOG: ### Starting test ZUNIONSTORE with AGGREGATE MIN - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:11.199 # DEBUG LOG: ### Starting test ZUNION/ZINTER with AGGREGATE MIN - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:11.210 # DEBUG LOG: ### Starting test ZUNIONSTORE with AGGREGATE MAX - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:11.221 # DEBUG LOG: ### Starting test ZUNION/ZINTER with AGGREGATE MAX - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:11.231 # DEBUG LOG: ### Starting test ZINTERSTORE basics - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:11.241 # DEBUG LOG: ### Starting test ZINTER basics - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:11.249 # DEBUG LOG: ### Starting test ZINTERCARD with illegal arguments in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:11.264 # DEBUG LOG: ### Starting test ZINTERCARD basics - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:11.280 # DEBUG LOG: ### Starting test ZINTER RESP3 - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:11.292 # DEBUG LOG: ### Starting test ZINTERSTORE with weights - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:11.304 # DEBUG LOG: ### Starting test ZINTER with weights - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:11.313 # DEBUG LOG: ### Starting test ZINTERSTORE with a regular set and weights - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:11.330 # DEBUG LOG: ### Starting test ZINTERSTORE with AGGREGATE MIN - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:11.342 # DEBUG LOG: ### Starting test ZINTERSTORE with AGGREGATE MAX - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:11.354 # DEBUG LOG: ### Starting test ZUNIONSTORE with +inf/-inf scores - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:11.391 # DEBUG LOG: ### Starting test ZUNIONSTORE with NaN weights - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:11.403 # DEBUG LOG: ### Starting test ZINTERSTORE with +inf/-inf scores - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:11.439 # DEBUG LOG: ### Starting test ZINTERSTORE with NaN weights - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:11.453 # DEBUG LOG: ### Starting test ZDIFFSTORE basics - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:11.464 # DEBUG LOG: ### Starting test ZDIFF basics - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:11.472 # DEBUG LOG: ### Starting test ZDIFFSTORE with a regular set - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:11.488 # DEBUG LOG: ### Starting test ZDIFF subtracting set from itself - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:11.498 # DEBUG LOG: ### Starting test ZDIFF algorithm 1 - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:11.525 # DEBUG LOG: ### Starting test ZDIFF algorithm 2 - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:11.551 # DEBUG LOG: ### Starting test ZDIFF fuzzing - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:59.226 # DEBUG LOG: ### Starting test ZPOPMIN with the count 0 returns an empty array in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:59.241 # DEBUG LOG: ### Starting test ZPOPMIN with negative count in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:59.255 # DEBUG LOG: ### Starting test ZPOPMAX with the count 0 returns an empty array in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:59.269 # DEBUG LOG: ### Starting test ZPOPMAX with negative count in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:59.285 # DEBUG LOG: ### Starting test Basic ZPOPMIN/ZPOPMAX with a single key - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:59.311 # DEBUG LOG: ### Starting test ZPOPMIN/ZPOPMAX with count - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:59.329 # DEBUG LOG: ### Starting test Basic ZMPOP_MIN/ZMPOP_MAX with a single key - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:59.357 # DEBUG LOG: ### Starting test ZMPOP_MIN/ZMPOP_MAX with count - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:59.380 # DEBUG LOG: ### Starting test BZPOPMIN/BZPOPMAX with a single existing sorted set - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:59.410 # DEBUG LOG: ### Starting test BZPOPMIN/BZPOPMAX with multiple existing sorted sets - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:59.450 # DEBUG LOG: ### Starting test BZPOPMIN/BZPOPMAX second sorted set has members - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:59.476 # DEBUG LOG: ### Starting test BZMPOP_MIN/BZMPOP_MAX with a single existing sorted set - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:59.501 # DEBUG LOG: ### Starting test BZMPOP_MIN/BZMPOP_MAX with multiple existing sorted sets - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:59.537 # DEBUG LOG: ### Starting test BZMPOP_MIN/BZMPOP_MAX second sorted set has members - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:59.563 # DEBUG LOG: ### Starting test Basic ZPOPMIN/ZPOPMAX - listpack RESP3 in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:59.589 # DEBUG LOG: ### Starting test ZPOPMIN/ZPOPMAX with count - listpack RESP3 in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:59.614 # DEBUG LOG: ### Starting test Basic ZMPOP_MIN/ZMPOP_MAX - listpack RESP3 in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:59.636 # DEBUG LOG: ### Starting test ZMPOP_MIN/ZMPOP_MAX with count - listpack RESP3 in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:59.658 # DEBUG LOG: ### Starting test BZPOPMIN/BZPOPMAX - listpack RESP3 in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:59.694 # DEBUG LOG: ### Starting test BZMPOP_MIN/BZMPOP_MAX - listpack RESP3 in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:59.742 # DEBUG LOG: ### Starting test Check encoding - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:59.756 # DEBUG LOG: ### Starting test ZSET basic ZADD and score update - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:59.774 # DEBUG LOG: ### Starting test ZSET element can't be set to NaN with ZADD - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:59.782 # DEBUG LOG: ### Starting test ZSET element can't be set to NaN with ZINCRBY - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:59.791 # DEBUG LOG: ### Starting test ZADD with options syntax error with incomplete pair - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:59.801 # DEBUG LOG: ### Starting test ZADD XX option without key - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:59.811 # DEBUG LOG: ### Starting test ZADD XX existing key - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:59.825 # DEBUG LOG: ### Starting test ZADD XX returns the number of elements actually added - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:59.837 # DEBUG LOG: ### Starting test ZADD XX updates existing elements score - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:59.854 # DEBUG LOG: ### Starting test ZADD GT updates existing elements when new scores are greater - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:59.876 # DEBUG LOG: ### Starting test ZADD LT updates existing elements when new scores are lower - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:59.896 # DEBUG LOG: ### Starting test ZADD GT XX updates existing elements when new scores are greater and skips new elements - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:59.912 # DEBUG LOG: ### Starting test ZADD LT XX updates existing elements when new scores are lower and skips new elements - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:59.929 # DEBUG LOG: ### Starting test ZADD XX and NX are not compatible - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:59.939 # DEBUG LOG: ### Starting test ZADD NX with non existing key - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:59.951 # DEBUG LOG: ### Starting test ZADD NX only add new elements without updating old ones - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:59.972 # DEBUG LOG: ### Starting test ZADD GT and NX are not compatible - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:59.981 # DEBUG LOG: ### Starting test ZADD LT and NX are not compatible - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:52:59.991 # DEBUG LOG: ### Starting test ZADD LT and GT are not compatible - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:00.001 # DEBUG LOG: ### Starting test ZADD INCR LT/GT replies with nill if score not updated - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:00.018 # DEBUG LOG: ### Starting test ZADD INCR LT/GT with inf - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:00.051 # DEBUG LOG: ### Starting test ZADD INCR works like ZINCRBY - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:00.065 # DEBUG LOG: ### Starting test ZADD INCR works with a single score-elemenet pair - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:00.077 # DEBUG LOG: ### Starting test ZADD CH option changes return value to all changed elements - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:00.092 # DEBUG LOG: ### Starting test ZINCRBY calls leading to NaN result in error - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:00.104 # DEBUG LOG: ### Starting test ZINCRBY against invalid incr value - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:00.118 # DEBUG LOG: ### Starting test ZADD - Variadic version base case - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:00.132 # DEBUG LOG: ### Starting test ZADD - Return value is the number of actually added items - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:00.143 # DEBUG LOG: ### Starting test ZADD - Variadic version does not add nothing on single parsing err - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:00.154 # DEBUG LOG: ### Starting test ZADD - Variadic version will raise error on missing arg - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:00.165 # DEBUG LOG: ### Starting test ZINCRBY does not work variadic even if shares ZADD implementation - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:00.174 # DEBUG LOG: ### Starting test ZCARD basics - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:00.188 # DEBUG LOG: ### Starting test ZREM removes key after last element is removed - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:00.205 # DEBUG LOG: ### Starting test ZREM variadic version - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:00.220 # DEBUG LOG: ### Starting test ZREM variadic version -- remove elements after key deletion - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:00.235 # DEBUG LOG: ### Starting test ZRANGE basics - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:00.272 # DEBUG LOG: ### Starting test ZREVRANGE basics - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:00.307 # DEBUG LOG: ### Starting test ZRANK/ZREVRANK basics - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:00.343 # DEBUG LOG: ### Starting test ZRANK - after deletion - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:00.358 # DEBUG LOG: ### Starting test ZINCRBY - can create a new sorted set - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:00.373 # DEBUG LOG: ### Starting test ZINCRBY - increment and decrement - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:00.401 # DEBUG LOG: ### Starting test ZINCRBY return value - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:00.414 # DEBUG LOG: ### Starting test ZRANGEBYSCORE/ZREVRANGEBYSCORE/ZCOUNT basics - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:00.499 # DEBUG LOG: ### Starting test ZRANGEBYSCORE with WITHSCORES - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:00.526 # DEBUG LOG: ### Starting test ZRANGEBYSCORE with LIMIT - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:00.621 # DEBUG LOG: ### Starting test ZRANGEBYSCORE with LIMIT and WITHSCORES - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:00.644 # DEBUG LOG: ### Starting test ZRANGEBYSCORE with non-value min or max - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:00.655 # DEBUG LOG: ### Starting test ZRANGEBYLEX/ZREVRANGEBYLEX/ZLEXCOUNT basics - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:00.714 # DEBUG LOG: ### Starting test ZLEXCOUNT advanced - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:00.754 # DEBUG LOG: ### Starting test ZRANGEBYLEX with LIMIT - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:00.848 # DEBUG LOG: ### Starting test ZRANGEBYLEX with invalid lex range specifiers - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:00.863 # DEBUG LOG: ### Starting test ZREMRANGEBYSCORE basics - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:01.082 # DEBUG LOG: ### Starting test ZREMRANGEBYSCORE with non-value min or max - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:01.096 # DEBUG LOG: ### Starting test ZREMRANGEBYRANK basics - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:01.252 # DEBUG LOG: ### Starting test ZREMRANGEBYLEX basics - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:01.595 # DEBUG LOG: ### Starting test ZUNIONSTORE against non-existing key doesn't set destination - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:01.645 # DEBUG LOG: ### Starting test ZUNION/ZINTER/ZINTERCARD/ZDIFF against non-existing key - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:01.668 # DEBUG LOG: ### Starting test ZUNIONSTORE with empty set - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:01.687 # DEBUG LOG: ### Starting test ZUNION/ZINTER/ZINTERCARD/ZDIFF with empty set - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:01.748 # DEBUG LOG: ### Starting test ZUNIONSTORE basics - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:01.780 # DEBUG LOG: ### Starting test ZUNION/ZINTER/ZINTERCARD/ZDIFF with integer members - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:01.848 # DEBUG LOG: ### Starting test ZUNIONSTORE with weights - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:01.877 # DEBUG LOG: ### Starting test ZUNION with weights - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:01.936 # DEBUG LOG: ### Starting test ZUNIONSTORE with a regular set and weights - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:01.961 # DEBUG LOG: ### Starting test ZUNIONSTORE with AGGREGATE MIN - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:01.974 # DEBUG LOG: ### Starting test ZUNION/ZINTER with AGGREGATE MIN - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:01.998 # DEBUG LOG: ### Starting test ZUNIONSTORE with AGGREGATE MAX - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:02.039 # DEBUG LOG: ### Starting test ZUNION/ZINTER with AGGREGATE MAX - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:02.051 # DEBUG LOG: ### Starting test ZINTERSTORE basics - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:02.062 # DEBUG LOG: ### Starting test ZINTER basics - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:02.071 # DEBUG LOG: ### Starting test ZINTERCARD with illegal arguments in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:02.088 # DEBUG LOG: ### Starting test ZINTERCARD basics - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:02.142 # DEBUG LOG: ### Starting test ZINTER RESP3 - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:02.157 # DEBUG LOG: ### Starting test ZINTERSTORE with weights - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:02.172 # DEBUG LOG: ### Starting test ZINTER with weights - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:02.234 # DEBUG LOG: ### Starting test ZINTERSTORE with a regular set and weights - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:02.259 # DEBUG LOG: ### Starting test ZINTERSTORE with AGGREGATE MIN - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:02.271 # DEBUG LOG: ### Starting test ZINTERSTORE with AGGREGATE MAX - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:02.282 # DEBUG LOG: ### Starting test ZUNIONSTORE with +inf/-inf scores - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:02.346 # DEBUG LOG: ### Starting test ZUNIONSTORE with NaN weights - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:02.361 # DEBUG LOG: ### Starting test ZINTERSTORE with +inf/-inf scores - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:02.402 # DEBUG LOG: ### Starting test ZINTERSTORE with NaN weights - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:02.447 # DEBUG LOG: ### Starting test ZDIFFSTORE basics - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:02.460 # DEBUG LOG: ### Starting test ZDIFF basics - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:02.470 # DEBUG LOG: ### Starting test ZDIFFSTORE with a regular set - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:02.488 # DEBUG LOG: ### Starting test ZDIFF subtracting set from itself - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:02.536 # DEBUG LOG: ### Starting test ZDIFF algorithm 1 - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:02.561 # DEBUG LOG: ### Starting test ZDIFF algorithm 2 - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:02.581 # DEBUG LOG: ### Starting test ZDIFF fuzzing - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:54.083 # DEBUG LOG: ### Starting test ZPOPMIN with the count 0 returns an empty array in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:54.100 # DEBUG LOG: ### Starting test ZPOPMIN with negative count in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:54.119 # DEBUG LOG: ### Starting test ZPOPMAX with the count 0 returns an empty array in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:54.136 # DEBUG LOG: ### Starting test ZPOPMAX with negative count in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:54.156 # DEBUG LOG: ### Starting test Basic ZPOPMIN/ZPOPMAX with a single key - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:54.189 # DEBUG LOG: ### Starting test ZPOPMIN/ZPOPMAX with count - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:54.212 # DEBUG LOG: ### Starting test Basic ZMPOP_MIN/ZMPOP_MAX with a single key - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:54.245 # DEBUG LOG: ### Starting test ZMPOP_MIN/ZMPOP_MAX with count - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:54.268 # DEBUG LOG: ### Starting test BZPOPMIN/BZPOPMAX with a single existing sorted set - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:54.293 # DEBUG LOG: ### Starting test BZPOPMIN/BZPOPMAX with multiple existing sorted sets - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:54.328 # DEBUG LOG: ### Starting test BZPOPMIN/BZPOPMAX second sorted set has members - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:54.353 # DEBUG LOG: ### Starting test BZMPOP_MIN/BZMPOP_MAX with a single existing sorted set - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:54.383 # DEBUG LOG: ### Starting test BZMPOP_MIN/BZMPOP_MAX with multiple existing sorted sets - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:54.422 # DEBUG LOG: ### Starting test BZMPOP_MIN/BZMPOP_MAX second sorted set has members - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:54.474 # DEBUG LOG: ### Starting test Basic ZPOPMIN/ZPOPMAX - skiplist RESP3 in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:54.505 # DEBUG LOG: ### Starting test ZPOPMIN/ZPOPMAX with count - skiplist RESP3 in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:54.531 # DEBUG LOG: ### Starting test Basic ZMPOP_MIN/ZMPOP_MAX - skiplist RESP3 in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:54.554 # DEBUG LOG: ### Starting test ZMPOP_MIN/ZMPOP_MAX with count - skiplist RESP3 in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:54.588 # DEBUG LOG: ### Starting test BZPOPMIN/BZPOPMAX - skiplist RESP3 in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:54.636 # DEBUG LOG: ### Starting test BZMPOP_MIN/BZMPOP_MAX - skiplist RESP3 in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:54.698 # DEBUG LOG: ### Starting test ZPOP/ZMPOP against wrong type in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:54.727 # DEBUG LOG: ### Starting test ZMPOP with illegal argument in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:54.768 # DEBUG LOG: ### Starting test ZMPOP propagate as pop with count command to replica in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:54.778 * Replica 10.0.2.2:<unknown-replica-port> asks for synchronization
+315411:M 05 Dec 2026 19:53:54.779 * Starting BGSAVE for SYNC with target: disk
+315411:M 05 Dec 2026 19:53:54.837 * Background saving started by pid 745492
+745492:C 05 Dec 2026 19:53:55.289 * DB saved on disk
+745492:C 05 Dec 2026 19:53:55.290 * Fork CoW for RDB: current 0 MB, peak 0 MB, average 0 MB
+315411:M 05 Dec 2026 19:53:55.361 * Background saving terminated with success
+315411:M 05 Dec 2026 19:53:55.373 * Synchronization with replica 10.0.2.2:<unknown-replica-port> succeeded
+315411:M 05 Dec 2026 19:53:55.411 * Connection with replica 10.0.2.2:<unknown-replica-port> lost.
+315411:M 05 Dec 2026 19:53:55.432 # DEBUG LOG: ### Starting test ZPOPMIN/ZPOPMAX readraw in RESP3 in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:55.464 # DEBUG LOG: ### Starting test BZPOPMIN/BZPOPMAX readraw in RESP3 in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:55.693 # DEBUG LOG: ### Starting test ZMPOP readraw in RESP3 in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:55.724 # DEBUG LOG: ### Starting test BZMPOP readraw in RESP3 in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:55.912 # DEBUG LOG: ### Starting test ZPOPMIN/ZPOPMAX readraw in RESP2 in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:55.940 # DEBUG LOG: ### Starting test BZPOPMIN/BZPOPMAX readraw in RESP2 in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:56.101 # DEBUG LOG: ### Starting test ZMPOP readraw in RESP2 in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:56.134 # DEBUG LOG: ### Starting test BZMPOP readraw in RESP2 in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:56.309 # DEBUG LOG: ### Starting test ZINTERSTORE regression with two sets, intset+hashtable in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:56.325 # DEBUG LOG: ### Starting test ZUNIONSTORE regression, should not create NaN in scores in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:56.337 # DEBUG LOG: ### Starting test ZINTERSTORE #516 regression, mixed sets and ziplist zsets in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:56.354 # DEBUG LOG: ### Starting test ZUNIONSTORE result is sorted in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:56.547 # DEBUG LOG: ### Starting test ZUNIONSTORE/ZINTERSTORE/ZDIFFSTORE error if using WITHSCORES  in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:56.563 # DEBUG LOG: ### Starting test ZMSCORE retrieve in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:56.579 # DEBUG LOG: ### Starting test ZMSCORE retrieve from empty set in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:56.593 # DEBUG LOG: ### Starting test ZMSCORE retrieve with missing member in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:56.608 # DEBUG LOG: ### Starting test ZMSCORE retrieve single member in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:56.625 # DEBUG LOG: ### Starting test ZMSCORE retrieve requires one or more members in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:56.641 # DEBUG LOG: ### Starting test ZSET commands don't accept the empty strings as valid score in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:56.650 # DEBUG LOG: ### Starting test zunionInterDiffGenericCommand at least 1 input key in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:56.676 # DEBUG LOG: ### Starting test ZSCORE - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:56.988 # DEBUG LOG: ### Starting test ZMSCORE - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:57.247 # DEBUG LOG: ### Starting test ZSCORE after a DEBUG RELOAD - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:57.691 * DB saved on disk
+315411:M 05 Dec 2026 19:53:57.717 * Loading RDB produced by version 7.4.5
+315411:M 05 Dec 2026 19:53:57.718 * RDB age 0 seconds
+315411:M 05 Dec 2026 19:53:57.718 * RDB memory usage when created 3.66 Mb
+315411:M 05 Dec 2026 19:53:57.749 * Done loading RDB, keys loaded: 38, keys expired: 0.
+315411:M 05 Dec 2026 19:53:57.752 * DB reloaded by DEBUG RELOAD
+315411:M 05 Dec 2026 19:53:57.763 # DEBUG LOG: ### Starting test ZSET sorting stresser - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:53:58.449 # DEBUG LOG: ### Starting test ZRANGEBYSCORE fuzzy test, 100 ranges in 128 element sorted set - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:54:46.571 # DEBUG LOG: ### Starting test ZRANGEBYLEX fuzzy test, 100 ranges in 128 element sorted set - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:54:47.508 # DEBUG LOG: ### Starting test ZREMRANGEBYLEX fuzzy test, 100 ranges in 128 element sorted set - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:54:49.199 # DEBUG LOG: ### Starting test ZSETs skiplist implementation backlink consistency test - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:54:49.632 # DEBUG LOG: ### Starting test ZSETs ZRANK augmented skip list stress testing - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:55:05.643 # DEBUG LOG: ### Starting test BZPOPMIN, ZADD + DEL should not awake blocked client in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:55:05.674 # DEBUG LOG: ### Starting test BZPOPMIN, ZADD + DEL + SET should not awake blocked client in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:55:05.707 # DEBUG LOG: ### Starting test BZMPOP_MIN, ZADD + DEL should not awake blocked client in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:55:05.742 # DEBUG LOG: ### Starting test BZMPOP_MIN, ZADD + DEL + SET should not awake blocked client in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:55:05.778 # DEBUG LOG: ### Starting test BZPOPMIN unblock but the key is expired and then block again - reprocessing command in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:55:06.835 # DEBUG LOG: ### Starting test BZPOPMIN with same key multiple times should work in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:55:06.869 # DEBUG LOG: ### Starting test MULTI/EXEC is isolated from the point of view of BZPOPMIN in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:55:06.892 # DEBUG LOG: ### Starting test BZPOPMIN with variadic ZADD in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:55:06.912 # DEBUG LOG: ### Starting test BZPOPMIN with zero timeout should block indefinitely in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:55:07.940 # DEBUG LOG: ### Starting test MULTI/EXEC is isolated from the point of view of BZMPOP_MIN in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:55:07.968 # DEBUG LOG: ### Starting test BZMPOP_MIN with variadic ZADD in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:55:07.992 # DEBUG LOG: ### Starting test BZMPOP_MIN with zero timeout should block indefinitely in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:55:09.033 # DEBUG LOG: ### Starting test ZSCORE - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:55:09.269 # DEBUG LOG: ### Starting test ZMSCORE - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:55:09.438 # DEBUG LOG: ### Starting test ZSCORE after a DEBUG RELOAD - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:55:09.703 * DB saved on disk
+315411:M 05 Dec 2026 19:55:09.709 * Loading RDB produced by version 7.4.5
+315411:M 05 Dec 2026 19:55:09.710 * RDB age 0 seconds
+315411:M 05 Dec 2026 19:55:09.710 * RDB memory usage when created 3.43 Mb
+315411:M 05 Dec 2026 19:55:09.712 * Done loading RDB, keys loaded: 1, keys expired: 0.
+315411:M 05 Dec 2026 19:55:09.714 * DB reloaded by DEBUG RELOAD
+315411:M 05 Dec 2026 19:55:09.725 # DEBUG LOG: ### Starting test ZSET sorting stresser - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:55:10.091 # DEBUG LOG: ### Starting test ZRANGEBYSCORE fuzzy test, 100 ranges in 100 element sorted set - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:55:44.955 # DEBUG LOG: ### Starting test ZRANGEBYLEX fuzzy test, 100 ranges in 100 element sorted set - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:55:45.964 # DEBUG LOG: ### Starting test ZREMRANGEBYLEX fuzzy test, 100 ranges in 100 element sorted set - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:55:47.330 # DEBUG LOG: ### Starting test ZSETs skiplist implementation backlink consistency test - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:55:47.654 # DEBUG LOG: ### Starting test ZSETs ZRANK augmented skip list stress testing - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:56:03.210 # DEBUG LOG: ### Starting test BZPOPMIN, ZADD + DEL should not awake blocked client in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:56:03.236 # DEBUG LOG: ### Starting test BZPOPMIN, ZADD + DEL + SET should not awake blocked client in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:56:03.273 # DEBUG LOG: ### Starting test BZMPOP_MIN, ZADD + DEL should not awake blocked client in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:56:03.310 # DEBUG LOG: ### Starting test BZMPOP_MIN, ZADD + DEL + SET should not awake blocked client in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:56:03.449 # DEBUG LOG: ### Starting test BZPOPMIN unblock but the key is expired and then block again - reprocessing command in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:56:04.506 # DEBUG LOG: ### Starting test BZPOPMIN with same key multiple times should work in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:56:04.538 # DEBUG LOG: ### Starting test MULTI/EXEC is isolated from the point of view of BZPOPMIN in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:56:04.561 # DEBUG LOG: ### Starting test BZPOPMIN with variadic ZADD in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:56:04.582 # DEBUG LOG: ### Starting test BZPOPMIN with zero timeout should block indefinitely in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:56:05.608 # DEBUG LOG: ### Starting test MULTI/EXEC is isolated from the point of view of BZMPOP_MIN in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:56:05.637 # DEBUG LOG: ### Starting test BZMPOP_MIN with variadic ZADD in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:56:05.662 # DEBUG LOG: ### Starting test BZMPOP_MIN with zero timeout should block indefinitely in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:56:06.696 # DEBUG LOG: ### Starting test BZPOP/BZMPOP against wrong type in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:56:06.716 # DEBUG LOG: ### Starting test BZMPOP with illegal argument in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:56:06.747 # DEBUG LOG: ### Starting test BZMPOP with multiple blocked clients in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:56:06.812 # DEBUG LOG: ### Starting test BZMPOP propagate as pop with count command to replica in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:56:06.827 * Replica 10.0.2.2:<unknown-replica-port> asks for synchronization
+315411:M 05 Dec 2026 19:56:06.828 * Starting BGSAVE for SYNC with target: disk
+315411:M 05 Dec 2026 19:56:06.862 * Background saving started by pid 749588
+749588:C 05 Dec 2026 19:56:07.058 * DB saved on disk
+749588:C 05 Dec 2026 19:56:07.058 * Fork CoW for RDB: current 0 MB, peak 0 MB, average 0 MB
+315411:M 05 Dec 2026 19:56:07.169 * Background saving terminated with success
+315411:M 05 Dec 2026 19:56:07.177 * Synchronization with replica 10.0.2.2:<unknown-replica-port> succeeded
+315411:M 05 Dec 2026 19:56:07.281 * Connection with replica 10.0.2.2:<unknown-replica-port> lost.
+315411:M 05 Dec 2026 19:56:07.288 # DEBUG LOG: ### Starting test BZMPOP should not blocks on non key arguments - #10762 in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:56:07.330 # DEBUG LOG: ### Starting test ZSET skiplist order consistency when elements are moved in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:56:22.746 # DEBUG LOG: ### Starting test ZRANGESTORE basic in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:56:22.798 # DEBUG LOG: ### Starting test ZRANGESTORE RESP3 in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:56:22.815 # DEBUG LOG: ### Starting test ZRANGESTORE range in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:56:22.831 # DEBUG LOG: ### Starting test ZRANGESTORE BYLEX in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:56:22.860 # DEBUG LOG: ### Starting test ZRANGESTORE BYSCORE in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:56:22.880 # DEBUG LOG: ### Starting test ZRANGESTORE BYSCORE LIMIT in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:56:22.894 # DEBUG LOG: ### Starting test ZRANGESTORE BYSCORE REV LIMIT in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:56:22.925 # DEBUG LOG: ### Starting test ZRANGE BYSCORE REV LIMIT in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:56:22.960 # DEBUG LOG: ### Starting test ZRANGESTORE - src key missing in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:56:22.988 # DEBUG LOG: ### Starting test ZRANGESTORE - src key wrong type in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:56:23.006 # DEBUG LOG: ### Starting test ZRANGESTORE - empty range in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:56:23.023 # DEBUG LOG: ### Starting test ZRANGESTORE BYLEX - empty range in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:56:23.048 # DEBUG LOG: ### Starting test ZRANGESTORE BYSCORE - empty range in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:56:23.061 # DEBUG LOG: ### Starting test ZRANGE BYLEX in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:56:23.072 # DEBUG LOG: ### Starting test ZRANGESTORE invalid syntax in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:56:23.087 # DEBUG LOG: ### Starting test ZRANGESTORE with zset-max-listpack-entries 0 #10767 case in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:56:23.106 # DEBUG LOG: ### Starting test ZRANGESTORE with zset-max-listpack-entries 1 dst key should use skiplist encoding in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:56:23.128 # DEBUG LOG: ### Starting test ZRANGE invalid syntax in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:56:23.155 # DEBUG LOG: ### Starting test ZRANDMEMBER - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:56:23.339 # DEBUG LOG: ### Starting test ZRANDMEMBER - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:56:23.508 # DEBUG LOG: ### Starting test ZRANDMEMBER with RESP3 in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:56:23.522 # DEBUG LOG: ### Starting test ZRANDMEMBER count of 0 is handled correctly in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:56:23.530 # DEBUG LOG: ### Starting test ZRANDMEMBER with <count> against non existing key in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:56:23.538 # DEBUG LOG: ### Starting test ZRANDMEMBER count overflow in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:56:23.552 # DEBUG LOG: ### Starting test ZRANDMEMBER count of 0 is handled correctly - emptyarray in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:56:23.561 # DEBUG LOG: ### Starting test ZRANDMEMBER with <count> against non existing key - emptyarray in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:56:23.574 # DEBUG LOG: ### Starting test ZRANDMEMBER with <count> - skiplist in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:56:26.360 # DEBUG LOG: ### Starting test ZRANDMEMBER with <count> - listpack in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:56:29.186 # DEBUG LOG: ### Starting test zset score double range in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:56:29.205 # DEBUG LOG: ### Starting test zunionInterDiffGenericCommand acts on SET and ZSET in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:56:29.474 # DEBUG LOG: ### Starting test ZADD overflows the maximum allowed elements in a listpack - single in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:56:29.594 # DEBUG LOG: ### Starting test ZADD overflows the maximum allowed elements in a listpack - multiple in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:56:29.617 # DEBUG LOG: ### Starting test ZADD overflows the maximum allowed elements in a listpack - single_multiple in tests/unit/type/zset.tcl
+315411:M 05 Dec 2026 19:56:29.981 # DEBUG LOG: ### Starting test Explicit regression for a list bug in tests/unit/type/list-3.tcl
+315411:M 05 Dec 2026 19:56:29.996 # DEBUG LOG: ### Starting test Regression for quicklist #3343 bug in tests/unit/type/list-3.tcl
+315411:M 05 Dec 2026 19:56:30.148 # DEBUG LOG: ### Starting test Check compression with recompress in tests/unit/type/list-3.tcl
+315411:M 05 Dec 2026 19:56:30.269 # DEBUG LOG: ### Starting test Crash due to wrongly recompress after lrem in tests/unit/type/list-3.tcl
+315411:M 05 Dec 2026 19:56:30.505 # DEBUG LOG: ### Starting test LINSERT correctly recompress full quicklistNode after inserting a element before it in tests/unit/type/list-3.tcl
+315411:M 05 Dec 2026 19:56:30.573 # DEBUG LOG: ### Starting test LINSERT correctly recompress full quicklistNode after inserting a element after it in tests/unit/type/list-3.tcl
+315411:M 05 Dec 2026 19:56:30.640 # DEBUG LOG: ### Starting test Stress tester for #3343-alike bugs comp: 2 in tests/unit/type/list-3.tcl
+315411:M 05 Dec 2026 19:56:41.621 # DEBUG LOG: ### Starting test Stress tester for #3343-alike bugs comp: 1 in tests/unit/type/list-3.tcl
+315411:M 05 Dec 2026 19:56:51.398 # DEBUG LOG: ### Starting test Stress tester for #3343-alike bugs comp: 0 in tests/unit/type/list-3.tcl
+315411:M 05 Dec 2026 19:57:01.856 # DEBUG LOG: ### Starting test ziplist implementation: value encoding and backlink in tests/unit/type/list-3.tcl
+315411:M 05 Dec 2026 19:57:18.709 # DEBUG LOG: ### Starting test ziplist implementation: encoding stress testing in tests/unit/type/list-3.tcl
+315411:M 05 Dec 2026 19:59:33.001 # DEBUG LOG: ### Starting test XADD wrong number of args in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 19:59:33.040 # DEBUG LOG: ### Starting test XADD can add entries into a stream that XRANGE can fetch in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 19:59:33.062 # DEBUG LOG: ### Starting test XADD IDs are incremental in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 19:59:33.077 # DEBUG LOG: ### Starting test XADD IDs are incremental when ms is the same as well in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 19:59:33.096 # DEBUG LOG: ### Starting test XADD IDs correctly report an error when overflowing in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 19:59:33.108 # DEBUG LOG: ### Starting test XADD auto-generated sequence is incremented for last ID in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 19:59:33.123 # DEBUG LOG: ### Starting test XADD auto-generated sequence is zero for future timestamp ID in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 19:59:33.138 # DEBUG LOG: ### Starting test XADD auto-generated sequence can't be smaller than last ID in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 19:59:33.153 # DEBUG LOG: ### Starting test XADD auto-generated sequence can't overflow in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 19:59:33.166 # DEBUG LOG: ### Starting test XADD 0-* should succeed in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 19:59:33.178 # DEBUG LOG: ### Starting test XADD with MAXLEN option in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 19:59:35.024 # DEBUG LOG: ### Starting test XADD with MAXLEN option and the '=' argument in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 19:59:36.896 # DEBUG LOG: ### Starting test XADD with MAXLEN option and the '~' argument in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 19:59:38.436 # DEBUG LOG: ### Starting test XADD with NOMKSTREAM option in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 19:59:38.453 # DEBUG LOG: ### Starting test XADD with MINID option in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 19:59:40.370 # DEBUG LOG: ### Starting test XTRIM with MINID option in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 19:59:40.392 # DEBUG LOG: ### Starting test XTRIM with MINID option, big delta from master record in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 19:59:40.421 # DEBUG LOG: ### Starting test XADD mass insertion and XLEN in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 19:59:56.074 # DEBUG LOG: ### Starting test XADD with ID 0-0 in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 19:59:56.092 # DEBUG LOG: ### Starting test XADD with LIMIT delete entries no more than limit in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 19:59:56.127 # DEBUG LOG: ### Starting test XRANGE COUNT works as expected in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 19:59:56.149 # DEBUG LOG: ### Starting test XREVRANGE COUNT works as expected in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 19:59:56.192 # DEBUG LOG: ### Starting test XRANGE can be used to iterate the whole stream in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 19:59:56.779 # DEBUG LOG: ### Starting test XREVRANGE returns the reverse of XRANGE in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 19:59:57.905 # DEBUG LOG: ### Starting test XRANGE exclusive ranges in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 19:59:57.948 # DEBUG LOG: ### Starting test XREAD with non empty stream in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 19:59:57.959 # DEBUG LOG: ### Starting test Non blocking XREAD with empty streams in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 19:59:57.969 # DEBUG LOG: ### Starting test XREAD with non empty second stream in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:14.266 # DEBUG LOG: ### Starting test Blocking XREAD waiting new data in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:14.305 # DEBUG LOG: ### Starting test Blocking XREAD waiting old data in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:14.319 # DEBUG LOG: ### Starting test Blocking XREAD will not reply with an empty array in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:14.425 # DEBUG LOG: ### Starting test Blocking XREAD for stream that ran dry (issue #5299) in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:14.536 # DEBUG LOG: ### Starting test XREAD last element from non-empty stream in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:14.569 # DEBUG LOG: ### Starting test XREAD last element from empty stream in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:14.597 # DEBUG LOG: ### Starting test XREAD last element blocking from empty stream in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:14.635 # DEBUG LOG: ### Starting test XREAD last element blocking from non-empty stream in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:14.660 # DEBUG LOG: ### Starting test XREAD last element from multiple streams in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:14.683 # DEBUG LOG: ### Starting test XREAD last element with count > 1 in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:14.702 # DEBUG LOG: ### Starting test XREAD: read last element after XDEL (issue #13628) in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:14.717 # DEBUG LOG: ### Starting test XREAD: XADD + DEL should not awake client in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:14.751 # DEBUG LOG: ### Starting test XREAD: XADD + DEL + LPUSH should not awake client in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:14.789 # DEBUG LOG: ### Starting test XREAD with same stream name multiple times should work in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:14.811 # DEBUG LOG: ### Starting test XREAD + multiple XADD inside transaction in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:14.839 # DEBUG LOG: ### Starting test XDEL basic test in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:14.861 # DEBUG LOG: ### Starting test XDEL multiply id test in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:14.890 # DEBUG LOG: ### Starting test XDEL fuzz test in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:29.902 # DEBUG LOG: ### Starting test XRANGE fuzzing in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:34.183 # DEBUG LOG: ### Starting test XREVRANGE regression test for issue #5006 in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:34.217 # DEBUG LOG: ### Starting test XREAD streamID edge (no-blocking) in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:34.232 # DEBUG LOG: ### Starting test XREAD streamID edge (blocking) in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:34.255 # DEBUG LOG: ### Starting test XADD streamID edge in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:34.268 # DEBUG LOG: ### Starting test XTRIM with MAXLEN option basic test in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:35.931 # DEBUG LOG: ### Starting test XADD with LIMIT consecutive calls in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:36.090 # DEBUG LOG: ### Starting test XTRIM with ~ is limited in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:36.266 # DEBUG LOG: ### Starting test XTRIM without ~ is not limited in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:36.450 # DEBUG LOG: ### Starting test XTRIM without ~ and with LIMIT in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:36.623 # DEBUG LOG: ### Starting test XTRIM with LIMIT delete entries no more than limit in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:36.971 * Creating AOF incr file temp-appendonly.aof.incr on background rewrite
+315411:M 05 Dec 2026 20:00:37.027 * Background append only file rewriting started by pid 856084
+856084:C 05 Dec 2026 20:00:37.195 * Successfully created the temporary AOF base file temp-rewriteaof-bg-856084.aof
+856084:C 05 Dec 2026 20:00:37.196 * Fork CoW for AOF rewrite: current 0 MB, peak 0 MB, average 0 MB
+315411:M 05 Dec 2026 20:00:37.236 * Background AOF rewrite terminated with success
+315411:M 05 Dec 2026 20:00:37.241 * Successfully renamed the temporary AOF base file temp-rewriteaof-bg-856084.aof into appendonly.aof.1.base.rdb
+315411:M 05 Dec 2026 20:00:37.245 * Successfully renamed the temporary AOF incr file temp-appendonly.aof.incr into appendonly.aof.1.incr.aof
+315411:M 05 Dec 2026 20:00:37.433 * Background AOF rewrite finished successfully
+315411:M 05 Dec 2026 20:00:37.449 # DEBUG LOG: ### Starting test XADD with MAXLEN > xlen can propagate correctly in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:37.653 * Reading RDB base file on AOF loading...
+315411:M 05 Dec 2026 20:00:37.655 * Loading RDB produced by version 7.4.5
+315411:M 05 Dec 2026 20:00:37.656 * RDB age 0 seconds
+315411:M 05 Dec 2026 20:00:37.657 * RDB memory usage when created 3.88 Mb
+315411:M 05 Dec 2026 20:00:37.657 * RDB is base AOF
+315411:M 05 Dec 2026 20:00:37.658 * Done loading RDB, keys loaded: 0, keys expired: 0.
+315411:M 05 Dec 2026 20:00:37.661 * DB loaded from base file appendonly.aof.1.base.rdb: 0.009 seconds
+315411:M 05 Dec 2026 20:00:37.687 * DB loaded from incr file appendonly.aof.1.incr.aof: 0.025 seconds
+315411:M 05 Dec 2026 20:00:37.689 * Append Only File loaded by DEBUG LOADAOF
+315411:M 05 Dec 2026 20:00:38.111 * Creating AOF incr file temp-appendonly.aof.incr on background rewrite
+315411:M 05 Dec 2026 20:00:38.149 * Background append only file rewriting started by pid 860180
+860180:C 05 Dec 2026 20:00:38.235 * Successfully created the temporary AOF base file temp-rewriteaof-bg-860180.aof
+860180:C 05 Dec 2026 20:00:38.236 * Fork CoW for AOF rewrite: current 0 MB, peak 0 MB, average 0 MB
+315411:M 05 Dec 2026 20:00:38.253 * Background AOF rewrite terminated with success
+315411:M 05 Dec 2026 20:00:38.257 * Successfully renamed the temporary AOF base file temp-rewriteaof-bg-860180.aof into appendonly.aof.2.base.rdb
+315411:M 05 Dec 2026 20:00:38.259 * Successfully renamed the temporary AOF incr file temp-appendonly.aof.incr into appendonly.aof.2.incr.aof
+315411:M 05 Dec 2026 20:00:38.455 * Removing the history file appendonly.aof.1.incr.aof in the background
+315411:M 05 Dec 2026 20:00:38.458 * Removing the history file appendonly.aof.1.base.rdb in the background
+315411:M 05 Dec 2026 20:00:38.618 * Background AOF rewrite finished successfully
+315411:M 05 Dec 2026 20:00:38.631 # DEBUG LOG: ### Starting test XADD with MINID > lastid can propagate correctly in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:38.834 * Reading RDB base file on AOF loading...
+315411:M 05 Dec 2026 20:00:38.836 * Loading RDB produced by version 7.4.5
+315411:M 05 Dec 2026 20:00:38.836 * RDB age 0 seconds
+315411:M 05 Dec 2026 20:00:38.837 * RDB memory usage when created 3.89 Mb
+315411:M 05 Dec 2026 20:00:38.837 * RDB is base AOF
+315411:M 05 Dec 2026 20:00:38.838 * Done loading RDB, keys loaded: 0, keys expired: 0.
+315411:M 05 Dec 2026 20:00:38.840 * DB loaded from base file appendonly.aof.2.base.rdb: 0.006 seconds
+315411:M 05 Dec 2026 20:00:38.865 * DB loaded from incr file appendonly.aof.2.incr.aof: 0.025 seconds
+315411:M 05 Dec 2026 20:00:38.867 * Append Only File loaded by DEBUG LOADAOF
+315411:M 05 Dec 2026 20:00:39.283 * Creating AOF incr file temp-appendonly.aof.incr on background rewrite
+315411:M 05 Dec 2026 20:00:39.323 * Background append only file rewriting started by pid 864276
+864276:C 05 Dec 2026 20:00:39.428 * Successfully created the temporary AOF base file temp-rewriteaof-bg-864276.aof
+864276:C 05 Dec 2026 20:00:39.429 * Fork CoW for AOF rewrite: current 0 MB, peak 0 MB, average 0 MB
+315411:M 05 Dec 2026 20:00:39.537 * Background AOF rewrite terminated with success
+315411:M 05 Dec 2026 20:00:39.540 * Successfully renamed the temporary AOF base file temp-rewriteaof-bg-864276.aof into appendonly.aof.3.base.rdb
+315411:M 05 Dec 2026 20:00:39.543 * Successfully renamed the temporary AOF incr file temp-appendonly.aof.incr into appendonly.aof.3.incr.aof
+315411:M 05 Dec 2026 20:00:39.724 * Removing the history file appendonly.aof.2.incr.aof in the background
+315411:M 05 Dec 2026 20:00:39.727 * Removing the history file appendonly.aof.2.base.rdb in the background
+315411:M 05 Dec 2026 20:00:39.924 * Background AOF rewrite finished successfully
+315411:M 05 Dec 2026 20:00:39.942 # DEBUG LOG: ### Starting test XADD with ~ MAXLEN can propagate correctly in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:40.183 * Reading RDB base file on AOF loading...
+315411:M 05 Dec 2026 20:00:40.184 * Loading RDB produced by version 7.4.5
+315411:M 05 Dec 2026 20:00:40.185 * RDB age 1 seconds
+315411:M 05 Dec 2026 20:00:40.185 * RDB memory usage when created 3.89 Mb
+315411:M 05 Dec 2026 20:00:40.186 * RDB is base AOF
+315411:M 05 Dec 2026 20:00:40.186 * Done loading RDB, keys loaded: 0, keys expired: 0.
+315411:M 05 Dec 2026 20:00:40.189 * DB loaded from base file appendonly.aof.3.base.rdb: 0.007 seconds
+315411:M 05 Dec 2026 20:00:40.219 * DB loaded from incr file appendonly.aof.3.incr.aof: 0.030 seconds
+315411:M 05 Dec 2026 20:00:40.221 * Append Only File loaded by DEBUG LOADAOF
+315411:M 05 Dec 2026 20:00:40.632 * Creating AOF incr file temp-appendonly.aof.incr on background rewrite
+315411:M 05 Dec 2026 20:00:40.674 * Background append only file rewriting started by pid 868372
+868372:C 05 Dec 2026 20:00:40.714 * Successfully created the temporary AOF base file temp-rewriteaof-bg-868372.aof
+868372:C 05 Dec 2026 20:00:40.715 * Fork CoW for AOF rewrite: current 0 MB, peak 0 MB, average 0 MB
+315411:M 05 Dec 2026 20:00:40.780 * Background AOF rewrite terminated with success
+315411:M 05 Dec 2026 20:00:40.783 * Successfully renamed the temporary AOF base file temp-rewriteaof-bg-868372.aof into appendonly.aof.4.base.rdb
+315411:M 05 Dec 2026 20:00:40.785 * Successfully renamed the temporary AOF incr file temp-appendonly.aof.incr into appendonly.aof.4.incr.aof
+315411:M 05 Dec 2026 20:00:40.859 * Removing the history file appendonly.aof.3.incr.aof in the background
+315411:M 05 Dec 2026 20:00:40.862 * Removing the history file appendonly.aof.3.base.rdb in the background
+315411:M 05 Dec 2026 20:00:40.928 * Background AOF rewrite finished successfully
+315411:M 05 Dec 2026 20:00:40.945 # DEBUG LOG: ### Starting test XADD with ~ MAXLEN and LIMIT can propagate correctly in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:41.175 * Reading RDB base file on AOF loading...
+315411:M 05 Dec 2026 20:00:41.177 * Loading RDB produced by version 7.4.5
+315411:M 05 Dec 2026 20:00:41.178 * RDB age 1 seconds
+315411:M 05 Dec 2026 20:00:41.179 * RDB memory usage when created 3.89 Mb
+315411:M 05 Dec 2026 20:00:41.179 * RDB is base AOF
+315411:M 05 Dec 2026 20:00:41.180 * Done loading RDB, keys loaded: 0, keys expired: 0.
+315411:M 05 Dec 2026 20:00:41.182 * DB loaded from base file appendonly.aof.4.base.rdb: 0.007 seconds
+315411:M 05 Dec 2026 20:00:41.210 * DB loaded from incr file appendonly.aof.4.incr.aof: 0.028 seconds
+315411:M 05 Dec 2026 20:00:41.212 * Append Only File loaded by DEBUG LOADAOF
+315411:M 05 Dec 2026 20:00:41.559 * Creating AOF incr file temp-appendonly.aof.incr on background rewrite
+315411:M 05 Dec 2026 20:00:41.599 * Background append only file rewriting started by pid 872468
+872468:C 05 Dec 2026 20:00:41.637 * Successfully created the temporary AOF base file temp-rewriteaof-bg-872468.aof
+872468:C 05 Dec 2026 20:00:41.638 * Fork CoW for AOF rewrite: current 0 MB, peak 0 MB, average 0 MB
+315411:M 05 Dec 2026 20:00:41.743 * Background AOF rewrite terminated with success
+315411:M 05 Dec 2026 20:00:41.746 * Successfully renamed the temporary AOF base file temp-rewriteaof-bg-872468.aof into appendonly.aof.5.base.rdb
+315411:M 05 Dec 2026 20:00:41.748 * Successfully renamed the temporary AOF incr file temp-appendonly.aof.incr into appendonly.aof.5.incr.aof
+315411:M 05 Dec 2026 20:00:41.810 * Removing the history file appendonly.aof.4.incr.aof in the background
+315411:M 05 Dec 2026 20:00:41.812 * Removing the history file appendonly.aof.4.base.rdb in the background
+315411:M 05 Dec 2026 20:00:41.873 * Background AOF rewrite finished successfully
+315411:M 05 Dec 2026 20:00:41.887 # DEBUG LOG: ### Starting test XADD with ~ MINID can propagate correctly in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:42.088 * Reading RDB base file on AOF loading...
+315411:M 05 Dec 2026 20:00:42.089 * Loading RDB produced by version 7.4.5
+315411:M 05 Dec 2026 20:00:42.089 * RDB age 1 seconds
+315411:M 05 Dec 2026 20:00:42.090 * RDB memory usage when created 3.89 Mb
+315411:M 05 Dec 2026 20:00:42.091 * RDB is base AOF
+315411:M 05 Dec 2026 20:00:42.091 * Done loading RDB, keys loaded: 0, keys expired: 0.
+315411:M 05 Dec 2026 20:00:42.093 * DB loaded from base file appendonly.aof.5.base.rdb: 0.006 seconds
+315411:M 05 Dec 2026 20:00:42.119 * DB loaded from incr file appendonly.aof.5.incr.aof: 0.026 seconds
+315411:M 05 Dec 2026 20:00:42.121 * Append Only File loaded by DEBUG LOADAOF
+315411:M 05 Dec 2026 20:00:42.581 * Creating AOF incr file temp-appendonly.aof.incr on background rewrite
+315411:M 05 Dec 2026 20:00:42.633 * Background append only file rewriting started by pid 876564
+876564:C 05 Dec 2026 20:00:42.670 * Successfully created the temporary AOF base file temp-rewriteaof-bg-876564.aof
+876564:C 05 Dec 2026 20:00:42.671 * Fork CoW for AOF rewrite: current 0 MB, peak 0 MB, average 0 MB
+315411:M 05 Dec 2026 20:00:42.737 * Background AOF rewrite terminated with success
+315411:M 05 Dec 2026 20:00:42.740 * Successfully renamed the temporary AOF base file temp-rewriteaof-bg-876564.aof into appendonly.aof.6.base.rdb
+315411:M 05 Dec 2026 20:00:42.743 * Successfully renamed the temporary AOF incr file temp-appendonly.aof.incr into appendonly.aof.6.incr.aof
+315411:M 05 Dec 2026 20:00:42.813 * Removing the history file appendonly.aof.5.incr.aof in the background
+315411:M 05 Dec 2026 20:00:42.815 * Removing the history file appendonly.aof.5.base.rdb in the background
+315411:M 05 Dec 2026 20:00:42.889 * Background AOF rewrite finished successfully
+315411:M 05 Dec 2026 20:00:42.906 # DEBUG LOG: ### Starting test XADD with ~ MINID and LIMIT can propagate correctly in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:43.409 * Reading RDB base file on AOF loading...
+315411:M 05 Dec 2026 20:00:43.411 * Loading RDB produced by version 7.4.5
+315411:M 05 Dec 2026 20:00:43.412 * RDB age 1 seconds
+315411:M 05 Dec 2026 20:00:43.413 * RDB memory usage when created 3.89 Mb
+315411:M 05 Dec 2026 20:00:43.413 * RDB is base AOF
+315411:M 05 Dec 2026 20:00:43.414 * Done loading RDB, keys loaded: 0, keys expired: 0.
+315411:M 05 Dec 2026 20:00:43.417 * DB loaded from base file appendonly.aof.6.base.rdb: 0.010 seconds
+315411:M 05 Dec 2026 20:00:43.446 * DB loaded from incr file appendonly.aof.6.incr.aof: 0.028 seconds
+315411:M 05 Dec 2026 20:00:43.447 * Append Only File loaded by DEBUG LOADAOF
+315411:M 05 Dec 2026 20:00:43.826 * Creating AOF incr file temp-appendonly.aof.incr on background rewrite
+315411:M 05 Dec 2026 20:00:43.866 * Background append only file rewriting started by pid 880660
+880660:C 05 Dec 2026 20:00:43.951 * Successfully created the temporary AOF base file temp-rewriteaof-bg-880660.aof
+880660:C 05 Dec 2026 20:00:43.952 * Fork CoW for AOF rewrite: current 0 MB, peak 0 MB, average 0 MB
+315411:M 05 Dec 2026 20:00:43.970 * Background AOF rewrite terminated with success
+315411:M 05 Dec 2026 20:00:43.973 * Successfully renamed the temporary AOF base file temp-rewriteaof-bg-880660.aof into appendonly.aof.7.base.rdb
+315411:M 05 Dec 2026 20:00:43.975 * Successfully renamed the temporary AOF incr file temp-appendonly.aof.incr into appendonly.aof.7.incr.aof
+315411:M 05 Dec 2026 20:00:44.135 * Removing the history file appendonly.aof.6.incr.aof in the background
+315411:M 05 Dec 2026 20:00:44.138 * Removing the history file appendonly.aof.6.base.rdb in the background
+315411:M 05 Dec 2026 20:00:44.286 * Background AOF rewrite finished successfully
+315411:M 05 Dec 2026 20:00:44.302 # DEBUG LOG: ### Starting test XTRIM with ~ MAXLEN can propagate correctly in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:44.526 * Reading RDB base file on AOF loading...
+315411:M 05 Dec 2026 20:00:44.527 * Loading RDB produced by version 7.4.5
+315411:M 05 Dec 2026 20:00:44.528 * RDB age 1 seconds
+315411:M 05 Dec 2026 20:00:44.528 * RDB memory usage when created 3.89 Mb
+315411:M 05 Dec 2026 20:00:44.529 * RDB is base AOF
+315411:M 05 Dec 2026 20:00:44.529 * Done loading RDB, keys loaded: 0, keys expired: 0.
+315411:M 05 Dec 2026 20:00:44.532 * DB loaded from base file appendonly.aof.7.base.rdb: 0.007 seconds
+315411:M 05 Dec 2026 20:00:44.561 * DB loaded from incr file appendonly.aof.7.incr.aof: 0.029 seconds
+315411:M 05 Dec 2026 20:00:44.563 * Append Only File loaded by DEBUG LOADAOF
+315411:M 05 Dec 2026 20:00:45.152 # DEBUG LOG: ### Starting test XADD can CREATE an empty stream in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:45.166 # DEBUG LOG: ### Starting test XSETID can set a specific ID in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:45.178 # DEBUG LOG: ### Starting test XSETID cannot SETID with smaller ID in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:45.190 # DEBUG LOG: ### Starting test XSETID cannot SETID on non-existent key in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:45.200 # DEBUG LOG: ### Starting test XSETID cannot run with an offset but without a maximal tombstone in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:45.209 # DEBUG LOG: ### Starting test XSETID cannot run with a maximal tombstone but without an offset in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:45.218 # DEBUG LOG: ### Starting test XSETID errors on negstive offset in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:45.227 # DEBUG LOG: ### Starting test XSETID cannot set the maximal tombstone with larger ID in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:45.241 # DEBUG LOG: ### Starting test XSETID cannot set the offset to less than the length in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:45.256 # DEBUG LOG: ### Starting test XSETID cannot set smaller ID than current MAXDELETEDID in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:45.637 # DEBUG LOG: ### Starting test XADD advances the entries-added counter and sets the recorded-first-entry-id in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:45.658 # DEBUG LOG: ### Starting test XDEL/TRIM are reflected by recorded first entry in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:45.693 # DEBUG LOG: ### Starting test Maximum XDEL ID behaves correctly in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:45.718 # DEBUG LOG: ### Starting test XADD with artial ID with maximal seq in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:46.140 * Creating AOF incr file temp-appendonly.aof.incr on background rewrite
+315411:M 05 Dec 2026 20:00:46.198 * Background append only file rewriting started by pid 884756
+884756:C 05 Dec 2026 20:00:46.292 * Successfully created the temporary AOF base file temp-rewriteaof-bg-884756.aof
+884756:C 05 Dec 2026 20:00:46.300 * Fork CoW for AOF rewrite: current 0 MB, peak 0 MB, average 0 MB
+315411:M 05 Dec 2026 20:00:46.407 * Background AOF rewrite terminated with success
+315411:M 05 Dec 2026 20:00:46.410 * Successfully renamed the temporary AOF base file temp-rewriteaof-bg-884756.aof into appendonly.aof.8.base.rdb
+315411:M 05 Dec 2026 20:00:46.413 * Successfully renamed the temporary AOF incr file temp-appendonly.aof.incr into appendonly.aof.8.incr.aof
+315411:M 05 Dec 2026 20:00:46.644 * Removing the history file appendonly.aof.7.incr.aof in the background
+315411:M 05 Dec 2026 20:00:46.648 * Removing the history file appendonly.aof.7.base.rdb in the background
+315411:M 05 Dec 2026 20:00:46.858 * Background AOF rewrite finished successfully
+315411:M 05 Dec 2026 20:00:46.876 # DEBUG LOG: ### Starting test Empty stream can be rewrite into AOF correctly in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:47.231 * Creating AOF incr file appendonly.aof.9.incr.aof on background rewrite
+315411:M 05 Dec 2026 20:00:47.271 * Background append only file rewriting started by pid 888852
+888852:C 05 Dec 2026 20:00:47.353 * Successfully created the temporary AOF base file temp-rewriteaof-bg-888852.aof
+888852:C 05 Dec 2026 20:00:47.354 * Fork CoW for AOF rewrite: current 0 MB, peak 0 MB, average 0 MB
+315411:M 05 Dec 2026 20:00:47.376 * Background AOF rewrite terminated with success
+315411:M 05 Dec 2026 20:00:47.378 * Successfully renamed the temporary AOF base file temp-rewriteaof-bg-888852.aof into appendonly.aof.9.base.aof
+315411:M 05 Dec 2026 20:00:47.479 * Removing the history file appendonly.aof.8.incr.aof in the background
+315411:M 05 Dec 2026 20:00:47.481 * Removing the history file appendonly.aof.8.base.rdb in the background
+315411:M 05 Dec 2026 20:00:47.653 * Background AOF rewrite finished successfully
+315411:M 05 Dec 2026 20:00:47.688 * DB loaded from base file appendonly.aof.9.base.aof: 0.006 seconds
+315411:M 05 Dec 2026 20:00:47.692 * Append Only File loaded by DEBUG LOADAOF
+315411:M 05 Dec 2026 20:00:47.706 # DEBUG LOG: ### Starting test Stream can be rewrite into AOF correctly after XDEL lastid in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:47.887 * Creating AOF incr file appendonly.aof.10.incr.aof on background rewrite
+315411:M 05 Dec 2026 20:00:47.928 * Background append only file rewriting started by pid 892948
+892948:C 05 Dec 2026 20:00:48.046 * Successfully created the temporary AOF base file temp-rewriteaof-bg-892948.aof
+892948:C 05 Dec 2026 20:00:48.048 * Fork CoW for AOF rewrite: current 0 MB, peak 0 MB, average 0 MB
+315411:M 05 Dec 2026 20:00:48.134 * Background AOF rewrite terminated with success
+315411:M 05 Dec 2026 20:00:48.138 * Successfully renamed the temporary AOF base file temp-rewriteaof-bg-892948.aof into appendonly.aof.10.base.aof
+315411:M 05 Dec 2026 20:00:48.630 * Removing the history file appendonly.aof.9.incr.aof in the background
+315411:M 05 Dec 2026 20:00:48.633 * Removing the history file appendonly.aof.9.base.aof in the background
+315411:M 05 Dec 2026 20:00:48.801 * Background AOF rewrite finished successfully
+315411:M 05 Dec 2026 20:00:48.825 * DB loaded from base file appendonly.aof.10.base.aof: 0.005 seconds
+315411:M 05 Dec 2026 20:00:48.827 * Append Only File loaded by DEBUG LOADAOF
+315411:M 05 Dec 2026 20:00:49.247 # DEBUG LOG: ### Starting test XGROUP HELP should not have unexpected options in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:49.255 # DEBUG LOG: ### Starting test XINFO HELP should not have unexpected options in tests/unit/type/stream.tcl
+315411:M 05 Dec 2026 20:00:49.575 # DEBUG LOG: ### Starting test XGROUP CREATE: creation and duplicate group name detection in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:49.589 # DEBUG LOG: ### Starting test XGROUP CREATE: with ENTRIESREAD parameter in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:49.612 # DEBUG LOG: ### Starting test XGROUP CREATE: automatic stream creation fails without MKSTREAM in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:49.647 # DEBUG LOG: ### Starting test XGROUP CREATE: automatic stream creation works with MKSTREAM in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:49.666 # DEBUG LOG: ### Starting test XREADGROUP will return only new elements in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:49.685 # DEBUG LOG: ### Starting test XREADGROUP can read the history of the elements we own in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:49.703 # DEBUG LOG: ### Starting test XPENDING is able to return pending items in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:49.725 # DEBUG LOG: ### Starting test XPENDING can return single consumer items in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:49.736 # DEBUG LOG: ### Starting test XPENDING only group in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:49.749 # DEBUG LOG: ### Starting test XPENDING with IDLE in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:49.793 # DEBUG LOG: ### Starting test XPENDING with exclusive range intervals works as expected in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:49.807 # DEBUG LOG: ### Starting test XACK is able to remove items from the consumer/group PEL in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:49.832 # DEBUG LOG: ### Starting test XACK can't remove the same item multiple times in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:49.847 # DEBUG LOG: ### Starting test XACK is able to accept multiple arguments in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:49.866 # DEBUG LOG: ### Starting test XACK should fail if got at least one invalid ID in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:49.907 # DEBUG LOG: ### Starting test PEL NACK reassignment after XGROUP SETID event in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:49.939 # DEBUG LOG: ### Starting test XREADGROUP will not report data on empty history. Bug #5577 in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:49.971 # DEBUG LOG: ### Starting test XREADGROUP history reporting of deleted entries. Bug #5570 in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:49.997 # DEBUG LOG: ### Starting test Blocking XREADGROUP will not reply with an empty array in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:50.068 # DEBUG LOG: ### Starting test Blocking XREADGROUP: key deleted in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:50.096 # DEBUG LOG: ### Starting test Blocking XREADGROUP: key type changed with SET in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:50.126 # DEBUG LOG: ### Starting test Blocking XREADGROUP: key type changed with transaction in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:50.179 # DEBUG LOG: ### Starting test Blocking XREADGROUP: flushed DB in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:50.205 # DEBUG LOG: ### Starting test XREAD and XREADGROUP against wrong parameter in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:50.220 # DEBUG LOG: ### Starting test Blocking XREAD: key deleted in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:50.243 # DEBUG LOG: ### Starting test Blocking XREAD: key type changed with SET in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:50.271 # DEBUG LOG: ### Starting test Blocking XREADGROUP for stream that ran dry (issue #5299) in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:50.344 # DEBUG LOG: ### Starting test Blocking XREADGROUP will ignore BLOCK if ID is not > in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:50.394 # DEBUG LOG: ### Starting test Blocking XREADGROUP for stream key that has clients blocked on list in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:50.443 # DEBUG LOG: ### Starting test Blocking XREADGROUP for stream key that has clients blocked on stream - avoid endless loop in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:50.478 # DEBUG LOG: ### Starting test Blocking XREADGROUP for stream key that has clients blocked on stream - reprocessing command in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:51.554 # DEBUG LOG: ### Starting test XGROUP DESTROY should unblock XREADGROUP with -NOGROUP in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:51.600 # DEBUG LOG: ### Starting test RENAME can unblock XREADGROUP with data in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:51.636 # DEBUG LOG: ### Starting test RENAME can unblock XREADGROUP with -NOGROUP in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:51.668 # DEBUG LOG: ### Starting test XCLAIM can claim PEL items from another consumer in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:52.322 # DEBUG LOG: ### Starting test XCLAIM without JUSTID increments delivery count in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:52.755 # DEBUG LOG: ### Starting test XCLAIM same consumer in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:52.980 # DEBUG LOG: ### Starting test XAUTOCLAIM can claim PEL items from another consumer in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:53.621 # DEBUG LOG: ### Starting test XAUTOCLAIM as an iterator in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:53.849 # DEBUG LOG: ### Starting test XAUTOCLAIM COUNT must be > 0 in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:53.860 # DEBUG LOG: ### Starting test XCLAIM with XDEL in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:53.885 # DEBUG LOG: ### Starting test XCLAIM with trimming in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:53.913 # DEBUG LOG: ### Starting test XAUTOCLAIM with XDEL in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:53.942 # DEBUG LOG: ### Starting test XAUTOCLAIM with XDEL and count in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:53.968 # DEBUG LOG: ### Starting test XAUTOCLAIM with out of range count in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:53.977 # DEBUG LOG: ### Starting test XCLAIM with trimming in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:54.002 # DEBUG LOG: ### Starting test XINFO FULL output in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:54.035 # DEBUG LOG: ### Starting test Consumer seen-time and active-time in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:54.277 # DEBUG LOG: ### Starting test XGROUP CREATECONSUMER: create consumer if does not exist in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:54.304 # DEBUG LOG: ### Starting test XGROUP CREATECONSUMER: group must exist in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:54.318 # DEBUG LOG: ### Starting test XREADGROUP of multiple entries changes dirty by one in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:54.361 # DEBUG LOG: ### Starting test XREADGROUP from PEL does not change dirty in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:54.428 * Creating AOF incr file temp-appendonly.aof.incr on background rewrite
+315411:M 05 Dec 2026 20:00:54.468 * Background append only file rewriting started by pid 897044
+897044:C 05 Dec 2026 20:00:54.568 * Successfully created the temporary AOF base file temp-rewriteaof-bg-897044.aof
+897044:C 05 Dec 2026 20:00:54.569 * Fork CoW for AOF rewrite: current 0 MB, peak 0 MB, average 0 MB
+315411:M 05 Dec 2026 20:00:54.602 * Background AOF rewrite terminated with success
+315411:M 05 Dec 2026 20:00:54.605 * Successfully renamed the temporary AOF base file temp-rewriteaof-bg-897044.aof into appendonly.aof.11.base.rdb
+315411:M 05 Dec 2026 20:00:54.607 * Successfully renamed the temporary AOF incr file temp-appendonly.aof.incr into appendonly.aof.11.incr.aof
+315411:M 05 Dec 2026 20:00:54.767 * Removing the history file appendonly.aof.10.incr.aof in the background
+315411:M 05 Dec 2026 20:00:54.769 * Removing the history file appendonly.aof.10.base.aof in the background
+315411:M 05 Dec 2026 20:00:54.963 * Background AOF rewrite finished successfully
+315411:M 05 Dec 2026 20:00:54.981 # DEBUG LOG: ### Starting test XREADGROUP with NOACK creates consumer in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:55.358 * Reading RDB base file on AOF loading...
+315411:M 05 Dec 2026 20:00:55.359 * Loading RDB produced by version 7.4.5
+315411:M 05 Dec 2026 20:00:55.360 * RDB age 1 seconds
+315411:M 05 Dec 2026 20:00:55.360 * RDB memory usage when created 2.67 Mb
+315411:M 05 Dec 2026 20:00:55.361 * RDB is base AOF
+315411:M 05 Dec 2026 20:00:55.361 * Done loading RDB, keys loaded: 0, keys expired: 0.
+315411:M 05 Dec 2026 20:00:55.363 * DB loaded from base file appendonly.aof.11.base.rdb: 0.006 seconds
+315411:M 05 Dec 2026 20:00:55.371 * DB loaded from incr file appendonly.aof.11.incr.aof: 0.007 seconds
+315411:M 05 Dec 2026 20:00:55.372 * Append Only File loaded by DEBUG LOADAOF
+315411:M 05 Dec 2026 20:00:55.383 # DEBUG LOG: ### Starting test Consumer without PEL is present in AOF after AOFRW in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:55.902 * Creating AOF incr file appendonly.aof.12.incr.aof on background rewrite
+315411:M 05 Dec 2026 20:00:55.943 * Background append only file rewriting started by pid 901140
+901140:C 05 Dec 2026 20:00:56.014 * Successfully created the temporary AOF base file temp-rewriteaof-bg-901140.aof
+901140:C 05 Dec 2026 20:00:56.015 * Fork CoW for AOF rewrite: current 0 MB, peak 0 MB, average 0 MB
+315411:M 05 Dec 2026 20:00:56.046 * Background AOF rewrite terminated with success
+315411:M 05 Dec 2026 20:00:56.049 * Successfully renamed the temporary AOF base file temp-rewriteaof-bg-901140.aof into appendonly.aof.12.base.aof
+315411:M 05 Dec 2026 20:00:56.193 * Removing the history file appendonly.aof.11.incr.aof in the background
+315411:M 05 Dec 2026 20:00:56.196 * Removing the history file appendonly.aof.11.base.rdb in the background
+315411:M 05 Dec 2026 20:00:56.355 * Background AOF rewrite finished successfully
+315411:M 05 Dec 2026 20:00:56.379 * DB loaded from base file appendonly.aof.12.base.aof: 0.005 seconds
+315411:M 05 Dec 2026 20:00:56.381 * Append Only File loaded by DEBUG LOADAOF
+315411:M 05 Dec 2026 20:00:56.792 # DEBUG LOG: ### Starting test Consumer group read counter and lag in empty streams in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:56.812 # DEBUG LOG: ### Starting test Consumer group read counter and lag sanity in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:56.846 # DEBUG LOG: ### Starting test Consumer group lag with XDELs in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:56.905 # DEBUG LOG: ### Starting test Consumer Group Lag with XDELs and tombstone after the last_id of consume group in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:56.934 # DEBUG LOG: ### Starting test Consumer group lag with XTRIM in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:56.972 # DEBUG LOG: ### Starting test Loading from legacy (Redis <= v6.2.x, rdb_ver < 10) persistence in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:56.989 # DEBUG LOG: ### Starting test Loading from legacy (Redis <= v7.0.x, rdb_ver < 11) persistence in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:57.024 * Creating AOF incr file temp-appendonly.aof.incr on background rewrite
+315411:M 05 Dec 2026 20:00:57.064 * Background append only file rewriting started by pid 905236
+905236:C 05 Dec 2026 20:00:57.155 * Successfully created the temporary AOF base file temp-rewriteaof-bg-905236.aof
+905236:C 05 Dec 2026 20:00:57.156 * Fork CoW for AOF rewrite: current 0 MB, peak 0 MB, average 0 MB
+315411:M 05 Dec 2026 20:00:57.168 * Background AOF rewrite terminated with success
+315411:M 05 Dec 2026 20:00:57.170 * Successfully renamed the temporary AOF base file temp-rewriteaof-bg-905236.aof into appendonly.aof.13.base.rdb
+315411:M 05 Dec 2026 20:00:57.172 * Successfully renamed the temporary AOF incr file temp-appendonly.aof.incr into appendonly.aof.13.incr.aof
+315411:M 05 Dec 2026 20:00:57.295 * Removing the history file appendonly.aof.12.incr.aof in the background
+315411:M 05 Dec 2026 20:00:57.298 * Removing the history file appendonly.aof.12.base.aof in the background
+315411:M 05 Dec 2026 20:00:57.418 * Background AOF rewrite finished successfully
+315411:M 05 Dec 2026 20:00:57.433 # DEBUG LOG: ### Starting test Empty stream with no lastid can be rewrite into AOF correctly in tests/unit/type/stream-cgroups.tcl
+315411:M 05 Dec 2026 20:00:57.584 * Creating AOF incr file appendonly.aof.14.incr.aof on background rewrite
+315411:M 05 Dec 2026 20:00:57.626 * Background append only file rewriting started by pid 909332
+909332:C 05 Dec 2026 20:00:57.711 * Successfully created the temporary AOF base file temp-rewriteaof-bg-909332.aof
+909332:C 05 Dec 2026 20:00:57.712 * Fork CoW for AOF rewrite: current 0 MB, peak 0 MB, average 0 MB
+315411:M 05 Dec 2026 20:00:57.729 * Background AOF rewrite terminated with success
+315411:M 05 Dec 2026 20:00:57.732 * Successfully renamed the temporary AOF base file temp-rewriteaof-bg-909332.aof into appendonly.aof.14.base.aof
+315411:M 05 Dec 2026 20:00:57.962 * Removing the history file appendonly.aof.13.incr.aof in the background
+315411:M 05 Dec 2026 20:00:57.965 * Removing the history file appendonly.aof.13.base.rdb in the background
+315411:M 05 Dec 2026 20:00:58.141 * Background AOF rewrite finished successfully
+315411:M 05 Dec 2026 20:00:58.164 * DB loaded from base file appendonly.aof.14.base.aof: 0.004 seconds
+315411:M 05 Dec 2026 20:00:58.166 * Append Only File loaded by DEBUG LOADAOF
+315411:M 05 Dec 2026 20:01:25.298 # DEBUG LOG: ### Starting test Coverage: HELP commands in tests/unit/other.tcl
+315411:M 05 Dec 2026 20:01:25.334 # DEBUG LOG: ### Starting test Coverage: MEMORY MALLOC-STATS in tests/unit/other.tcl
+315411:M 05 Dec 2026 20:01:25.345 # DEBUG LOG: ### Starting test Coverage: MEMORY PURGE in tests/unit/other.tcl
+315411:M 05 Dec 2026 20:01:25.355 # DEBUG LOG: ### Starting test SAVE - make sure there are all the types as values in tests/unit/other.tcl
+315411:M 05 Dec 2026 20:01:25.584 * DB saved on disk
+315411:M 05 Dec 2026 20:01:25.591 # DEBUG LOG: ### Starting test FUZZ stresser with data model binary in tests/unit/other.tcl
+315411:M 05 Dec 2026 20:01:28.831 # DEBUG LOG: ### Starting test FUZZ stresser with data model alpha in tests/unit/other.tcl
+315411:M 05 Dec 2026 20:01:32.057 # DEBUG LOG: ### Starting test FUZZ stresser with data model compr in tests/unit/other.tcl
+315411:M 05 Dec 2026 20:01:35.413 # DEBUG LOG: ### Starting test BGSAVE in tests/unit/other.tcl
+315411:M 05 Dec 2026 20:01:35.585 * DB saved on disk
+315411:M 05 Dec 2026 20:01:35.629 * Background saving started by pid 913428
+913428:C 05 Dec 2026 20:01:35.824 * DB saved on disk
+913428:C 05 Dec 2026 20:01:35.825 * Fork CoW for RDB: current 0 MB, peak 0 MB, average 0 MB
+315411:M 05 Dec 2026 20:01:35.897 * Background saving terminated with success
+315411:M 05 Dec 2026 20:01:36.163 * DB saved on disk
+315411:M 05 Dec 2026 20:01:36.168 * Loading RDB produced by version 7.4.5
+315411:M 05 Dec 2026 20:01:36.169 * RDB age 1 seconds
+315411:M 05 Dec 2026 20:01:36.169 * RDB memory usage when created 3.01 Mb
+315411:M 05 Dec 2026 20:01:36.170 * Done loading RDB, keys loaded: 1, keys expired: 0.
+315411:M 05 Dec 2026 20:01:36.173 * DB reloaded by DEBUG RELOAD
+315411:M 05 Dec 2026 20:01:36.182 # DEBUG LOG: ### Starting test SELECT an out of range DB in tests/unit/other.tcl
+315411:M 05 Dec 2026 20:01:36.190 # DEBUG LOG: ### Starting test Check consistency of different data types after a reload in tests/unit/other.tcl
+315411:M 05 Dec 2026 20:01:46.124 * DB saved on disk
+315411:M 05 Dec 2026 20:01:46.133 * Loading RDB produced by version 7.4.5
+315411:M 05 Dec 2026 20:01:46.134 * RDB age 1 seconds
+315411:M 05 Dec 2026 20:01:46.134 * RDB memory usage when created 3.72 Mb
+315411:M 05 Dec 2026 20:01:46.161 * Done loading RDB, keys loaded: 570, keys expired: 0.
+315411:M 05 Dec 2026 20:01:46.163 * DB reloaded by DEBUG RELOAD
+315411:M 05 Dec 2026 20:01:46.198 # DEBUG LOG: ### Starting test Same dataset digest if saving/reloading as AOF? in tests/unit/other.tcl
+315411:M 05 Dec 2026 20:01:48.033 * Background append only file rewriting started by pid 1019924
+1019924:C 05 Dec 2026 20:01:48.165 * Successfully created the temporary AOF base file temp-rewriteaof-bg-1019924.aof
+1019924:C 05 Dec 2026 20:01:48.166 * Fork CoW for AOF rewrite: current 0 MB, peak 0 MB, average 0 MB
+315411:M 05 Dec 2026 20:01:48.239 * Background AOF rewrite terminated with success
+315411:M 05 Dec 2026 20:01:48.242 * Successfully renamed the temporary AOF base file temp-rewriteaof-bg-1019924.aof into appendonly.aof.15.base.aof
+315411:M 05 Dec 2026 20:01:48.386 * Removing the history file appendonly.aof.14.incr.aof in the background
+315411:M 05 Dec 2026 20:01:48.389 * Removing the history file appendonly.aof.14.base.aof in the background
+315411:M 05 Dec 2026 20:01:48.542 * Background AOF rewrite finished successfully
+315411:M 05 Dec 2026 20:01:48.708 * DB loaded from base file appendonly.aof.15.base.aof: 0.146 seconds
+315411:M 05 Dec 2026 20:01:48.709 * Append Only File loaded by DEBUG LOADAOF
+315411:M 05 Dec 2026 20:01:50.685 # DEBUG LOG: ### Starting test EXPIRES after a reload (snapshot + append only file rewrite) in tests/unit/other.tcl
+315411:M 05 Dec 2026 20:01:50.869 * DB saved on disk
+315411:M 05 Dec 2026 20:01:51.040 * DB saved on disk
+315411:M 05 Dec 2026 20:01:51.047 * Loading RDB produced by version 7.4.5
+315411:M 05 Dec 2026 20:01:51.047 * RDB age 1 seconds
+315411:M 05 Dec 2026 20:01:51.048 * RDB memory usage when created 3.62 Mb
+315411:M 05 Dec 2026 20:01:51.049 * Done loading RDB, keys loaded: 1, keys expired: 0.
+315411:M 05 Dec 2026 20:01:51.052 * DB reloaded by DEBUG RELOAD
+315411:M 05 Dec 2026 20:01:51.099 * Background append only file rewriting started by pid 1024020
+1024020:C 05 Dec 2026 20:01:51.186 * Successfully created the temporary AOF base file temp-rewriteaof-bg-1024020.aof
+1024020:C 05 Dec 2026 20:01:51.187 * Fork CoW for AOF rewrite: current 0 MB, peak 0 MB, average 0 MB
+315411:M 05 Dec 2026 20:01:51.258 * Background AOF rewrite terminated with success
+315411:M 05 Dec 2026 20:01:51.261 * Successfully renamed the temporary AOF base file temp-rewriteaof-bg-1024020.aof into appendonly.aof.16.base.aof
+315411:M 05 Dec 2026 20:01:51.398 * Removing the history file appendonly.aof.15.base.aof in the background
+315411:M 05 Dec 2026 20:01:51.553 * Background AOF rewrite finished successfully
+315411:M 05 Dec 2026 20:01:51.577 * DB loaded from base file appendonly.aof.16.base.aof: 0.003 seconds
+315411:M 05 Dec 2026 20:01:51.578 * Append Only File loaded by DEBUG LOADAOF
+315411:M 05 Dec 2026 20:01:51.587 # DEBUG LOG: ### Starting test EXPIRES after AOF reload (without rewrite) in tests/unit/other.tcl
+315411:M 05 Dec 2026 20:01:51.596 * Creating AOF incr file temp-appendonly.aof.incr on background rewrite
+315411:M 05 Dec 2026 20:01:51.640 * Background append only file rewriting started by pid 1028116
+1028116:C 05 Dec 2026 20:01:51.729 * Successfully created the temporary AOF base file temp-rewriteaof-bg-1028116.aof
+1028116:C 05 Dec 2026 20:01:51.730 * Fork CoW for AOF rewrite: current 0 MB, peak 0 MB, average 0 MB
+315411:M 05 Dec 2026 20:01:51.834 * Background AOF rewrite terminated with success
+315411:M 05 Dec 2026 20:01:51.837 * Successfully renamed the temporary AOF base file temp-rewriteaof-bg-1028116.aof into appendonly.aof.17.base.aof
+315411:M 05 Dec 2026 20:01:51.839 * Successfully renamed the temporary AOF incr file temp-appendonly.aof.incr into appendonly.aof.1.incr.aof
+315411:M 05 Dec 2026 20:01:52.007 * Removing the history file appendonly.aof.16.base.aof in the background
+315411:M 05 Dec 2026 20:01:52.155 * Background AOF rewrite finished successfully
+315411:M 05 Dec 2026 20:01:54.191 * DB loaded from incr file appendonly.aof.1.incr.aof: 0.006 seconds
+315411:M 05 Dec 2026 20:01:54.192 * Append Only File loaded by DEBUG LOADAOF
+315411:M 05 Dec 2026 20:01:54.250 # DEBUG LOG: ### Starting test PIPELINING stresser (also a regression for the old epoll bug) in tests/unit/other.tcl
+315411:M 05 Dec 2026 20:02:01.088 # DEBUG LOG: ### Starting test APPEND basics in tests/unit/other.tcl
+315411:M 05 Dec 2026 20:02:01.102 # DEBUG LOG: ### Starting test APPEND basics, integer encoded values in tests/unit/other.tcl
+315411:M 05 Dec 2026 20:02:01.118 # DEBUG LOG: ### Starting test APPEND fuzzing in tests/unit/other.tcl
+315411:M 05 Dec 2026 20:02:06.191 # DEBUG LOG: ### Starting test FLUSHDB in tests/unit/other.tcl
+315411:M 05 Dec 2026 20:02:06.498 # DEBUG LOG: ### Starting test Perform a final SAVE to leave a clean DB on disk in tests/unit/other.tcl
+315411:M 05 Dec 2026 20:02:06.686 * DB saved on disk
+315411:M 05 Dec 2026 20:02:06.693 # DEBUG LOG: ### Starting test RESET clears client state in tests/unit/other.tcl
+315411:M 05 Dec 2026 20:02:06.709 # DEBUG LOG: ### Starting test RESET clears MONITOR state in tests/unit/other.tcl
+315411:M 05 Dec 2026 20:02:06.725 # DEBUG LOG: ### Starting test RESET clears and discards MULTI state in tests/unit/other.tcl
+315411:M 05 Dec 2026 20:02:06.737 # DEBUG LOG: ### Starting test RESET clears Pub/Sub state in tests/unit/other.tcl
+315411:M 05 Dec 2026 20:02:06.754 # DEBUG LOG: ### Starting test RESET clears authenticated state in tests/unit/other.tcl
+315411:M 05 Dec 2026 20:02:06.774 # DEBUG LOG: ### Starting test Subcommand syntax error crash (issue #10070) in tests/unit/other.tcl
+qemu-system-x86_64: terminating on signal 15 from pid 780 (/opt/hatch/bin/hatch-execd)

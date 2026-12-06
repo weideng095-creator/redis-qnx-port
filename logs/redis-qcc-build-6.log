@@ -1,0 +1,15 @@
+QNX_HOST=/home/hatch/qnx800/host/linux/x86_64
+QNX_TARGET=/home/hatch/qnx800/target/qnx
+MAKEFLAGS=-I/home/hatch/qnx800/target/qnx/usr/include
+cd src && make all
+make[1]: Entering directory '/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src'
+    [34;1mLINK[0m [37;1mredis-server[0m
+    [34;1mLINK[0m [37;1mredis-cli[0m
+    [34;1mLINK[0m [37;1mredis-benchmark[0m
+    [34;1mINSTALL[0m [37;1mredis-sentinel[0m
+    [34;1mINSTALL[0m [37;1mredis-check-rdb[0m
+    [34;1mINSTALL[0m [37;1mredis-check-aof[0m
+
+Hint: It's a good idea to run 'make test' ;)
+
+make[1]: Leaving directory '/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src'

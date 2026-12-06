@@ -1,0 +1,76 @@
+c[?7l[2J[0mSeaBIOS (version 1.16.3-debian-1.16.3-2)
+
+
+iPXE (https://ipxe.org) 00:03.0 CA00 PCI2.10 PnP PMM+3EFCADB0+3EF0ADB0 CA00
+Press Ctrl-B to configure iPXE (PCI 00:03.0)...                                                                               
+
+
+Booting from ROM..
+non UEFI or UEFI+CSM boot
+ACPI table not found (0x4746434d)
+System behaves poorly without PCID support.
+overriding mask for controller 2, vector_base 0
+---> Starting slogger2
+---> Starting PCI Services
+---> Starting fsevmgr
+# ---> Starting devb
+Path=0 - Intel 82371SB
+ target=0 lun=0     Direct-Access(0) -          QEMU HARDDISK    Rev: 2.5+
+Path=1 - Intel 82371SB
+---> Mounting file systems
+ target=0 lun=0            CD-ROM(5) - QEMU     QEMU DVD-ROM     Rev: 2.5+
+---> Mounting file systems
+---> Starting Networking
+---> Starting sshd
+Memory fault (core dumped) 
+---> Starting misc
+===== ROUND5I LZF TEST START =====
+356368:C 05 Dec 2026 19:10:08.400 * oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+356368:C 05 Dec 2026 19:10:08.417 * Redis version=7.4.5, bits=64, commit=00000000, modified=1, pid=356368, just started
+356368:C 05 Dec 2026 19:10:08.428 * Configuration loaded
+356368:M 05 Dec 2026 19:10:08.638 * Increased maximum number of open files to 10032 (it was originally set to 1000).
+356368:M 05 Dec 2026 19:10:08.642 * monotonic clock: POSIX clock_gettime
+                _._                                                  
+           _.-``__ ''-._                                             
+      _.-``    `.  `_.  ''-._           Redis Community Edition      
+  .-`` .-```.  ```\/    _.,_ ''-._     7.4.5 (00000000/1) 64 bit
+ (    '      ,       .-`  | `,    )     Running in standalone mode
+ |`-._`-...-` __...-.``-._|'` _.-'|     Port: 6379
+ |    `-._   `._    /     _.-'    |     PID: 356368
+  `-._    `-._  `-./  _.-'    _.-'                                   
+ |`-._`-._    `-.__.-'    _.-'_.-'|                                  
+ |    `-._`-._        _.-'_.-'    |           https://redis.io       
+  `-._    `-._`-.__.-'_.-'    _.-'                                   
+ |`-._`-._    `-.__.-'    _.-'_.-'|                                  
+ |    `-._`-._        _.-'_.-'    |                                  
+  `-._    `-._`-.__.-'_.-'    _.-'                                   
+      `-._    `-.__.-'    _.-'                                       
+          `-._        _.-'                                           
+              `-.__.-'                                               
+
+356368:M 05 Dec 2026 19:10:09.311 # WARNING: The TCP backlog setting of 511 cannot be enforced because SOMAXCONN is set to the lower value of 128.
+356368:M 05 Dec 2026 19:10:09.919 * Server initialized
+356368:M 05 Dec 2026 19:10:09.935 * Ready to accept connections tcp
+356368:M 05 Dec 2026 19:10:09.936 * Ready to accept connections unix
+server ready after 1 tries
+--- BGSAVE (sanity: small strings) ---
+356368:M 05 Dec 2026 19:10:13.763 * Background saving started by pid 446482
+Background saving started
+446482:C 05 Dec 2026 19:10:14.218 * DB saved on disk
+446482:C 05 Dec 2026 19:10:14.229 * Fork CoW for RDB: current 0 MB, peak 0 MB, average 0 MB
+356368:M 05 Dec 2026 19:10:14.727 * Background saving terminated with success
+rdb_last_bgsave_status:ok
+PONG
+--- BGSAVE (100-char string value (LZF expected)) ---
+356368:M 05 Dec 2026 19:10:18.941 * Background saving started by pid 540695
+Background saving started
+356368:M 05 Dec 2026 19:10:19.051 # Background saving terminated by signal 32
+rdb_last_bgsave_status:err
+PONG
+(integer) 1
+(error) ERR Unknown option or number of arguments for CONFIG SET - 'rdb-compression'
+Error: Server closed the connection
+Could not connect to Redis at 127.0.0.1:6379: Connection refused
+--- BGSAVE (hash+zset listpacks, compression OFF) ---
+Could not connect to Redis at 127.0.0.1:6379: Connection refused
+qemu-system-x86_64: terminating on signal 15 from pid 780 (/opt/hatch/bin/hatch-execd)

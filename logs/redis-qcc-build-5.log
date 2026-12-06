@@ -1,0 +1,336 @@
+QNX_HOST=/home/hatch/qnx800/host/linux/x86_64
+QNX_TARGET=/home/hatch/qnx800/target/qnx
+MAKEFLAGS=-I/home/hatch/qnx800/target/qnx/usr/include
+cd src && make all
+make[1]: Entering directory '/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src'
+    [34mCC[0m [33mrelease.o[0m
+    [34;1mLINK[0m [37;1mredis-server[0m
+    [34;1mLINK[0m [37;1mredis-cli[0m
+    [34;1mLINK[0m [37;1mredis-benchmark[0m
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccsiJeej.ltrans0.ltrans.o: in function `anetListen':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:503:(.text+0x1e29): undefined reference to `bind'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:512:(.text+0x1e44): undefined reference to `listen'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccsiJeej.ltrans0.ltrans.o: in function `_anetTcpServer':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:545:(.text+0x1f6a): undefined reference to `getaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:550:(.text+0x1f90): undefined reference to `socket'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:356:(.text+0x1fc7): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:567:(.text+0x1ff2): undefined reference to `freeaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:522:(.text+0x2089): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:546:(.text+0x20f5): undefined reference to `gai_strerror'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccsiJeej.ltrans0.ltrans.o: in function `anetGetError':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:48:(.text+0x215a): undefined reference to `getsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccsiJeej.ltrans0.ltrans.o: in function `anetTcpGenericConnect':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:394:(.text+0x22d8): undefined reference to `getaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:402:(.text+0x230c): undefined reference to `socket'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:356:(.text+0x233f): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:427:(.text+0x2377): undefined reference to `connect'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:451:(.text+0x2392): undefined reference to `freeaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:451:(.text+0x23f9): undefined reference to `freeaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:410:(.text+0x2429): undefined reference to `getaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:416:(.text+0x2458): undefined reference to `bind'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:421:(.text+0x2466): undefined reference to `freeaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:421:(.text+0x2498): undefined reference to `freeaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:451:(.text+0x24c8): undefined reference to `freeaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:412:(.text+0x2500): undefined reference to `gai_strerror'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:421:(.text+0x2515): undefined reference to `freeaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:395:(.text+0x251e): undefined reference to `gai_strerror'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccsiJeej.ltrans0.ltrans.o: in function `anetGenericAccept':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:611:(.text+0x2578): undefined reference to `accept'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccsiJeej.ltrans0.ltrans.o: in function `anetKeepAlive':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:117:(.text+0x27c6): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:218:(.text+0x27ed): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:237:(.text+0x2830): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:247:(.text+0x2856): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccsiJeej.ltrans0.ltrans.o: in function `anetEnableTcpNoDelay':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:258:(.text+0x295f): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccsiJeej.ltrans0.ltrans.o:/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:258: more undefined references to `setsockopt' follow
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccsiJeej.ltrans0.ltrans.o: in function `anetResolve':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:330:(.text+0x2c41): undefined reference to `getaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:334:(.text+0x2c73): undefined reference to `getaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:345:(.text+0x2c9c): undefined reference to `__inet_ntop'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:348:(.text+0x2ca5): undefined reference to `freeaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:342:(.text+0x2cfd): undefined reference to `__inet_ntop'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:337:(.text+0x2d0b): undefined reference to `gai_strerror'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccsiJeej.ltrans0.ltrans.o: in function `anetUnixGenericConnect':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:490:(.text+0x2e16): undefined reference to `connect'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:490:(.text+0x2e5f): undefined reference to `connect'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccsiJeej.ltrans0.ltrans.o: in function `anetTcpAccept':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:647:(.text+0x30a2): undefined reference to `__inet_ntop'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:643:(.text+0x30f8): undefined reference to `__inet_ntop'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccsiJeej.ltrans0.ltrans.o: in function `anetFdToString':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:670:(.text+0x31ad): undefined reference to `getpeername'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:685:(.text+0x3248): undefined reference to `__inet_ntop'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:672:(.text+0x3271): undefined reference to `getsockname'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:678:(.text+0x32c8): undefined reference to `__inet_ntop'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ../deps/hiredis/libhiredis.a(net.o): in function `redisNetRead':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:63:(.text+0x145): undefined reference to `recv'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ../deps/hiredis/libhiredis.a(net.o): in function `redisNetWrite':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:87:(.text+0x23c): undefined reference to `send'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ../deps/hiredis/libhiredis.a(net.o): in function `redisKeepAlive':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:176:(.text+0x323): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ../deps/hiredis/libhiredis.a(net.o): in function `redisSetTcpNoDelay':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:223:(.text+0x3c0): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ../deps/hiredis/libhiredis.a(net.o): in function `redisCheckConnectDone':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:308:(.text+0x59a): undefined reference to `connect'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:318:(.text+0x630): undefined reference to `getsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ../deps/hiredis/libhiredis.a(net.o): in function `redisCheckSocketError':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:347:(.text+0x6b3): undefined reference to `getsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ../deps/hiredis/libhiredis.a(net.o): in function `_redisContextConnectTcp':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:482:(.text+0xbf8): undefined reference to `getaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:486:(.text+0xc35): undefined reference to `getaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:494:(.text+0xc90): undefined reference to `socket'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:503:(.text+0xcfb): undefined reference to `getaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:520:(.text+0xd48): undefined reference to `bind'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:525:(.text+0xd59): undefined reference to `freeaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:543:(.text+0xdaf): undefined reference to `connect'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:512:(.text+0xec5): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:514:(.text+0xed9): undefined reference to `freeaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:590:(.text+0xf06): undefined reference to `freeaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:525:(.text+0xfc7): undefined reference to `freeaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:489:(.text+0xff5): undefined reference to `gai_strerror'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:505:(.text+0x107a): undefined reference to `gai_strerror'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:525:(.text+0x1188): undefined reference to `freeaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ../deps/hiredis/libhiredis.a(net.o): in function `redisContextSetTimeout':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:373:(.text+0x1283): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:377:(.text+0x12a6): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ../deps/hiredis/libhiredis.a(net.o): in function `redisCreateSocket':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:124:(.text+0x1435): undefined reference to `socket'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ../deps/hiredis/libhiredis.a(net.o): in function `redisContextConnectUnix':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:648:(.text+0x159b): undefined reference to `connect'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccsiJeej.ltrans1.ltrans.o: in function `anetCreateSocket.constprop.0':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:365:(.text+0x5e9e): undefined reference to `socket'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:356:(.text+0x5ec7): undefined reference to `setsockopt'
+make[1]: *** [Makefile:439: redis-benchmark] Error 1
+make[1]: *** Waiting for unfinished jobs....
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccupd1TP.ltrans0.ltrans.o: in function `anetListen':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:503:(.text+0x11d9): undefined reference to `bind'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:512:(.text+0x11f4): undefined reference to `listen'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccupd1TP.ltrans0.ltrans.o: in function `_anetTcpServer':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:545:(.text+0x131a): undefined reference to `getaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:550:(.text+0x1340): undefined reference to `socket'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:356:(.text+0x1377): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:567:(.text+0x13a2): undefined reference to `freeaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:522:(.text+0x1439): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:546:(.text+0x14a5): undefined reference to `gai_strerror'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccupd1TP.ltrans0.ltrans.o: in function `anetGetError':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:48:(.text+0x150a): undefined reference to `getsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccupd1TP.ltrans0.ltrans.o: in function `anetTcpGenericConnect':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:394:(.text+0x1688): undefined reference to `getaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:402:(.text+0x16bc): undefined reference to `socket'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:356:(.text+0x16ef): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:427:(.text+0x1727): undefined reference to `connect'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:451:(.text+0x1742): undefined reference to `freeaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:451:(.text+0x17a9): undefined reference to `freeaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:410:(.text+0x17d9): undefined reference to `getaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:416:(.text+0x1808): undefined reference to `bind'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:421:(.text+0x1816): undefined reference to `freeaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:421:(.text+0x1848): undefined reference to `freeaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:451:(.text+0x1878): undefined reference to `freeaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:412:(.text+0x18b0): undefined reference to `gai_strerror'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:421:(.text+0x18c5): undefined reference to `freeaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:395:(.text+0x18ce): undefined reference to `gai_strerror'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccupd1TP.ltrans0.ltrans.o: in function `anetGenericAccept':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:611:(.text+0x1928): undefined reference to `accept'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccupd1TP.ltrans0.ltrans.o: in function `anetKeepAlive':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:117:(.text+0x1bf6): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:218:(.text+0x1c1d): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:237:(.text+0x1c60): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:247:(.text+0x1c86): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccupd1TP.ltrans0.ltrans.o: in function `anetEnableTcpNoDelay':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:258:(.text+0x1d8f): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccupd1TP.ltrans0.ltrans.o:/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:258: more undefined references to `setsockopt' follow
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccupd1TP.ltrans0.ltrans.o: in function `anetResolve':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:330:(.text+0x2071): undefined reference to `getaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:334:(.text+0x20a3): undefined reference to `getaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:345:(.text+0x20cc): undefined reference to `__inet_ntop'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:348:(.text+0x20d5): undefined reference to `freeaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:342:(.text+0x212d): undefined reference to `__inet_ntop'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:337:(.text+0x213b): undefined reference to `gai_strerror'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccupd1TP.ltrans0.ltrans.o: in function `anetUnixGenericConnect':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:490:(.text+0x2246): undefined reference to `connect'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:490:(.text+0x228f): undefined reference to `connect'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccupd1TP.ltrans0.ltrans.o: in function `anetTcpAccept':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:647:(.text+0x24d2): undefined reference to `__inet_ntop'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:643:(.text+0x2528): undefined reference to `__inet_ntop'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccupd1TP.ltrans0.ltrans.o: in function `anetFdToString':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:670:(.text+0x25dd): undefined reference to `getpeername'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:685:(.text+0x2678): undefined reference to `__inet_ntop'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:672:(.text+0x26a1): undefined reference to `getsockname'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:678:(.text+0x26f8): undefined reference to `__inet_ntop'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccupd1TP.ltrans4.ltrans.o: in function `anetCreateSocket.constprop.0':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:365:(.text+0x1fae): undefined reference to `socket'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:356:(.text+0x1fd7): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ../deps/hiredis/libhiredis.a(net.o): in function `redisNetRead':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:63:(.text+0x145): undefined reference to `recv'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ../deps/hiredis/libhiredis.a(net.o): in function `redisNetWrite':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:87:(.text+0x23c): undefined reference to `send'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ../deps/hiredis/libhiredis.a(net.o): in function `redisKeepAlive':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:176:(.text+0x323): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ../deps/hiredis/libhiredis.a(net.o): in function `redisSetTcpNoDelay':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:223:(.text+0x3c0): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ../deps/hiredis/libhiredis.a(net.o): in function `redisCheckConnectDone':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:308:(.text+0x59a): undefined reference to `connect'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:318:(.text+0x630): undefined reference to `getsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ../deps/hiredis/libhiredis.a(net.o): in function `redisCheckSocketError':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:347:(.text+0x6b3): undefined reference to `getsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ../deps/hiredis/libhiredis.a(net.o): in function `_redisContextConnectTcp':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:482:(.text+0xbf8): undefined reference to `getaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:486:(.text+0xc35): undefined reference to `getaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:494:(.text+0xc90): undefined reference to `socket'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:503:(.text+0xcfb): undefined reference to `getaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:520:(.text+0xd48): undefined reference to `bind'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:525:(.text+0xd59): undefined reference to `freeaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:543:(.text+0xdaf): undefined reference to `connect'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:512:(.text+0xec5): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:514:(.text+0xed9): undefined reference to `freeaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:590:(.text+0xf06): undefined reference to `freeaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:525:(.text+0xfc7): undefined reference to `freeaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:489:(.text+0xff5): undefined reference to `gai_strerror'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:505:(.text+0x107a): undefined reference to `gai_strerror'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:525:(.text+0x1188): undefined reference to `freeaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ../deps/hiredis/libhiredis.a(net.o): in function `redisContextSetTimeout':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:373:(.text+0x1283): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:377:(.text+0x12a6): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ../deps/hiredis/libhiredis.a(net.o): in function `redisCreateSocket':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:124:(.text+0x1435): undefined reference to `socket'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ../deps/hiredis/libhiredis.a(net.o): in function `redisContextConnectUnix':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:648:(.text+0x159b): undefined reference to `connect'
+make[1]: *** [Makefile:435: redis-cli] Error 1
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccvgtn0h.ltrans0.ltrans.o: in function `anetListen':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:503:(.text+0x14f9): undefined reference to `bind'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:512:(.text+0x1514): undefined reference to `listen'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccvgtn0h.ltrans0.ltrans.o: in function `anetGetError':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:48:(.text+0x15ca): undefined reference to `getsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccvgtn0h.ltrans0.ltrans.o: in function `anetKeepAlive':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:117:(.text+0x18a6): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:218:(.text+0x18cd): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:237:(.text+0x1910): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:247:(.text+0x1936): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccvgtn0h.ltrans0.ltrans.o: in function `anetEnableTcpNoDelay':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:258:(.text+0x1a3f): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccvgtn0h.ltrans0.ltrans.o:/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:258: more undefined references to `setsockopt' follow
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccvgtn0h.ltrans0.ltrans.o: in function `anetResolve':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:330:(.text+0x1d21): undefined reference to `getaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:334:(.text+0x1d53): undefined reference to `getaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:345:(.text+0x1d7c): undefined reference to `__inet_ntop'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:348:(.text+0x1d85): undefined reference to `freeaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:342:(.text+0x1ddd): undefined reference to `__inet_ntop'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:337:(.text+0x1deb): undefined reference to `gai_strerror'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccvgtn0h.ltrans0.ltrans.o: in function `anetTcpGenericConnect.lto_priv.0':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:394:(.text+0x1ea8): undefined reference to `getaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:402:(.text+0x1edc): undefined reference to `socket'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:356:(.text+0x1f0f): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:427:(.text+0x1f47): undefined reference to `connect'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:451:(.text+0x1f62): undefined reference to `freeaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:451:(.text+0x1fc9): undefined reference to `freeaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:410:(.text+0x1ff9): undefined reference to `getaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:416:(.text+0x2028): undefined reference to `bind'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:421:(.text+0x2036): undefined reference to `freeaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:421:(.text+0x2068): undefined reference to `freeaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:451:(.text+0x2098): undefined reference to `freeaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:412:(.text+0x20d0): undefined reference to `gai_strerror'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:421:(.text+0x20e5): undefined reference to `freeaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:395:(.text+0x20ee): undefined reference to `gai_strerror'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccvgtn0h.ltrans0.ltrans.o: in function `anetUnixGenericConnect':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:490:(.text+0x21e6): undefined reference to `connect'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:490:(.text+0x222f): undefined reference to `connect'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccvgtn0h.ltrans0.ltrans.o: in function `_anetTcpServer.lto_priv.0':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:545:(.text+0x234a): undefined reference to `getaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:550:(.text+0x2370): undefined reference to `socket'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:356:(.text+0x23a7): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:567:(.text+0x23d2): undefined reference to `freeaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:522:(.text+0x2469): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:546:(.text+0x24d5): undefined reference to `gai_strerror'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccvgtn0h.ltrans0.ltrans.o: in function `anetGenericAccept.lto_priv.0':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:611:(.text+0x2698): undefined reference to `accept'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccvgtn0h.ltrans0.ltrans.o: in function `anetTcpAccept':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:647:(.text+0x27f2): undefined reference to `__inet_ntop'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:643:(.text+0x2848): undefined reference to `__inet_ntop'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccvgtn0h.ltrans0.ltrans.o: in function `anetFdToString':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:670:(.text+0x28fd): undefined reference to `getpeername'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:685:(.text+0x2998): undefined reference to `__inet_ntop'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:672:(.text+0x29c1): undefined reference to `getsockname'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:678:(.text+0x2a18): undefined reference to `__inet_ntop'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccvgtn0h.ltrans4.ltrans.o: in function `createClient':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:258:(.text+0x392a): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccvgtn0h.ltrans6.ltrans.o: in function `syncCommand':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:258:(.text+0xb7df): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccvgtn0h.ltrans7.ltrans.o: in function `readSyncBulkPayload':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:297:(.text+0x50a9): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:297:(.text+0x5196): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccvgtn0h.ltrans15.ltrans.o: in function `migrateGetSocket':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:258:(.text+0x935d): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccvgtn0h.ltrans16.ltrans.o: in function `clusterAcceptHandler':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:647:(.text+0x40fa): undefined reference to `__inet_ntop'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:258:(.text+0x416a): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccvgtn0h.ltrans16.ltrans.o:/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:643:(.text+0x4255): undefined reference to `__inet_ntop'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccvgtn0h.ltrans16.ltrans.o: in function `clusterStartHandshake':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/cluster_legacy.c:1985:(.text+0x4490): undefined reference to `__inet_pton'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/cluster_legacy.c:2012:(.text+0x4529): undefined reference to `__inet_ntop'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/cluster_legacy.c:1989:(.text+0x4560): undefined reference to `__inet_pton'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/cluster_legacy.c:2008:(.text+0x4599): undefined reference to `__inet_ntop'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccvgtn0h.ltrans18.ltrans.o: in function `ldbStartSession':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:283:(.text+0x4e2d): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccvgtn0h.ltrans18.ltrans.o: in function `ldbEndSession':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:283:(.text+0x51ba): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccvgtn0h.ltrans29.ltrans.o: in function `connSocketIsLocal':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:670:(.text+0x789): undefined reference to `getpeername'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccvgtn0h.ltrans29.ltrans.o:/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:685:(.text+0x844): undefined reference to `__inet_ntop'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccvgtn0h.ltrans29.ltrans.o:/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:678:(.text+0x884): undefined reference to `__inet_ntop'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccvgtn0h.ltrans29.ltrans.o: in function `connSocketEventHandler':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:48:(.text+0x10df): undefined reference to `getsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccvgtn0h.ltrans29.ltrans.o: in function `connEnableTcpNoDelay':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:258:(.text+0x1372): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccvgtn0h.ltrans29.ltrans.o: in function `connDisableTcpNoDelay':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:258:(.text+0x1402): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccvgtn0h.ltrans29.ltrans.o: in function `connKeepAlive':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:117:(.text+0x149b): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccvgtn0h.ltrans29.ltrans.o:/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:218:(.text+0x14c2): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccvgtn0h.ltrans29.ltrans.o:/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:237:(.text+0x1505): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccvgtn0h.ltrans29.ltrans.o:/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:247: more undefined references to `setsockopt' follow
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccvgtn0h.ltrans29.ltrans.o: in function `connSocketAcceptHandler':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:647:(.text+0x7815): undefined reference to `__inet_ntop'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccvgtn0h.ltrans29.ltrans.o:/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:643:(.text+0x78bd): undefined reference to `__inet_ntop'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccvgtn0h.ltrans29.ltrans.o: in function `connSocketShutdown':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/socket.c:111:(.text+0x31e): undefined reference to `shutdown'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /tmp/ccvgtn0h.ltrans31.ltrans.o: in function `anetCreateSocket.constprop.0':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:365:(.text+0x255e): undefined reference to `socket'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/anet.c:356:(.text+0x2587): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ../deps/hiredis/libhiredis.a(net.o): in function `redisNetRead':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:63:(.text+0x145): undefined reference to `recv'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ../deps/hiredis/libhiredis.a(net.o): in function `redisNetWrite':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:87:(.text+0x23c): undefined reference to `send'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ../deps/hiredis/libhiredis.a(net.o): in function `redisKeepAlive':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:176:(.text+0x323): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ../deps/hiredis/libhiredis.a(net.o): in function `redisSetTcpNoDelay':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:223:(.text+0x3c0): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ../deps/hiredis/libhiredis.a(net.o): in function `redisCheckConnectDone':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:308:(.text+0x59a): undefined reference to `connect'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:318:(.text+0x630): undefined reference to `getsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ../deps/hiredis/libhiredis.a(net.o): in function `redisCheckSocketError':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:347:(.text+0x6b3): undefined reference to `getsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ../deps/hiredis/libhiredis.a(net.o): in function `_redisContextConnectTcp':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:482:(.text+0xbf8): undefined reference to `getaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:486:(.text+0xc35): undefined reference to `getaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:494:(.text+0xc90): undefined reference to `socket'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:503:(.text+0xcfb): undefined reference to `getaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:520:(.text+0xd48): undefined reference to `bind'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:525:(.text+0xd59): undefined reference to `freeaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:543:(.text+0xdaf): undefined reference to `connect'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:512:(.text+0xec5): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:514:(.text+0xed9): undefined reference to `freeaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:590:(.text+0xf06): undefined reference to `freeaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:525:(.text+0xfc7): undefined reference to `freeaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:489:(.text+0xff5): undefined reference to `gai_strerror'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:505:(.text+0x107a): undefined reference to `gai_strerror'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:525:(.text+0x1188): undefined reference to `freeaddrinfo'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ../deps/hiredis/libhiredis.a(net.o): in function `redisContextSetTimeout':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:373:(.text+0x1283): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: /home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:377:(.text+0x12a6): undefined reference to `setsockopt'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ../deps/hiredis/libhiredis.a(net.o): in function `redisCreateSocket':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:124:(.text+0x1435): undefined reference to `socket'
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ../deps/hiredis/libhiredis.a(net.o): in function `redisContextConnectUnix':
+/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/deps/hiredis/net.c:648:(.text+0x159b): undefined reference to `connect'
+make[1]: *** [Makefile:415: redis-server] Error 1
+make[1]: Leaving directory '/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src'
+make: *** [Makefile:6: all] Error 2
