@@ -46,7 +46,7 @@ README.md               this file
 PORTING.md              full porting notes: every change, root cause, evidence
 LICENSE                 Redis license (upstream terms)
 upstream/UPSTREAM.md    upstream URL, version 7.4.5, tarball SHA256
-patches/                the six numbered patches + patch index (README.md)
+patches/                the seven numbered patches + patch index (README.md)
 compat/epoll/           build recipe of the qnx-ports epoll library
                         (copied from qnx-ports/build-files) + SOURCE.md
                         provenance note; library sources are QNX's and
