@@ -1,14 +1,12 @@
 # Evidence index
 
-The working logs behind every number quoted in `README.md` and
-`PORTING.md` total ~660 KB of build output, QEMU serial captures and
-test-suite logs. They are kept in the author's working tree and are
-**not** vendored into this repository; this file indexes what exists
-and the headline result each log supports, so a reviewer can request
-or reproduce any item (the codelab in `docs/codelab.md` reproduces
-all of them).
+The logs behind every number quoted in `README.md` and `PORTING.md`
+are vendored in this directory (~760 KB of build output, QEMU serial
+captures and test-suite logs). This file indexes them and the
+headline result each log supports; the codelab in `docs/codelab.md`
+reproduces all of them.
 
-| Working-tree log | What it evidences |
+| Log | What it evidences |
 |---|---|
 | `epoll-build.log` | qnx-ports epoll recipe build for x86_64 (and aarch64le variants) |
 | `redis-qcc-build-1.log` … `redis-qcc-build-6.log` | The six qcc build rounds; round 6 ends with all six Redis binaries linked |
@@ -18,6 +16,10 @@ all of them).
 | `qemu-round6b-ldtest.log`, `qemu-round6b-ldtest2.log`, `ldtest-linux.txt` | Dual-platform floating-point probe (`tests/ldtest.c`) output on QNX vs Linux — basis of the float-family failure classification in `PORTING.md` §7 |
 | `tcl-unit-type.log`, `tcl-unit-type-2.log` | Upstream Tcl suite, unit/type, driven against the target server (`runtest --host`): 1057 passed / 14 failed of 1071 executed |
 | `tcl-unit-info.log`, `tcl-unit-auth-other.log` | unit/info and unit/auth are `external:skip` upstream (0 executed); unit/other: 24 passed / 1 failed |
+| `tcl-integration-aof.log` | integration/aof is likewise `external:skip` upstream (0 executed) |
+| `qemu-demo.log` | Raw serial capture behind the demo video (single take, 40 commands) |
+| `redis-qcc-aarch64-build.log` | aarch64le cross-build of the same patched tree (build-level verification, `PORTING.md` §8) |
+| `linux-qemu-benchmark.log` | Linux guest under the *same* QEMU/TCG settings running the same benchmark — the same-emulation baseline of `PORTING.md` §5 |
 
 All figures in `PORTING.md` are taken from these logs; nothing is
 quoted from memory.
