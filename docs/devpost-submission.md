@@ -27,7 +27,7 @@ Redis 7.4.5 on QNX 8.0
 ## Tagline
 
 ```
-A complete port of Redis 7.4.5 to QNX Neutrino 8.0 in six small patches — epoll event loop, verified persistence, upstream test suite run against the target.
+A complete port of Redis 7.4.5 to QNX Neutrino 8.0 in seven small patches — epoll event loop, verified persistence, upstream test suite run against the target.
 ```
 
 ## Category
@@ -48,7 +48,7 @@ Redis 7.4.5, ported to QNX Neutrino 8.0 (x86_64). Redis had never
 been ported to QNX: the OS has no epoll, its libc differs from glibc
 in several corners Redis depends on, and its socket API lives in a
 separate library. This submission is a new repository containing
-the porting layer — six small, numbered patches (≈50 added lines,
+the porting layer — seven small, numbered patches (≈55 added lines,
 each isolated behind #ifdef __QNXNTO__ and commented), QNX build
 files, a staged build of the QNX team's own qnx-ports epoll
 compatibility library, full porting notes, and a reproduction
@@ -61,7 +61,7 @@ codelab. Upstream Redis is referenced, not forked.
   audit showed Redis only uses the epoll subset that library covers
   (level-triggered IN/OUT/ERR/HUP, ADD/MOD/DEL). On the target, INFO
   reports multiplexing_api:epoll.
-* The six patches (full phenomenon / root-cause / fix / evidence
+* The seven patches (full phenomenon / root-cause / fix / evidence
   for each in PORTING.md):
   1. config.h — define HAVE_EPOLL on QNX (upstream ties it to Linux).
   2. fmacros.h — _XOPEN_SOURCE 700 on QNX (its platform.h hard-errors
@@ -82,10 +82,13 @@ codelab. Upstream Redis is referenced, not forked.
      moves it to thread-local storage on QNX (14 lines). fork()
      itself was exonerated early — both BGSAVE and BGREWRITEAOF
      children work.
+  7. config.h — aarch64le only: define BYTE_ORDER (the endianness
+     fallback list covers __x86_64__ but not __aarch64__); that
+     variant is verified at build level (PORTING.md section 8).
 
 ## Measured evidence (all on the target: QNX 8.0.0 in QEMU)
 
-* qcc 12.2.0 builds all six Redis binaries; patch QA: 0001–0006
+* qcc 12.2.0 builds all six Redis binaries; patch QA: 0001–0007
   apply to a pristine 7.4.5 tree with zero offset / zero fuzz and
   reproduce the build tree byte-for-byte.
 * CLI smoke test over TCP and the unix socket: PING/SET/GET/INCR/
@@ -98,11 +101,14 @@ codelab. Upstream Redis is referenced, not forked.
 * redis-benchmark on target (n=10000, c=20): SET 387.84 rps,
   GET 402.35, INCR 409.48, LPUSH 395.85, HSET 417.45. A
   50-connection run completed with no crashes and no refused
-  connections. CAVEAT, stated plainly: these numbers come from
-  QEMU/TCG pure software emulation (no KVM) and an epoll layer
-  whose every wait is an intra-process IPC round trip — they are
-  a same-environment comparison only and say nothing about QNX
-  performance on real hardware.
+  connections. A same-emulation Linux baseline (identical
+  QEMU/TCG settings, same Redis 7.4.5) decomposes the gap:
+  emulation alone costs ~14-20x (native SET 85,470 -> 5,224.66
+  in-emulator), the QNX side a further ~11-14x in this
+  environment (dominated by the epoll layer's IPC-per-wait
+  design). CAVEAT, stated plainly: all emulated numbers say
+  nothing about performance on real hardware. Full table in
+  PORTING.md section 5.
 * Upstream Tcl test suite, unit/type (11 files), run in the
   suite's supported external mode — host-side client driving the
   real QNX server: 1057 passed, 14 failed, 17 ignored of 1071
@@ -128,7 +134,7 @@ QNX powers automotive and embedded systems where a small,
 dependable in-memory data store is genuinely useful — edge
 caching, gateway state, telemetry buffering. This port shows the
 gap between Linux and QNX for a flagship open-source server is
-six small, well-understood patches, and documents every one of
+seven small, well-understood patches, and documents every one of
 them so the next porter starts from evidence, not folklore.
 ```
 
@@ -148,7 +154,7 @@ QEMU for the target image.
 1. Build the qnx-ports epoll library (recipe in
    qnx-ports/build-files/ports/epoll, sources in qnx-ports/epoll)
    and stage it under compat/epoll/staging/.
-2. Apply patches 0001–0006, in order, to a pristine Redis 7.4.5
+2. Apply patches 0001–0007, in order, to a pristine Redis 7.4.5
    tree (tarball SHA256 in upstream/UPSTREAM.md), or use the
    provided build/ tree, which is exactly that.
 3. Build with the canonical one-command script:
@@ -171,7 +177,7 @@ Step-by-step tutorial with troubleshooting: docs/codelab.md
 ## Demo video
 
 ```
-YouTube (public): https://youtu.be/E-9eLt4VZ-4
+YouTube (public): <PASTE URL AFTER UPLOAD>
 Local master: demo/redis-on-qnx-demo.mp4
 (2 min 50 s — under the 3-minute limit — 1280×720, 1,074,921 bytes,
 MD5 1116c5ba6c7aa80593fb140f9e3f83cc; how it was recorded and
@@ -195,7 +201,7 @@ emulation caveat on screen, and the Tcl-suite evidence.
       caveats; Tcl results with failure classification
 - [x] `docs/codelab.md` — step-by-step reproduction tutorial
 - [x] `docs/demo-script.md` — the demo video's shot list
-- [x] `patches/` — the six patches + index; `upstream/UPSTREAM.md`
+- [x] `patches/` — the seven patches + index; `upstream/UPSTREAM.md`
       — upstream URL, version, tarball SHA256
 - [x] `qnx/build-redis.sh` — canonical one-command build;
       `qnx/config/` — the target configs used for every result

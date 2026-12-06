@@ -98,7 +98,7 @@ process** (started lazily on first use), and every `epoll_wait` is an
 intra-process `MsgSend` round trip — not a syscall. Cheap, but not
 free.
 
-## Step 4 — Apply the six patches
+## Step 4 — Apply the patches
 
 ```sh
 cd redis-7.4.5
@@ -113,6 +113,7 @@ for p in /path/to/patches/000*.patch; do patch -p1 < "$p"; done
 | 0004 | `src/util.c` | QNX `struct timezone` is unusable; use the `<time.h>` `timezone` variable |
 | 0005 | `src/config.h` | Rename QNX `<malloc.h>`'s deprecated `struct malloc_stats`, which collides with Redis's own |
 | 0006 | `src/lzf_c.c` | Move LZF's 128 KiB state array off the stack (Step 7 explains why) |
+| 0007 | `src/config.h` | aarch64le only: define `BYTE_ORDER` (no-op on x86_64; see `PORTING.md` §8) |
 
 Every patch is guarded by `#ifdef __QNXNTO__` and carries its
 rationale in a comment. Full phenomenon/root-cause/evidence write-ups
