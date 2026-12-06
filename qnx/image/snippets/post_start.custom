@@ -1,0 +1,19 @@
+# local/snippets/post_start.custom
+# Round 6: target server for the upstream Tcl test suite.
+# The suite runs on the Linux host in runtest --host mode and drives
+# this server over QEMU user networking (hostfwd). This script only
+# starts the server with the test configuration and keeps it up.
+export LD_LIBRARY_PATH=/system/usr/local/lib
+BIN=/system/usr/local/bin
+echo "===== ROUND6 TCL TARGET SERVER START ====="
+mkdir -p /tmp/tcltest
+$BIN/redis-server /system/usr/local/etc/redis-tcl.conf &
+n=0
+while [ $n -lt 60 ]; do
+    r=$($BIN/redis-cli -p 6379 ping 2>/dev/null)
+    if [ "$r" = "PONG" ]; then echo "TCL TARGET SERVER READY after $n tries"; break; fi
+    sleep 2; n=$((n+1))
+done
+$BIN/redis-cli -p 6379 info server | grep -E "redis_version:|os:|multiplexing_api:"
+echo "===== ROUND6 TCL TARGET SERVER UP ====="
+while true; do sleep 3600; done

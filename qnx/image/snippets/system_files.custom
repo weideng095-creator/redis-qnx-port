@@ -1,0 +1,17 @@
+# local/snippets/system_files.custom
+# Placeholder for local list of files to add to system partition
+[perms=555] usr/local/bin/hello_qnx=/home/hatch/workspace/qnx-hackathon/hello/hello_qnx
+[perms=555] usr/local/bin/lzf_probe=/home/hatch/workspace/qnx-hackathon/redis-qnx-port/tests/lzf_probe
+[perms=555] usr/local/bin/lzf_probe2=/home/hatch/workspace/qnx-hackathon/redis-qnx-port/tests/lzf_probe2
+[perms=555] usr/local/bin/lzf_probe_init=/home/hatch/workspace/qnx-hackathon/redis-qnx-port/tests/lzf_probe_init
+[perms=555] usr/local/bin/lzf_probe_fixed=/home/hatch/workspace/qnx-hackathon/redis-qnx-port/tests/lzf_probe_fixed
+[perms=555] usr/local/bin/redis-server=/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/redis-server
+[perms=555] usr/local/bin/redis-cli=/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/redis-cli
+[perms=555] usr/local/bin/redis-benchmark=/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src/redis-benchmark
+[perms=555] usr/local/lib/libepoll.so.1=/home/hatch/workspace/qnx-hackathon/redis-qnx-port/compat/epoll/staging/x86_64/usr/local/lib/libepoll.so.1
+[perms=444] usr/local/etc/redis.conf=/home/hatch/workspace/qnx-hackathon/redis-qnx-port/qnx/config/redis-qemu.conf
+[perms=444] usr/local/etc/redis-rdb.conf=/home/hatch/workspace/qnx-hackathon/redis-qnx-port/qnx/config/redis-rdb.conf
+[perms=444] usr/local/etc/redis-aof.conf=/home/hatch/workspace/qnx-hackathon/redis-qnx-port/qnx/config/redis-aof.conf
+[perms=444] usr/local/etc/redis-diag.conf=/home/hatch/workspace/qnx-hackathon/redis-qnx-port/qnx/config/redis-diag.conf
+[perms=444] usr/local/etc/redis-tcl.conf=/home/hatch/workspace/qnx-hackathon/redis-qnx-port/qnx/config/redis-tcl.conf
+[perms=555] usr/local/bin/ldtest_qnx=/home/hatch/workspace/qnx-hackathon/redis-qnx-port/tests/ldtest_qnx
