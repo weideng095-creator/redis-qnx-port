@@ -1,0 +1,28 @@
+QNX_HOST=/home/hatch/qnx800/host/linux/x86_64
+QNX_TARGET=/home/hatch/qnx800/target/qnx
+MAKEFLAGS=-I/home/hatch/qnx800/target/qnx/usr/include
+cd src && make all
+make[1]: Entering directory '/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src'
+    [34mCC[0m [33mrelease.o[0m
+    [34mCC[0m [33mresp_parser.o[0m
+    [34mCC[0m [33mscript.o[0m
+    [34mCC[0m [33mfunctions.o[0m
+    [34mCC[0m [33mfunction_lua.o[0m
+    [34mCC[0m [33mcommands.o[0m
+    [34mCC[0m [33mstrl.o[0m
+    [34mCC[0m [33mconnection.o[0m
+    [34mCC[0m [33munix.o[0m
+    [34mCC[0m [33mlogreqres.o[0m
+    [34mCC[0m [33mredis-cli.o[0m
+    [34mCC[0m [33mredisassert.o[0m
+    [34mCC[0m [33mcli_common.o[0m
+    [34mCC[0m [33mcli_commands.o[0m
+    [34mCC[0m [33mredis-benchmark.o[0m
+    [34;1mLINK[0m [37;1mredis-server[0m
+cc: warning: ignoring '-pthread' as it is unnecessary for qnx
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: cannot find -ldl: No such file or directory
+/home/hatch/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: cannot find -lrt: No such file or directory
+make[1]: *** [Makefile:415: redis-server] Error 1
+make[1]: *** Waiting for unfinished jobs....
+make[1]: Leaving directory '/home/hatch/workspace/qnx-hackathon/redis-qnx-port/build/redis-7.4.5/src'
+make: *** [Makefile:6: all] Error 2
