@@ -1,0 +1,27 @@
+--- a/src/config.h
++++ b/src/config.h
+@@ -204,6 +204,24 @@
+ /* Byte ordering detection */
+ #include <sys/types.h> /* This will likely define BYTE_ORDER */
+ 
++#if defined(__QNXNTO__) && defined(__aarch64__)
++/* QNX port (patch 0007): QNX aarch64le is little-endian, but neither
++ * QNX's <sys/types.h> nor the arch list in the fallback block below
++ * covers __aarch64__, so BYTE_ORDER would stay undefined and the
++ * check at the end of this section would fail the build. (The x86_64
++ * build never hit this: __x86_64__ is in the fallback list.) Define
++ * the constants here. */
++#ifndef LITTLE_ENDIAN
++#define LITTLE_ENDIAN 1234
++#endif
++#ifndef BIG_ENDIAN
++#define BIG_ENDIAN 4321
++#endif
++#ifndef BYTE_ORDER
++#define BYTE_ORDER LITTLE_ENDIAN
++#endif
++#endif
++
+ #ifndef BYTE_ORDER
+ #if (BSD >= 199103)
+ # include <machine/endian.h>
