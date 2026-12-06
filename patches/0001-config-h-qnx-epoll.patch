@@ -1,0 +1,18 @@
+--- a/src/config.h
++++ b/src/config.h
+@@ -74,6 +74,15 @@
+ #define HAVE_EPOLL 1
+ #endif
+ 
++/* QNX (Neutrino) has no native epoll, but the qnx-ports epoll compatibility
++ * library provides the epoll API (level-triggered subset) on QNX 8.0.
++ * Enable the epoll event backend when building for QNX; the build must add
++ * the compat library's include path and link libepoll (see
++ * patches/0001-config-h-qnx-epoll.patch and docs/PORTING.md). */
++#if defined(__QNXNTO__)
++#define HAVE_EPOLL 1
++#endif
++
+ /* Test for accept4() */
+ #if defined(__linux__) || defined(OpenBSD5_7) || \
+     (__FreeBSD__ >= 10 || __FreeBSD_version >= 1000000) || \

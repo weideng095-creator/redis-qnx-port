@@ -1,0 +1,15 @@
+--- a/src/util.c
++++ b/src/util.c
+@@ -1031,7 +1031,11 @@
+  * i.e timezone variables are linux specific.
+  */
+ long getTimeZone(void) {
+-#if defined(__linux__) || defined(__sun)
++#if defined(__linux__) || defined(__sun) || defined(__QNXNTO__)
++    /* QNX provides the BSD-style `timezone` variable in <time.h> with the
++     * same semantics; its <sys/time.h> only exposes `struct timezone`
++     * under __EXT_QNX as a porting aid, and QNX gettimeofday() does not
++     * fill it, so the generic branch below cannot be used on QNX. */
+     return timezone;
+ #else
+     struct timezone tz;

@@ -1,0 +1,24 @@
+--- a/src/lzf_c.c
++++ b/src/lzf_c.c
+@@ -114,7 +114,21 @@
+               )
+ {
+ #if !LZF_STATE_ARG
++# ifdef __QNXNTO__
++  /* QNX port (patch 0006): keep the 128 KiB LZF state off the stack.
++   * With the state as a stack array, lzf_compress() kills the process
++   * when called on the main thread, which is exactly where Redis calls
++   * it (RDB save path): the BGSAVE child and even the parent die with
++   * SIGDOOM, and a standalone main-thread call dies with SIGSEGV,
++   * while the same call from a pthread with an explicitly sized,
++   * pre-committed stack succeeds. Thread-local storage removes the
++   * stack hazard; it is zero-initialised, and the algorithm tolerates
++   * stale entries because the offset-window check gates every
++   * dereference of a state entry. */
++  static __thread LZF_STATE htab;
++# else
+   LZF_STATE htab;
++# endif
+ #endif
+   const u8 *ip = (const u8 *)in_data;
+         u8 *op = (u8 *)out_data;

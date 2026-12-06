@@ -1,0 +1,21 @@
+--- a/src/config.h
++++ b/src/config.h
+@@ -95,6 +95,18 @@
+ #endif
+ #endif
+ 
++/* QNX's <malloc.h> (pulled in by <stdlib.h>) defines a deprecated
++ * `struct malloc_stats` whose fields have nothing in common with Redis's
++ * own `struct malloc_stats` in server.h, so the two definitions collide.
++ * config.h is included by server.h before <stdlib.h>, so pre-include
++ * <malloc.h> here with the system struct renamed (its include guard then
++ * keeps the renamed definition), leaving the plain name to Redis. */
++#if defined(__QNXNTO__)
++#define malloc_stats __qnx_deprecated_malloc_stats
++#include <malloc.h>
++#undef malloc_stats
++#endif
++
+ /* Test for accept4() */
+ #if defined(__linux__) || defined(OpenBSD5_7) || \
+     (__FreeBSD__ >= 10 || __FreeBSD_version >= 1000000) || \

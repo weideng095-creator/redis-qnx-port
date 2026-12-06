@@ -1,0 +1,21 @@
+--- a/src/config.h
++++ b/src/config.h
+@@ -83,6 +83,18 @@
+ #define HAVE_EPOLL 1
+ #endif
+ 
++/* QNX deliberately does not define IOV_MAX: its <limits.h> #undefs it and
++ * the runtime limit is only available via sysconf(_SC_IOV_MAX). Redis uses
++ * IOV_MAX purely as an upper bound for writev batching, so define the same
++ * value as on Linux. <limits.h> is included first (and is include-guarded)
++ * so its #undef cannot clobber this definition afterwards. */
++#if defined(__QNXNTO__)
++#include <limits.h>
++#ifndef IOV_MAX
++#define IOV_MAX 1024
++#endif
++#endif
++
+ /* Test for accept4() */
+ #if defined(__linux__) || defined(OpenBSD5_7) || \
+     (__FreeBSD__ >= 10 || __FreeBSD_version >= 1000000) || \

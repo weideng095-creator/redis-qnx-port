@@ -1,0 +1,13 @@
+--- a/src/fmacros.h
++++ b/src/fmacros.h
+@@ -20,7 +20,9 @@
+ #define _ALL_SOURCE
+ #endif
+ 
+-#if defined(__linux__) || defined(__OpenBSD__)
++#if defined(__linux__) || defined(__OpenBSD__) || defined(__QNXNTO__)
++/* QNX: an empty _XOPEN_SOURCE (the #elif branch below) is rejected by
++ * QNX's <sys/platform.h> with #error; QNX supports _XOPEN_SOURCE 700. */
+ #define _XOPEN_SOURCE 700
+ /*
+  * On NetBSD, _XOPEN_SOURCE undefines _NETBSD_SOURCE and
