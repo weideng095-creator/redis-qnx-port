@@ -44,8 +44,9 @@ normative form of the port.
 ```
 README.md               this file
 PORTING.md              full porting notes: every change, root cause, evidence
-LICENSE                 Redis license (upstream terms)
+LICENSE                 GNU AGPL v3 — this port's licence (see Licence)
 upstream/UPSTREAM.md    upstream URL, version 7.4.5, tarball SHA256
+upstream/LICENSE.upstream  Redis's upstream licence texts (RSALv2 / SSPLv1 / AGPLv3)
 patches/                the seven numbered patches + patch index (README.md)
 compat/epoll/           build recipe of the qnx-ports epoll library
                         (copied from qnx-ports/build-files) + SOURCE.md
@@ -189,7 +190,10 @@ linenoise, hdr_histogram, fpconv) compile with zero patches.
 
 ## Licence
 
-Redis is distributed under its upstream licence terms; see
-`LICENSE`. The QNX patches in `patches/` are offered under the same
-terms. QNX is a trademark of BlackBerry; this is a community port
-for a hackathon, not a BlackBerry product.
+Redis 7.4 is offered by its authors under a choice of the Redis
+Source Available License v2 (RSALv2), the Server Side Public License
+v1 (SSPLv1), or the GNU Affero General Public License v3 (AGPLv3);
+the full upstream licence texts are preserved in
+`upstream/LICENSE.upstream`. This port is distributed under the
+**AGPLv3** — see `LICENSE`. The QNX patches in `patches/` are likewise
+a community port for a hackathon, not a BlackBerry product.
