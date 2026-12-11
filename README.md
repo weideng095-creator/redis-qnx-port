@@ -196,4 +196,5 @@ v1 (SSPLv1), or the GNU Affero General Public License v3 (AGPLv3);
 the full upstream licence texts are preserved in
 `upstream/LICENSE.upstream`. This port is distributed under the
 **AGPLv3** — see `LICENSE`. The QNX patches in `patches/` are likewise
+offered under the AGPLv3. QNX is a trademark of BlackBerry; this is
 a community port for a hackathon, not a BlackBerry product.
